@@ -1,0 +1,2 @@
+# giro 1 (5/12 17:15): i 12 compiti della fase 1 rimasti indietro (pezzo 5 fermo, S3 della Rolex 2023), uno per lavoro
+compiti/rifare_fase1.txt

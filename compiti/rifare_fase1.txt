@@ -1,0 +1,13 @@
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+G pm2023 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+S2 pm2023 era5 A0r2 medio misurata 1,2
+S1 pm2023 era5 A0r1 medio misurata 1,2
+S45 pm2023 era5 A0r4,A0r5 medio misurata 1,2
+S3 pm2023 era5 A0r3 medio misurata 1,2
+G pm2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+S1 pm2018 era5 A0r1 medio misurata 1,2
+S45 pm2018 era5 A0r5 medio misurata 1,2
+G tregolfi2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+S1 tregolfi2018 era5 A0r1 medio misurata 1,2
+S45 tregolfi2018 era5 A0r5 medio misurata 1,2
+S3 rmsr2023 era5 A0r3 medio misurata 1,2
