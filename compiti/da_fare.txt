@@ -1,5 +1,5 @@
-compiti/scala1_gemelle.txt
-compiti/scala2_S2.txt
-compiti/scala3_S1.txt
-compiti/scala4_S5S4.txt
-compiti/scala5_S3.txt
+# giro 2 (5/12 18:05): scala del campione, fase 2 (S6 e S7 = barca 11), semi 3 e 4; via di Giano alle 17:46
+compiti/fase2_A.txt
+compiti/fase2_M.txt
+compiti/fase2_mosso.txt
+compiti/fase2_nessuno.txt
