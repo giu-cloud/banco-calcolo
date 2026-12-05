@@ -1,2 +1,2 @@
-# giro 2 (5/12 14:20): rotta in corso che rientra nel piano entro 15 miglia, mai oltre la prossima boa
-compiti/dec_campione_gemelle.txt
+# giro 3 (5/12 16:30): scala del campione, fase 1, sfidante S6 (il guadagno onesto)
+compiti/scala6_S6.txt

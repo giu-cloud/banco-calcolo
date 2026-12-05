@@ -1,0 +1,134 @@
+# Scala del campione, fase 1: S6 (A0r6, il guadagno onesto A + B + C + 4, soglia 15 minuti), tutte le partenze, semi 1 e 2.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+S6 151miglia2018 era5 A0r6 medio misurata 1
+S6 151miglia2018 era5 A0r6 medio misurata 2
+S6 151miglia2018 era5 A0r6 medio misurata 1 - -48
+S6 151miglia2018 era5 A0r6 medio misurata 2 - -48
+S6 151miglia2019 era5 A0r6 medio misurata 1
+S6 151miglia2019 era5 A0r6 medio misurata 2
+S6 151miglia2019 era5 A0r6 medio misurata 1 - -48
+S6 151miglia2019 era5 A0r6 medio misurata 2 - -48
+S6 151miglia2022 era5 A0r6 medio misurata 1
+S6 151miglia2022 era5 A0r6 medio misurata 2
+S6 151miglia2022 era5 A0r6 medio misurata 1 - -48
+S6 151miglia2022 era5 A0r6 medio misurata 2 - -48
+S6 151miglia2026 era5 A0r6 medio misurata 1
+S6 151miglia2026 era5 A0r6 medio misurata 2
+S6 151miglia2026 era5 A0r6 medio misurata 1 - -48
+S6 151miglia2026 era5 A0r6 medio misurata 2 - -48
+S6 aegean6002022 era5 A0r6 medio misurata 1
+S6 aegean6002022 era5 A0r6 medio misurata 2
+S6 aegean6002022 era5 A0r6 medio misurata 1 - -48
+S6 aegean6002022 era5 A0r6 medio misurata 2 - -48
+S6 aegean6002023 era5 A0r6 medio misurata 1
+S6 aegean6002023 era5 A0r6 medio misurata 2
+S6 aegean6002023 era5 A0r6 medio misurata 1 - -48
+S6 aegean6002023 era5 A0r6 medio misurata 2 - -48
+S6 aegean6002024 era5 A0r6 medio misurata 1
+S6 aegean6002024 era5 A0r6 medio misurata 2
+S6 aegean6002024 era5 A0r6 medio misurata 1 - -48
+S6 aegean6002024 era5 A0r6 medio misurata 2 - -48
+S6 aegean6002025 era5 A0r6 medio misurata 1
+S6 aegean6002025 era5 A0r6 medio misurata 2
+S6 aegean6002025 era5 A0r6 medio misurata 1 - -48
+S6 aegean6002025 era5 A0r6 medio misurata 2 - -48
+S6 loropiana2025 era5 A0r6 medio misurata 1
+S6 loropiana2025 era5 A0r6 medio misurata 2
+S6 loropiana2025 era5 A0r6 medio misurata 1 - -48
+S6 loropiana2025 era5 A0r6 medio misurata 2 - -48
+S6 loropiana2026 era5 A0r6 medio misurata 1
+S6 loropiana2026 era5 A0r6 medio misurata 2
+S6 loropiana2026 era5 A0r6 medio misurata 1 - -48
+S6 loropiana2026 era5 A0r6 medio misurata 2 - -48
+S6 lungabolina2024 era5 A0r6 medio misurata 1
+S6 lungabolina2024 era5 A0r6 medio misurata 2
+S6 lungabolina2024 era5 A0r6 medio misurata 1 - -48
+S6 lungabolina2024 era5 A0r6 medio misurata 2 - -48
+S6 lungabolina2025 era5 A0r6 medio misurata 1
+S6 lungabolina2025 era5 A0r6 medio misurata 2
+S6 lungabolina2025 era5 A0r6 medio misurata 1 - -48
+S6 lungabolina2025 era5 A0r6 medio misurata 2 - -48
+S6 pm2018 era5 A0r6 medio misurata 1
+S6 pm2018 era5 A0r6 medio misurata 2
+S6 pm2018 era5 A0r6 medio misurata 1 - -48
+S6 pm2018 era5 A0r6 medio misurata 2 - -48
+S6 pm2019 era5 A0r6 medio misurata 1
+S6 pm2019 era5 A0r6 medio misurata 2
+S6 pm2019 era5 A0r6 medio misurata 1 - -48
+S6 pm2019 era5 A0r6 medio misurata 2 - -48
+S6 pm2021 era5 A0r6 medio misurata 1
+S6 pm2021 era5 A0r6 medio misurata 2
+S6 pm2021 era5 A0r6 medio misurata 1 - -48
+S6 pm2021 era5 A0r6 medio misurata 2 - -48
+S6 pm2022 era5 A0r6 medio misurata 1
+S6 pm2022 era5 A0r6 medio misurata 2
+S6 pm2022 era5 A0r6 medio misurata 1 - -48
+S6 pm2022 era5 A0r6 medio misurata 2 - -48
+S6 pm2023 era5 A0r6 medio misurata 1
+S6 pm2023 era5 A0r6 medio misurata 2
+S6 pm2023 era5 A0r6 medio misurata 1 - -48
+S6 pm2023 era5 A0r6 medio misurata 2 - -48
+S6 pm2024 era5 A0r6 medio misurata 1
+S6 pm2024 era5 A0r6 medio misurata 2
+S6 pm2024 era5 A0r6 medio misurata 1 - -48
+S6 pm2024 era5 A0r6 medio misurata 2 - -48
+S6 pm2025 era5 A0r6 medio misurata 1
+S6 pm2025 era5 A0r6 medio misurata 2
+S6 pm2025 era5 A0r6 medio misurata 1 - -48
+S6 pm2025 era5 A0r6 medio misurata 2 - -48
+S6 rmsr2018 era5 A0r6 medio misurata 1
+S6 rmsr2018 era5 A0r6 medio misurata 2
+S6 rmsr2018 era5 A0r6 medio misurata 1 - -48
+S6 rmsr2018 era5 A0r6 medio misurata 2 - -48
+S6 rmsr2019 era5 A0r6 medio misurata 1
+S6 rmsr2019 era5 A0r6 medio misurata 2
+S6 rmsr2019 era5 A0r6 medio misurata 1 - -48
+S6 rmsr2019 era5 A0r6 medio misurata 2 - -48
+S6 rmsr2020 era5 A0r6 medio misurata 1
+S6 rmsr2020 era5 A0r6 medio misurata 2
+S6 rmsr2020 era5 A0r6 medio misurata 1 - -48
+S6 rmsr2020 era5 A0r6 medio misurata 2 - -48
+S6 rmsr2023 era5 A0r6 medio misurata 1
+S6 rmsr2023 era5 A0r6 medio misurata 2
+S6 rmsr2023 era5 A0r6 medio misurata 1 - -48
+S6 rmsr2023 era5 A0r6 medio misurata 2 - -48
+S6 rmsr2024 era5 A0r6 medio misurata 1
+S6 rmsr2024 era5 A0r6 medio misurata 2
+S6 rmsr2024 era5 A0r6 medio misurata 1 - -48
+S6 rmsr2024 era5 A0r6 medio misurata 2 - -48
+S6 roma2018 era5 A0r6 medio misurata 1
+S6 roma2018 era5 A0r6 medio misurata 2
+S6 roma2018 era5 A0r6 medio misurata 1 - -48
+S6 roma2018 era5 A0r6 medio misurata 2 - -48
+S6 roma2021 era5 A0r6 medio misurata 1
+S6 roma2021 era5 A0r6 medio misurata 2
+S6 roma2021 era5 A0r6 medio misurata 1 - -48
+S6 roma2021 era5 A0r6 medio misurata 2 - -48
+S6 romagiraglia2018 era5 A0r6 medio misurata 1
+S6 romagiraglia2018 era5 A0r6 medio misurata 2
+S6 romagiraglia2018 era5 A0r6 medio misurata 1 - -48
+S6 romagiraglia2018 era5 A0r6 medio misurata 2 - -48
+S6 romagiraglia2019 era5 A0r6 medio misurata 1
+S6 romagiraglia2019 era5 A0r6 medio misurata 2
+S6 romagiraglia2019 era5 A0r6 medio misurata 1 - -48
+S6 romagiraglia2019 era5 A0r6 medio misurata 2 - -48
+S6 romagiraglia2021 era5 A0r6 medio misurata 1
+S6 romagiraglia2021 era5 A0r6 medio misurata 2
+S6 romagiraglia2021 era5 A0r6 medio misurata 1 - -48
+S6 romagiraglia2021 era5 A0r6 medio misurata 2 - -48
+S6 tregolfi2018 era5 A0r6 medio misurata 1
+S6 tregolfi2018 era5 A0r6 medio misurata 2
+S6 tregolfi2018 era5 A0r6 medio misurata 1 - -48
+S6 tregolfi2018 era5 A0r6 medio misurata 2 - -48
+S6 tregolfi23 era5 A0r6 medio misurata 1
+S6 tregolfi23 era5 A0r6 medio misurata 2
+S6 tregolfi23 era5 A0r6 medio misurata 1 - -48
+S6 tregolfi23 era5 A0r6 medio misurata 2 - -48
+S6 tregolfi24 era5 A0r6 medio misurata 1
+S6 tregolfi24 era5 A0r6 medio misurata 2
+S6 tregolfi24 era5 A0r6 medio misurata 1 - -48
+S6 tregolfi24 era5 A0r6 medio misurata 2 - -48
+S6 tregolfi25 era5 A0r6 medio misurata 1
+S6 tregolfi25 era5 A0r6 medio misurata 2
+S6 tregolfi25 era5 A0r6 medio misurata 1 - -48
+S6 tregolfi25 era5 A0r6 medio misurata 2 - -48
