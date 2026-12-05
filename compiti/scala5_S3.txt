@@ -1,0 +1,32 @@
+# Scala del campione, fase 1: S3 (A0r3, non inseguire), solo dove è attiva.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+S3 151miglia2026 era5 A0r3 medio misurata 1,2
+S3 151miglia2026 era5 A0r3 medio misurata 1,2 - -48
+S3 aegean6002023 era5 A0r3 medio misurata 1,2
+S3 aegean6002023 era5 A0r3 medio misurata 1,2 - -48
+S3 aegean6002024 era5 A0r3 medio misurata 1,2
+S3 aegean6002024 era5 A0r3 medio misurata 1,2 - -48
+S3 aegean6002025 era5 A0r3 medio misurata 1,2
+S3 aegean6002025 era5 A0r3 medio misurata 1,2 - -48
+S3 loropiana2025 era5 A0r3 medio misurata 1,2
+S3 loropiana2025 era5 A0r3 medio misurata 1,2 - -48
+S3 loropiana2026 era5 A0r3 medio misurata 1,2
+S3 loropiana2026 era5 A0r3 medio misurata 1,2 - -48
+S3 lungabolina2024 era5 A0r3 medio misurata 1,2
+S3 lungabolina2024 era5 A0r3 medio misurata 1,2 - -48
+S3 lungabolina2025 era5 A0r3 medio misurata 1,2
+S3 lungabolina2025 era5 A0r3 medio misurata 1,2 - -48
+S3 pm2023 era5 A0r3 medio misurata 1,2
+S3 pm2023 era5 A0r3 medio misurata 1,2 - -48
+S3 pm2024 era5 A0r3 medio misurata 1,2
+S3 pm2024 era5 A0r3 medio misurata 1,2 - -48
+S3 pm2025 era5 A0r3 medio misurata 1,2
+S3 pm2025 era5 A0r3 medio misurata 1,2 - -48
+S3 rmsr2023 era5 A0r3 medio misurata 1,2
+S3 rmsr2023 era5 A0r3 medio misurata 1,2 - -48
+S3 rmsr2024 era5 A0r3 medio misurata 1,2
+S3 rmsr2024 era5 A0r3 medio misurata 1,2 - -48
+S3 tregolfi24 era5 A0r3 medio misurata 1,2
+S3 tregolfi24 era5 A0r3 medio misurata 1,2 - -48
+S3 tregolfi25 era5 A0r3 medio misurata 1,2
+S3 tregolfi25 era5 A0r3 medio misurata 1,2 - -48

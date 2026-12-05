@@ -1,0 +1,27 @@
+code;romagiraglia2019
+title;Roma-Giraglia 2019
+start;42.0637;11.8068
+via;43.025;9.37;THROUGH;2.0;Giraglia
+end;42.0637;11.8068
+barrier;42.07417;11.71583;42.10117;11.7345;Civitavecchia Harbour - RESTRICTED
+barrier;42.10117;11.7345;42.11133;11.72133;Civitavecchia Harbour - RESTRICTED
+barrier;42.11133;11.72133;42.09983;11.68417;Civitavecchia Harbour - RESTRICTED
+barrier;42.09983;11.68417;42.07417;11.71583;Civitavecchia Harbour - RESTRICTED
+t0;1569502800000
+area;med
+models;gefs
+truths;era5,gefs
+year;2019
+boat;1;1569502800000;1569720792000;11.325;Fair Lady Blue;Line Honours|GiragliaOne|IRC Overall;barche/cert/2019/ARGARG2122.json;setup
+boat;2;1569502800000;1569675370000;12.469;Prospettica;Line Honours|GiragliaOne|IRC Overall|ORC Overall;barche/cert/2019/ITAITA16907.json;setup
+boat;4;1569502800000;1569693582000;13.72;Libertine;Line Honours|Roma Giraglia per 2|IRC Overall;barche/cert/2019/ESPESP7445.json;setup
+boat;5;1569502800000;1569693001000;12.155;Nuova;Line Honours|Roma Giraglia per 2|IRC Overall|ORC Overall;barche/cert/2019/ITAITA10302.json;setup
+boat;7;1569502800000;1569681660000;11.325;Guardamago II;Line Honours|Roma Giraglia per Tutti|ORC Overall;barche/cert/2019/ARGARG2122.json;setup
+boat;8;1569502800000;1569704504000;12.12;Machica;Line Honours|Roma Giraglia per Tutti|IRC Overall;barche/cert/2019/ESPESP8323.json;setup
+boat;10;1569502800000;1569708758000;11.325;Pazza Idea 4;Line Honours|Roma Giraglia per Tutti|IRC Overall|ORC Overall;barche/cert/2019/ARGARG2122.json;setup
+boat;11;1569502800000;1569675388000;11.795;Sir Biss;Line Honours|Roma Giraglia per Tutti|IRC Overall|ORC Overall;barche/cert/2019/ITAITA14949.json;setup
+boat;12;1569502800000;1569704400000;11.998;Sventola;Line Honours|Roma Giraglia per Tutti|ORC Overall;barche/cert/2019/ITAITA17512.json;setup
+boat;13;1569502800000;1569712170000;12.12;Tivan;Line Honours|Roma Giraglia per Tutti|IRC Overall;barche/cert/2019/ESPESP8323.json;setup
+boat;14;1569502800000;1569712409000;11.325;Vahiné;Line Honours|Roma Giraglia per Tutti|IRC Overall;barche/cert/2019/ARGARG2122.json;setup
+boat;15;1569502800000;1569742065000;11.325;Panda;Line Honours|Roma Giraglia per Tutti|ORC Overall;barche/cert/2019/ARGARG2122.json;setup
+boat;16;1569502800000;1569719206000;10.8;Loli Fast;Line Honours|GiragliaOne|IRC Overall|ORC Overall;barche/cert/2019/ITAITA17300.json;setup

@@ -1,0 +1,65 @@
+code;rmsr2020
+title;Rolex Middle Sea Race 2020
+start;35.905;14.53
+via;38.262;15.655;THROUGH;0.8;Messina
+via;38.794;15.213;PORT;1.0;Stromboli
+via;38.0;12.335;PORT;0.5;Levanzo
+via;37.93;12.32;PORT;0.5;Favignana
+via;37.97;12.06;STARBOARD;0.5;Marettimo
+via;36.785;11.99;PORT;0.5;Pantelleria
+via;35.507;12.59;PORT;0.5;Lampedusa
+via;36.045;14.25;PORT;0.5;Gozo
+via;36.012;14.336;PORT;0.3;Comino
+end;35.91;14.53
+t0;1602925800000
+area;med
+models;gefs
+truths;era5,gefs
+year;2020
+boat;1;1602927000000;1603438633000;11.325;Aminata;All Boats|IRC Overall|IRC 4|ORC Overall|ORC 1|S3 - Class 4|IRC DH;barche/cert/2020/ARGARG2122.json;setup
+boat;2;1602928800000;1603278861000;11.325;ARAGON;All Boats|IRC Overall|IRC 1|S6 - Class 1;barche/cert/2020/ARGARG2122.json;setup
+boat;3;1602927600000;1603337965000;11.325;ARTIE;All Boats|IRC Overall|IRC 3|ORC Overall|ORC 2|S4 - Class 3;barche/cert/2020/ARGARG2122.json;setup
+boat;5;1602926400000;1603435841000;13.4;Atlas;All Boats|ORC Overall|ORC 5|S2 - Class 5|IRC DH;barche/cert/2020/GREGRE1521.json;setup
+boat;6;1602925800000;1603430645000;12.12;Aziza;All Boats|IRC Overall|IRC 6|ORC Overall|ORC 6|S1 - Class 6;barche/cert/2020/ESPESP8323.json;setup
+boat;7;1602926400000;1603429593000;14.27;Bait;All Boats|IRC Overall|IRC 5|ORC Overall|ORC 5|S2 - Class 5;barche/cert/2020/AHO6.json;setup
+boat;9;1602927600000;1603354793000;13.801;Ben Estates Comanche Raider III;All Boats|IRC Overall|IRC 3|S4 - Class 3;barche/cert/2020/MLTMLT1551.json;setup
+boat;10;1602926400000;1603359647000;12.19;BURAN;All Boats|IRC Overall|IRC 5|ORC Overall|ORC 4|S2 - Class 5;barche/cert/2020/AUS6774.json;setup
+boat;11;1602925800000;1603398887000;10.757;CHESTRESS;All Boats|IRC Overall|IRC 6|S1 - Class 6;barche/cert/2020/ITAITA14339.json;setup
+boat;12;1602927600000;1603416148000;12.19;Crossing Routes - Vaquita;All Boats|IRC Overall|IRC 3|S4 - Class 3|IRC DH;barche/cert/2020/ITAAUT49.json;setup
+boat;13;1602928800000;1603274249000;11.325;E1;All Boats|IRC Overall|IRC 1|S6 - Class 1;barche/cert/2020/ARGARG2122.json;setup
+boat;14;1602927000000;1603330612000;11.325;ELUSIVE 2;All Boats|IRC Overall|IRC 4|ORC Overall|ORC 4|S3 - Class 4;barche/cert/2020/ARGARG2122.json;setup
+boat;15;1602927600000;1603332583000;13.801;FAVORIT plus;All Boats|ORC Overall|ORC 3|S4 - Class 3;barche/cert/2020/RUSRUS2775.json;setup
+boat;16;1602927000000;1603428224000;12.18;Fidanzata;All Boats|ORC Overall|ORC 4|S3 - Class 4;barche/cert/2020/AUS463.json;setup
+boat;17;1602928200000;1603276813000;15.85;FRECCIA ROSSA;All Boats|IRC Overall|IRC 2|ORC Overall|ORC 1|S5 - Class 2;barche/cert/2020/AUS052.json;setup
+boat;18;1602925800000;1603423531000;9.79;Hakuna Matata;All Boats|IRC Overall|IRC 6|S1 - Class 6;barche/cert/2020/FRAFRA35914.json;setup
+boat;19;1602928200000;1603290040000;11.325;HAGAR V;All Boats|IRC Overall|IRC 2|S5 - Class 2;barche/cert/2020/ARGARG2122.json;setup
+boat;20;1602928800000;1603273794000;21.5;I Love Poland;All Boats|IRC Overall|IRC 1|ORC Overall|ORC 1|S6 - Class 1;barche/cert/2020/POLPOL20180.json;setup
+boat;21;1602925800000;1603422726000;11.325;Intuition;All Boats|IRC Overall|IRC 6|S1 - Class 6;barche/cert/2020/ARGARG2122.json;setup
+boat;22;1602925800000;1603423337000;10.757;Jarhead;All Boats|IRC Overall|IRC 6|ORC Overall|ORC 6|S1 - Class 6;barche/cert/2020/CANCAN237.json;setup
+boat;23;1602925800000;1603421673000;10.757;Jubilee;All Boats|IRC Overall|IRC 6|S1 - Class 6|IRC DH;barche/cert/2020/CANCAN237.json;setup
+boat;24;1602927600000;1603316631000;13.328;Katsu;All Boats|IRC Overall|IRC 3|ORC Overall|ORC 2|S4 - Class 3;barche/cert/2020/GBRRP45.json;setup
+boat;25;1602927000000;1603380848000;13.72;LIBERTINE;All Boats|IRC Overall|IRC 4|S3 - Class 4|IRC DH;barche/cert/2020/ESPESP7445.json;setup
+boat;26;1602926400000;1603444629000;10.7;LIMA;All Boats|IRC Overall|IRC 5|ORC Overall|ORC 5|S2 - Class 5|IRC DH;barche/cert/2020/ITAITA17523.json;setup
+boat;27;1602925800000;1603512900000;11.325;Logoff;All Boats|IRC Overall|IRC 6|S1 - Class 6;barche/cert/2020/ARGARG2122.json;tracciato
+boat;28;1602927600000;1603337309000;12.0;MADE IN MIDI;All Boats|IRC Overall|IRC 3|S4 - Class 3;barche/cert/2020/ITAITAKIKAG.json;setup
+boat;29;1602925800000;1603432281000;11.325;Maltese Falcon II;All Boats|IRC Overall|IRC 6|ORC Overall|ORC 5|S1 - Class 6;barche/cert/2020/ARGARG2122.json;setup
+boat;30;1602929400000;1603133495000;11.325;Mana;All Boats|MOCRA|S7 - MOCRA;barche/cert/2020/ARGARG2122.json;setup
+boat;31;1602929400000;1603132587000;11.325;MASERATI MULTI 70;All Boats|MOCRA|S7 - MOCRA;barche/cert/2020/ARGARG2122.json;setup
+boat;32;1602927000000;1603391736000;12.18;Mia;All Boats|IRC Overall|IRC 4|S3 - Class 4;barche/cert/2020/AUS463.json;setup
+boat;33;1602927000000;1603205400000;11.325;Morpheus;All Boats|ORC Overall|ORC 3|S3 - Class 4;barche/cert/2020/ARGARG2122.json;tracciato
+boat;34;1602926400000;1603417733000;11.325;Prettynama;All Boats|ORC Overall|ORC 6|S2 - Class 5;barche/cert/2020/ARGARG2122.json;setup
+boat;35;1602929400000;1603239757000;11.325;Primonial;All Boats|MOCRA|S7 - MOCRA;barche/cert/2020/ARGARG2122.json;setup
+boat;36;1602925800000;1603422890000;10.04;RAGING BEE;All Boats|IRC Overall|IRC 6|S1 - Class 6;barche/cert/2020/FRAFRA38013.json;setup
+boat;37;1602925800000;1603381472000;10.82;ROSSKO;All Boats|IRC Overall|IRC 6|ORC Overall|ORC 5|S1 - Class 6;barche/cert/2020/FRAGBR880X.json;setup
+boat;38;1602929400000;1603258889000;11.325;Shockwave;All Boats|MOCRA|S7 - MOCRA;barche/cert/2020/ARGARG2122.json;setup
+boat;39;1602928800000;1603312892000;11.325;Sisi - The Austrian Ocean Race Project;All Boats|IRC Overall|IRC 1|S6 - Class 1;barche/cert/2020/ARGARG2122.json;setup
+boat;40;1602925800000;1603497910000;11.9;Tattoo;All Boats|IRC Overall|IRC 6|ORC Overall|ORC 6|S1 - Class 6;barche/cert/2020/ITAITA16504.json;setup
+boat;41;1602928200000;1603279606000;16.5;TEASING MACHINE...;All Boats|IRC Overall|IRC 2|ORC Overall|ORC 1|S5 - Class 2;barche/cert/2020/FRAFRA8668.json;setup
+boat;42;1602928200000;1603314999000;11.325;The Kid Mermaid;All Boats|IRC Overall|IRC 2|S5 - Class 2;barche/cert/2020/ARGARG2122.json;setup
+boat;43;1602926400000;1603352774000;13.33;Ton Ton Laferla;All Boats|IRC Overall|IRC 5|ORC Overall|ORC 4|S2 - Class 5;barche/cert/2020/ESPESP9069C.json;setup
+boat;44;1602927600000;1603285056000;12.18;Tonnerre de Glen;All Boats|IRC Overall|IRC 3|S4 - Class 3;barche/cert/2020/AUS463.json;setup
+boat;45;1602929400000;1603190958000;11.225;Ultim'Emotion 2;All Boats|MOCRA|S7 - MOCRA;barche/cert/2020/PORPOR1318.json;setup
+boat;46;1602928800000;1603275816000;11.325;Wild Joe;All Boats|IRC Overall|IRC 1|ORC Overall|ORC 1|S6 - Class 1;barche/cert/2020/ARGARG2122.json;setup
+boat;47;1602927000000;1603047600000;13.305;Xpresso;All Boats|IRC Overall|IRC 4|ORC Overall|ORC 4|S3 - Class 4;barche/cert/2020/AUS11744.json;tracciato
+boat;48;1602927600000;1603381197000;11.975;Zenhea Takesha;All Boats|IRC Overall|IRC 3|ORC Overall|ORC 3|S4 - Class 3|IRC DH;barche/cert/2020/KORKOR3813.json;setup
+boat;49;1602927000000;1603428363000;14.915;Zlatan;All Boats|ORC Overall|ORC 4|S3 - Class 4;barche/cert/2020/CROEUR3822.json;setup

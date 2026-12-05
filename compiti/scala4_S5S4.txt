@@ -1,0 +1,68 @@
+# Scala del campione, fase 1: S5 (A0r5, guadagno promesso diviso per 3) su tutte le partenze; S4 (A0r4, ECMWF pesa 1,7) dove è attiva.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+S45 151miglia2018 era5 A0r5 medio misurata 1,2
+S45 151miglia2018 era5 A0r5 medio misurata 1,2 - -48
+S45 151miglia2019 era5 A0r5 medio misurata 1,2
+S45 151miglia2019 era5 A0r5 medio misurata 1,2 - -48
+S45 151miglia2022 era5 A0r5 medio misurata 1,2
+S45 151miglia2022 era5 A0r5 medio misurata 1,2 - -48
+S45 151miglia2026 era5 A0r4,A0r5 medio misurata 1,2
+S45 151miglia2026 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 aegean6002022 era5 A0r5 medio misurata 1,2
+S45 aegean6002022 era5 A0r5 medio misurata 1,2 - -48
+S45 aegean6002023 era5 A0r4,A0r5 medio misurata 1,2
+S45 aegean6002023 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 aegean6002024 era5 A0r4,A0r5 medio misurata 1,2
+S45 aegean6002024 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 aegean6002025 era5 A0r4,A0r5 medio misurata 1,2
+S45 aegean6002025 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 loropiana2025 era5 A0r4,A0r5 medio misurata 1,2
+S45 loropiana2025 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 loropiana2026 era5 A0r4,A0r5 medio misurata 1,2
+S45 loropiana2026 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 lungabolina2024 era5 A0r4,A0r5 medio misurata 1,2
+S45 lungabolina2024 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 lungabolina2025 era5 A0r4,A0r5 medio misurata 1,2
+S45 lungabolina2025 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 pm2018 era5 A0r5 medio misurata 1,2
+S45 pm2018 era5 A0r5 medio misurata 1,2 - -48
+S45 pm2019 era5 A0r5 medio misurata 1,2
+S45 pm2019 era5 A0r5 medio misurata 1,2 - -48
+S45 pm2021 era5 A0r5 medio misurata 1,2
+S45 pm2021 era5 A0r5 medio misurata 1,2 - -48
+S45 pm2022 era5 A0r5 medio misurata 1,2
+S45 pm2022 era5 A0r5 medio misurata 1,2 - -48
+S45 pm2023 era5 A0r4,A0r5 medio misurata 1,2
+S45 pm2023 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 pm2024 era5 A0r4,A0r5 medio misurata 1,2
+S45 pm2024 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 pm2025 era5 A0r4,A0r5 medio misurata 1,2
+S45 pm2025 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 rmsr2018 era5 A0r5 medio misurata 1,2
+S45 rmsr2018 era5 A0r5 medio misurata 1,2 - -48
+S45 rmsr2019 era5 A0r5 medio misurata 1,2
+S45 rmsr2019 era5 A0r5 medio misurata 1,2 - -48
+S45 rmsr2020 era5 A0r5 medio misurata 1,2
+S45 rmsr2020 era5 A0r5 medio misurata 1,2 - -48
+S45 rmsr2023 era5 A0r4,A0r5 medio misurata 1,2
+S45 rmsr2023 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 rmsr2024 era5 A0r4,A0r5 medio misurata 1,2
+S45 rmsr2024 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 roma2018 era5 A0r5 medio misurata 1,2
+S45 roma2018 era5 A0r5 medio misurata 1,2 - -48
+S45 roma2021 era5 A0r5 medio misurata 1,2
+S45 roma2021 era5 A0r5 medio misurata 1,2 - -48
+S45 romagiraglia2018 era5 A0r5 medio misurata 1,2
+S45 romagiraglia2018 era5 A0r5 medio misurata 1,2 - -48
+S45 romagiraglia2019 era5 A0r5 medio misurata 1,2
+S45 romagiraglia2019 era5 A0r5 medio misurata 1,2 - -48
+S45 romagiraglia2021 era5 A0r5 medio misurata 1,2
+S45 romagiraglia2021 era5 A0r5 medio misurata 1,2 - -48
+S45 tregolfi2018 era5 A0r5 medio misurata 1,2
+S45 tregolfi2018 era5 A0r5 medio misurata 1,2 - -48
+S45 tregolfi23 era5 A0r5 medio misurata 1,2
+S45 tregolfi23 era5 A0r5 medio misurata 1,2 - -48
+S45 tregolfi24 era5 A0r4,A0r5 medio misurata 1,2
+S45 tregolfi24 era5 A0r4,A0r5 medio misurata 1,2 - -48
+S45 tregolfi25 era5 A0r4,A0r5 medio misurata 1,2
+S45 tregolfi25 era5 A0r4,A0r5 medio misurata 1,2 - -48

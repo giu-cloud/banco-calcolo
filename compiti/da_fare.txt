@@ -1,0 +1,5 @@
+compiti/scala1_gemelle.txt
+compiti/scala2_S2.txt
+compiti/scala3_S1.txt
+compiti/scala4_S5S4.txt
+compiti/scala5_S3.txt

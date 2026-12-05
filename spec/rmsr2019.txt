@@ -1,0 +1,112 @@
+code;rmsr2019
+title;Rolex Middle Sea Race 2019
+start;35.905;14.53
+via;38.262;15.655;THROUGH;0.8;Messina
+via;38.794;15.213;PORT;1.0;Stromboli
+via;38.0;12.335;PORT;0.5;Levanzo
+via;37.93;12.32;PORT;0.5;Favignana
+via;37.97;12.06;STARBOARD;0.5;Marettimo
+via;36.785;11.99;PORT;0.5;Pantelleria
+via;35.507;12.59;PORT;0.5;Lampedusa
+via;36.045;14.25;PORT;0.5;Gozo
+via;36.012;14.336;PORT;0.3;Comino
+end;35.91;14.53
+t0;1571478000000
+area;med
+models;gefs
+truths;era5,gefs
+year;2019
+boat;4;1571479800000;1571850667000;11.325;Adrian Hoteles Macaronesia;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/ARGARG2122.json;setup
+boat;5;1571481000000;1571800315000;11.325;AEGIR;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;6;1571479200000;1571865227000;11.325;Africana;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/ARGARG2122.json;setup
+boat;7;1571478000000;1571931168000;12.12;Aigylion Powered By A-Mare Sagola;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/ESPESP8323.json;setup
+boat;8;1571479200000;1571989979000;12.18;Akouavi;Line Honours|IRC Overall|IRC 4|IRC DH|s4;barche/cert/2019/GREGRE1744.json;setup
+boat;9;1571479200000;1571848605000;10.058;Albator;Line Honours|IRC Overall|IRC 4|s4;barche/cert/2019/FRAFRA888.json;setup
+boat;10;1571479800000;1571959269000;12.7;ALEMARO;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/ITAGER1807.json;setup
+boat;11;1571478000000;1571951400000;12.602;AMAPOLA;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/ITAITA15585.json;tracciato
+boat;13;1571479800000;1571889654000;12.0;Andastra;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/ITAITAKIKAG.json;setup
+boat;18;1571481000000;1571802885000;11.325;Aragon;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;19;1571480400000;1571807744000;11.325;Arobasa2;Line Honours|IRC Overall|IRC 2|s6;barche/cert/2019/ARGARG2122.json;setup
+boat;20;1571480400000;1571833892000;11.325;ARTIE III;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 2|s6;barche/cert/2019/ARGARG2122.json;setup
+boat;21;1571476200000;1572044271000;8.3;Asia ;Line Honours|MOCRA|s1;barche/cert/2019/ITAITA14551.json;setup
+boat;22;1571481000000;1571842406000;10.91;Austria one;Line Honours|ORC Overall|ORC 1|s7;barche/cert/2019/AUTAUT36.json;setup
+boat;23;1571479200000;1571886861000;10.53;Avatar;Line Honours|IRC Overall|IRC 4|s4;barche/cert/2019/RSARSA4550.json;setup
+boat;24;1571478600000;1572002020000;12.12;Aziza Maltacharters;Line Honours|IRC Overall|IRC 6|IRC DH|ORC Overall|ORC 6|s3;barche/cert/2019/ESPESP8323.json;setup
+boat;25;1571479200000;1571963531000;9.147;BDM - MUTTLEY;Line Honours|IRC Overall|IRC 4|IRC DH|s4;barche/cert/2019/ESPFRA27124C.json;setup
+boat;26;1571478000000;1571960790000;10.8;Bellino;Line Honours|IRC Overall|IRC 6|IRC DH|s2;barche/cert/2019/AUSRQ3600.json;setup
+boat;28;1571479200000;1571838051000;12.96;Bewild;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 3|s4;barche/cert/2019/CROCZE656.json;setup
+boat;29;1571480400000;1571811850000;11.325;Black Pearl;Line Honours|IRC Overall|IRC 2|ORC Overall|ORC 2|s6;barche/cert/2019/ARGARG2122.json;setup
+boat;30;1571478000000;1571927612000;13.665;Black Sheep;Line Honours|IRC Overall|IRC 6|s2;barche/cert/2019/AUS33345.json;setup
+boat;32;1571478600000;1571868025000;11.0;Blur;Line Honours|IRC Overall|IRC 5|ORC Overall|ORC 5|s3;barche/cert/2019/NORSWE69.json;setup
+boat;33;1571478000000;1571967328000;10.82;Bogatyr;Line Honours|IRC Overall|IRC 6|IRC DH|s2;barche/cert/2019/FRAFRA39337.json;setup
+boat;34;1571481000000;1571841787000;11.325;Cassiopeia 68;Line Honours|ORC Overall|ORC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;35;1571480400000;1572055500000;11.325;Challenger;Line Honours|IRC Overall|IRC 2|ORC 1|s6;barche/cert/2019/ARGARG2122.json;tracciato
+boat;36;1571478000000;1571975831000;10.757;CHESTRESS;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/ITAITA14339.json;setup
+boat;37;1571479800000;1571875966000;13.801;Comanche Raider III;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/MLTMLT1551.json;setup
+boat;38;1571479800000;1571825561000;11.325;CORUM - DAGUET2;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 2|s5;barche/cert/2019/ARGARG2122.json;setup
+boat;39;1571478600000;1571985957000;11.325;Courier du Coeur;Line Honours|IRC Overall|IRC 5|ORC Overall|ORC 4|s3;barche/cert/2019/ARGARG2122.json;setup
+boat;40;1571478600000;1571854750000;11.325;Courrier recommande;Line Honours|IRC Overall|IRC 5|s3;barche/cert/2019/ARGARG2122.json;setup
+boat;41;1571479800000;1571910137000;11.325;Crazy;Line Honours|IRC Overall|IRC 3|IRC DH|ORC Overall|ORC 3|s5;barche/cert/2019/ARGARG2122.json;setup
+boat;42;1571478000000;1571974905000;9.79;Desperado;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/ESPESP9019.json;setup
+boat;44;1571479200000;1571851874000;13.665;ELUSIVE 2;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/AUS1545.json;setup
+boat;48;1571478000000;1571991128000;11.325;Foreign Affair;Line Honours|IRC Overall|IRC 6|s2;barche/cert/2019/ARGARG2122.json;setup
+boat;49;1571479800000;1571853073000;11.975;FROGFOOT;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/KORKOR3813.json;setup
+boat;50;1571478600000;1571990455000;14.506;Gagarin;Line Honours|IRC Overall|IRC 5|ORC Overall|ORC 5|s3;barche/cert/2019/GRERUS030.json;setup
+boat;51;1571479800000;1571844568000;7.05;Ginger;Line Honours|IRC Overall|IRC 3|s5;barche/cert/2019/SUISUI10.json;setup
+boat;52;1571478000000;1572007418000;11.325;Gioki dAcqua;Line Honours|ORC Overall|ORC 6|s2;barche/cert/2019/ARGARG2122.json;setup
+boat;53;1571481000000;1571824753000;11.325;Green Dragon;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;54;1571478600000;1571996116000;11.975;GYR Jua Kali;Line Honours|IRC Overall|IRC 5|s3;barche/cert/2019/KORKOR3813.json;setup
+boat;55;1571479800000;1571863808000;14.1;Hydra;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/ESPHKG1998.json;setup
+boat;57;1571479200000;1572006637000;9.99;INFINITY;Line Honours|IRC Overall|IRC 4|IRC DH|s4;barche/cert/2019/NORNOR15334.json;setup
+boat;58;1571478000000;1571940412000;10.057;INTEMAN;Line Honours|IRC Overall|IRC 5|IRC DH|ORC Overall|ORC 6|s2;barche/cert/2019/ESPESP086.json;setup
+boat;59;1571479200000;1571951441000;11.325;Jackhammer;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/ARGARG2122.json;setup
+boat;61;1571478000000;1571968067000;10.757;JYS Jan;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/CANCAN237.json;setup
+boat;63;1571478000000;1571990910000;11.325;Kabestan Intuition;Line Honours|IRC Overall|IRC 6|s2;barche/cert/2019/ARGARG2122.json;setup
+boat;64;1571478600000;1571991421000;11.325;Kabestan Skylander;Line Honours|IRC Overall|IRC 5|s3;barche/cert/2019/ARGARG2122.json;setup
+boat;65;1571478600000;1571987696000;11.325;KIVA;Line Honours|IRC Overall|IRC 5|s3;barche/cert/2019/ARGARG2122.json;setup
+boat;66;1571478600000;1572027252000;11.95;KNYAZ;Line Honours|IRC Overall|IRC 5|ORC Overall|ORC 5|s3;barche/cert/2019/NORNOR14118.json;setup
+boat;67;1571480400000;1571813697000;11.975;Kuka 3;Line Honours|IRC Overall|IRC 2|ORC Overall|ORC 2|s6;barche/cert/2019/KORKOR3813.json;setup
+boat;68;1571479200000;1571877522000;11.325;LAnge De Milon;Line Honours|IRC Overall|IRC 6|s4;barche/cert/2019/ARGARG2122.json;setup
+boat;69;1571478000000;1572084001000;11.325;L'AVENTURE;Line Honours|ORC Overall|ORC 6|s2;barche/cert/2019/ARGARG2122.json;tracciato
+boat;70;1571479800000;1571839962000;11.325;Leaps and bounds;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/ARGARG2122.json;setup
+boat;71;1571479200000;1571876135000;11.325;LEU;Line Honours|IRC Overall|IRC 4|s4;barche/cert/2019/ARGARG2122.json;setup
+boat;73;1571478600000;1571983160000;10.7;Lima Fotodinamico;Line Honours|IRC Overall|IRC 5|IRC DH|ORC Overall|ORC 4|s3;barche/cert/2019/ITAITA17523.json;setup
+boat;74;1571478600000;1572008975000;12.19;Linea  Rossa - Shaker;Line Honours|IRC Overall|IRC 5|IRC DH|s3;barche/cert/2019/AUS6774.json;setup
+boat;75;1571479800000;1572071700000;9.98;LOLITA;Line Honours|ORC Overall|ORC 3|s5;barche/cert/2019/FRAFRA7122.json;tracciato
+boat;76;1571479200000;1571901948000;11.975;Lunz am Meer;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 3|s4;barche/cert/2019/KORKOR3813.json;setup
+boat;77;1571481000000;1571806680000;11.325;Lupa of the sea;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;78;1571478000000;1571989395000;11.325;Maltese Falcon II;Line Honours|IRC Overall|IRC 5|ORC Overall|ORC 5|s2;barche/cert/2019/ARGARG2122.json;setup
+boat;79;1571478000000;1571990466000;11.325;MMW33 ALIZE;Line Honours|IRC Overall|IRC 6|s2;barche/cert/2019/ARGARG2122.json;setup
+boat;80;1571478600000;1571888219000;12.24;Mon Ile Tevere Remo;Line Honours|IRC Overall|IRC 5|ORC Overall|ORC 4|s3;barche/cert/2019/ITAITA16677.json;setup
+boat;82;1571479800000;1571927148000;15.995;Odilia;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 3|s5;barche/cert/2019/CROCRO2391.json;setup
+boat;84;1571478600000;1571974523000;11.325;Olympias Tigress;Line Honours|IRC Overall|IRC 5|s3;barche/cert/2019/ARGARG2122.json;setup
+boat;85;1571479200000;1571988331000;11.325;Papazulu;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/ARGARG2122.json;setup
+boat;86;1571478000000;1571970315000;11.325;PARSIFAL;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/ARGARG2122.json;setup
+boat;87;1571479200000;1572074700000;11.325;Pegasus;Line Honours|IRC Overall|IRC 4|IRC DH|s4;barche/cert/2019/ARGARG2122.json;tracciato
+boat;88;1571480400000;1571824992000;11.975;PrimaVista-Lauria;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 2|s6;barche/cert/2019/KORKOR3813.json;setup
+boat;89;1571479200000;1571976221000;11.325;QUEBRAMAR;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/ARGARG2122.json;setup
+boat;90;1571481000000;1571799835000;11.325;R'92 PENDRAGON;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;91;1571481000000;1571724387000;11.325;Rambler;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;92;1571480400000;1571815799000;11.975;Riff Raff;Line Honours|IRC Overall|IRC 2|s6;barche/cert/2019/KORKOR3813.json;setup
+boat;93;1571478000000;1571970684000;10.6;ROSATOM SAILING TEAM;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/RUSRUS2711.json;setup
+boat;94;1571478000000;1571902793000;10.82;ROSSKO;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 5|s2;barche/cert/2019/FRAGBR880X.json;setup
+boat;95;1571481000000;1571843358000;11.325;Sailing Poland;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;96;1571478000000;1571984459000;11.55;SEAWOLF;Line Honours|IRC Overall|IRC 6|ORC Overall|ORC 6|s2;barche/cert/2019/ESPGBR1660RC.json;setup
+boat;97;1571479200000;1571882773000;12.415;SetSail;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 3|s4;barche/cert/2019/ROUROU69.json;setup
+boat;98;1571478000000;1571904812000;10.84;SOLENN;Line Honours|IRC Overall|IRC 6|s2;barche/cert/2019/FRAFRA43853.json;setup
+boat;99;1571480400000;1571967964000;11.325;Sunday Morning;Line Honours|ORC Overall|ORC 2|s6;barche/cert/2019/ARGARG2122.json;setup
+boat;100;1571478600000;1571864169000;11.325;Sunrise;Line Honours|IRC Overall|IRC 5|s3;barche/cert/2019/ARGARG2122.json;setup
+boat;101;1571480400000;1571816152000;11.325;TEASING MACHINE...;Line Honours|IRC Overall|IRC 2|ORC Overall|ORC 2|s6;barche/cert/2019/ARGARG2122.json;setup
+boat;102;1571481000000;1571845339000;11.325;Telefonica Black;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;103;1571481000000;1571812237000;11.325;The Austrian Ocean Race Project;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;104;1571480400000;1571829985000;11.325;The Kid;Line Honours|IRC Overall|IRC 2|s6;barche/cert/2019/ARGARG2122.json;setup
+boat;106;1571479200000;1571888613000;13.33;TON TON        LAFERLA INSURANCE;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/ESPESP9069C.json;setup
+boat;107;1571478600000;1571900963000;13.589;Unica;Line Honours|IRC Overall|IRC 5|ORC Overall|ORC 5|s3;barche/cert/2019/AUTAUT7777.json;setup
+boat;108;1571479800000;1571890731000;11.325;Uxorious IV;Line Honours|IRC Overall|IRC 3|ORC Overall|ORC 3|s5;barche/cert/2019/ARGARG2122.json;setup
+boat;109;1571478000000;1571988166000;11.325;Vivace;Line Honours|IRC Overall|IRC 6|IRC DH|ORC Overall|ORC 6|s2;barche/cert/2019/ARGARG2122.json;setup
+boat;110;1571479200000;1571857501000;13.305;Warrior Won;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/AUS11744.json;setup
+boat;111;1571481000000;1571800157000;11.325;Wild Joe;Line Honours|IRC Overall|IRC 1|ORC Overall|ORC 1|s7;barche/cert/2019/ARGARG2122.json;setup
+boat;112;1571481000000;1571782765000;10.66;Wizard;Line Honours|IRC Overall|IRC 1|s7;barche/cert/2019/ESTEST745.json;setup
+boat;113;1571479200000;1571855986000;13.305;Xp-act;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/AUS11744.json;setup
+boat;114;1571479200000;1571857296000;13.305;Xpresso;Line Honours|IRC Overall|IRC 4|ORC Overall|ORC 4|s4;barche/cert/2019/AUS11744.json;setup
+boat;115;1571479800000;1571856085000;11.325;Xtra Staerk;Line Honours|IRC Overall|IRC 4|s5;barche/cert/2019/ARGARG2122.json;setup

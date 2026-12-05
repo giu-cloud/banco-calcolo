@@ -1,0 +1,102 @@
+# Scala del campione, fase 1 (5/12): le quattro gemelle del campione. Nelle partenze spostate il campione e la prima gemella
+# del seme 1 vengono dalla notte 3 della regata virtuale; qui il seme 2.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+G 151miglia2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G 151miglia2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G 151miglia2018 era5 A0,A0x medio misurata 2 - -48
+G 151miglia2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G 151miglia2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G 151miglia2019 era5 A0,A0x medio misurata 2 - -48
+G 151miglia2022 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G 151miglia2022 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G 151miglia2022 era5 A0,A0x medio misurata 2 - -48
+G 151miglia2026 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G 151miglia2026 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G 151miglia2026 era5 A0,A0x medio misurata 2 - -48
+G aegean6002022 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G aegean6002022 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G aegean6002022 era5 A0,A0x medio misurata 2 - -48
+G aegean6002023 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G aegean6002023 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G aegean6002023 era5 A0,A0x medio misurata 2 - -48
+G aegean6002024 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G aegean6002024 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G aegean6002024 era5 A0,A0x medio misurata 2 - -48
+G aegean6002025 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G aegean6002025 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G aegean6002025 era5 A0,A0x medio misurata 2 - -48
+G loropiana2025 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G loropiana2025 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G loropiana2025 era5 A0,A0x medio misurata 2 - -48
+G loropiana2026 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G loropiana2026 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G loropiana2026 era5 A0,A0x medio misurata 2 - -48
+G lungabolina2024 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G lungabolina2024 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G lungabolina2024 era5 A0,A0x medio misurata 2 - -48
+G lungabolina2025 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G lungabolina2025 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G lungabolina2025 era5 A0,A0x medio misurata 2 - -48
+G pm2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G pm2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G pm2018 era5 A0,A0x medio misurata 2 - -48
+G pm2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G pm2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G pm2019 era5 A0,A0x medio misurata 2 - -48
+G pm2021 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G pm2021 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G pm2021 era5 A0,A0x medio misurata 2 - -48
+G pm2022 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G pm2022 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G pm2022 era5 A0,A0x medio misurata 2 - -48
+G pm2023 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G pm2023 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G pm2023 era5 A0,A0x medio misurata 2 - -48
+G pm2024 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G pm2024 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G pm2024 era5 A0,A0x medio misurata 2 - -48
+G pm2025 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G pm2025 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G pm2025 era5 A0,A0x medio misurata 2 - -48
+G rmsr2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G rmsr2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G rmsr2018 era5 A0,A0x medio misurata 2 - -48
+G rmsr2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G rmsr2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G rmsr2019 era5 A0,A0x medio misurata 2 - -48
+G rmsr2020 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G rmsr2020 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G rmsr2020 era5 A0,A0x medio misurata 2 - -48
+G rmsr2023 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G rmsr2023 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G rmsr2023 era5 A0,A0x medio misurata 2 - -48
+G rmsr2024 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G rmsr2024 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G rmsr2024 era5 A0,A0x medio misurata 2 - -48
+G roma2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G roma2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G roma2018 era5 A0,A0x medio misurata 2 - -48
+G roma2021 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G roma2021 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G roma2021 era5 A0,A0x medio misurata 2 - -48
+G romagiraglia2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G romagiraglia2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G romagiraglia2018 era5 A0,A0x medio misurata 2 - -48
+G romagiraglia2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G romagiraglia2019 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G romagiraglia2019 era5 A0,A0x medio misurata 2 - -48
+G romagiraglia2021 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G romagiraglia2021 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G romagiraglia2021 era5 A0,A0x medio misurata 2 - -48
+G tregolfi2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G tregolfi2018 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G tregolfi2018 era5 A0,A0x medio misurata 2 - -48
+G tregolfi23 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G tregolfi23 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G tregolfi23 era5 A0,A0x medio misurata 2 - -48
+G tregolfi24 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G tregolfi24 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G tregolfi24 era5 A0,A0x medio misurata 2 - -48
+G tregolfi25 era5 A0x2,A0x3,A0x4 medio misurata 1,2
+G tregolfi25 era5 A0x2,A0x3,A0x4 medio misurata 1,2 - -48
+G tregolfi25 era5 A0,A0x medio misurata 2 - -48

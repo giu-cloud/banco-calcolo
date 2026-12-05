@@ -1,0 +1,42 @@
+code;roma2021
+title;Riva X1 X2 XTutti
+start;42.0653;11.8063
+via;40.795;13.43;STARBOARD;0.3;Ventotene
+end;42.0653;11.8063
+barrier;42.0;11.97366;42.01344;11.87339;Exclusion Zone 2
+barrier;42.01344;11.87339;41.99996;11.87281;Exclusion Zone 2
+barrier;41.99996;11.87281;41.98696;11.87434;Exclusion Zone 2
+barrier;41.98696;11.87434;41.97436;11.87889;Exclusion Zone 2
+barrier;41.97436;11.87889;41.96253;11.88632;Exclusion Zone 2
+barrier;41.96253;11.88632;41.95185;11.89641;Exclusion Zone 2
+barrier;41.95185;11.89641;41.94263;11.90884;Exclusion Zone 2
+barrier;41.94263;11.90884;41.93515;11.92324;Exclusion Zone 2
+barrier;41.93515;11.92324;41.92964;11.93917;Exclusion Zone 2
+barrier;41.92964;11.93917;41.92627;11.95616;Exclusion Zone 2
+barrier;41.92627;11.95616;41.92513;11.97367;Exclusion Zone 2
+barrier;41.92513;11.97367;41.9257;11.98244;Exclusion Zone 2
+barrier;41.9257;11.98244;42.0;11.97366;Exclusion Zone 2
+barrier;42.0;11.97366;42.0;11.97366;Exclusion Zone 2
+barrier;42.0095;11.971;41.985;12.03333;Exclusion Zone 1
+barrier;41.985;12.03333;41.91667;11.955;Exclusion Zone 1
+barrier;41.91667;11.955;41.97167;11.91867;Exclusion Zone 1
+barrier;41.97167;11.91867;42.00467;11.96767;Exclusion Zone 1
+barrier;42.00467;11.96767;42.0095;11.971;Exclusion Zone 1
+barrier;41.4095;12.80617;41.33833;12.925;Exclusion Zone 3
+barrier;41.33833;12.925;41.26667;12.91667;Exclusion Zone 3
+barrier;41.26667;12.91667;41.36667;12.6;Exclusion Zone 3
+barrier;41.36667;12.6;41.45267;12.67583;Exclusion Zone 3
+barrier;41.45267;12.67583;41.4095;12.80617;Exclusion Zone 3
+t0;1618049700000
+area;med
+models;gfs,gefs
+truths;era5,gfs
+year;2021
+boat;2;1618049700000;1618236631000;12.2;Allegro Appassionato;Line Honours|RivaxTutti|IRC Overall|ORC Overall|RivaxTutti IRC 1|RivaxTutti ORC 1;barche/cert/2021/ITAITA15371.json;setup
+boat;3;1618049700000;1618263220000;12.602;Amapola;Line Honours|RivaxTutti|IRC Overall|ORC Overall|RivaxTutti ORC 1|RivaxTutti IRC 2;barche/cert/2021/ITAITA15585.json;setup
+boat;4;1618049700000;1618236632000;11.924;Anemos;Line Honours|RivaxTutti|IRC Overall|ORC Overall|RivaxTutti IRC 1|RivaxTutti ORC 1;barche/cert/2021/ITAITA14340.json;setup
+boat;5;1618049700000;1618237230000;11.36;Armundia;Line Honours|RivaxTutti|IRC Overall|ORC Overall|RivaxTutti IRC 1|RivaxTutti ORC 1;barche/cert/2021/ITAFRA1.json;setup
+boat;8;1618049700000;1618255144000;12.12;Machica;Line Honours|RivaxTutti|IRC Overall|RivaxTutti IRC 1|RivaxTutti IRC 2;barche/cert/2021/ESPESP8323.json;setup
+boat;9;1618049700000;1618234088000;11.325;Nimbus 2000;Line Honours|RivaxTutti|ORC Overall|RivaxTutti ORC 1;barche/cert/2021/ARGARG2122.json;setup
+boat;10;1618049700000;1618209189000;9.95;Palinuro;Line Honours|RivaxTutti|IRC Overall|RivaxTutti IRC 1;barche/cert/2021/FRAFRA53145.json;setup
+boat;12;1618049700000;1618218670000;10.714;Podracer;Line Honours|IRC Overall|ORC Overall|Rivax2|Rivax2 ORC 1;barche/cert/2021/ITAITA17418.json;setup

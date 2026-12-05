@@ -1,0 +1,40 @@
+code;romagiraglia2018
+title;Roma-Giraglia 2018
+start;42.0637;11.8068
+via;43.028;9.402;THROUGH;0.6;Giraglia
+end;42.0637;11.8068
+barrier;42.33555;10.27657;42.35763;10.2926;Zone 2 - Montecristo
+barrier;42.35763;10.2926;42.35973;10.31627;Zone 2 - Montecristo
+barrier;42.35973;10.31627;42.3491;10.33733;Zone 2 - Montecristo
+barrier;42.3491;10.33733;42.32097;10.34363;Zone 2 - Montecristo
+barrier;42.32097;10.34363;42.30352;10.3196;Zone 2 - Montecristo
+barrier;42.30352;10.3196;42.30707;10.28965;Zone 2 - Montecristo
+barrier;42.30707;10.28965;42.33555;10.27657;Zone 2 - Montecristo
+barrier;42.63857;10.06397;42.58313;10.02055;Zone 3 - Pianosa
+barrier;42.58313;10.02055;42.54882;10.03132;Zone 3 - Pianosa
+barrier;42.54882;10.03132;42.54783;10.13293;Zone 3 - Pianosa
+barrier;42.54783;10.13293;42.62895;10.1319;Zone 3 - Pianosa
+barrier;42.62895;10.1319;42.63857;10.06397;Zone 3 - Pianosa
+barrier;42.2743;11.10815;42.2549;11.13838;Zone 1 - Giannutri
+barrier;42.2549;11.13838;42.22443;11.11397;Zone 1 - Giannutri
+barrier;42.22443;11.11397;42.24093;11.07982;Zone 1 - Giannutri
+barrier;42.24093;11.07982;42.26438;11.0809;Zone 1 - Giannutri
+barrier;42.26438;11.0809;42.2743;11.10815;Zone 1 - Giannutri
+t0;1538053200000
+area;med
+models;gefs
+truths;era5,gefs
+year;2018
+boat;5;1538053200000;1538267064000;10.615;05/Fair Lady Blue;Line Honours|IRC Overall|GiragliOne;barche/cert/2018/GERGER4490.json;setup
+boat;6;1538053200000;1538263609000;11.99;06/Mareamore;Line Honours|IRC Overall|ORC Overall|GiragliOne;barche/cert/2018/ITAITA17129.json;setup
+boat;21;1538053200000;1538269079000;12.2;21/Allegro Appassionato;Line Honours|IRC Overall|ORC Overall|Roma Giraglia Per Due;barche/cert/2018/ITAITA15371.json;setup
+boat;23;1538053200000;1538208984000;13.72;23/Libertine;Line Honours|ORC Overall|Roma Giraglia Per Due;barche/cert/2018/ITAITA15145.json;setup
+boat;35;1538053200000;1538226819000;13.72;35/Vis Viva 3bu;Line Honours|IRC Overall|ORC Overall|Roma Giraglia per Tutti;barche/cert/2018/ESPESP7445.json;setup
+boat;28;1538053200000;1538229864000;9.147;28/Zabriskie Point;Line Honours|ORC Overall|Roma Giraglia Per Due;barche/cert/2018/ESPFRA27124C.json;setup
+boat;26;1538053200000;1538249976000;8.45;26/Whisky Eco;Line Honours|IRC Overall|ORC Overall|Roma Giraglia Per Due;barche/cert/2018/GREGRE1446.json;setup
+boat;31;1538053200000;1538214108000;8.45;31/Asia';Line Honours|Roma Giraglia per Tutti;barche/cert/2018/GREGRE1446.json;setup
+boat;36;1538053200000;1538267769000;8.45;36/Nayla;Line Honours|IRC Overall|Roma Giraglia per Tutti;barche/cert/2018/GREGRE1446.json;setup
+boat;32;1538053200000;1538228007000;13.74;32/Quattrogatti;Line Honours|IRC Overall|ORC Overall|Roma Giraglia per Tutti;barche/cert/2018/ITAITA4552.json;setup
+boat;33;1538053200000;1538214880000;12.016;33/Tivan;Line Honours|IRC Overall|Roma Giraglia per Tutti;barche/cert/2018/CROCRO1010.json;setup
+boat;34;1538053200000;1538267140000;8.6;34/Vahiné;Line Honours|IRC Overall|Roma Giraglia per Tutti;barche/cert/2018/GREGRE1403.json;setup
+boat;25;1538053200000;1538226488000;8.45;25/Nuova;Line Honours|ORC Overall|Roma Giraglia Per Due;barche/cert/2018/GREGRE1446.json;setup

@@ -1,0 +1,133 @@
+code;rmsr2025
+title;Rolex Middle Sea Race 2025
+start;35.905;14.53
+via;38.262;15.655;THROUGH;0.8;Messina
+via;38.794;15.213;PORT;1.0;Stromboli
+via;38.0;12.335;PORT;0.5;Levanzo
+via;37.93;12.32;PORT;0.5;Favignana
+via;37.97;12.06;STARBOARD;0.5;Marettimo
+via;36.785;11.99;PORT;0.5;Pantelleria
+via;35.507;12.59;PORT;0.5;Lampedusa
+via;36.045;14.25;PORT;0.5;Gozo
+via;36.012;14.336;PORT;0.3;Comino
+end;35.91;14.53
+barrier;38.79583;15.18917;38.81967;15.1576;Stromboli Exclusion Zone
+barrier;38.81967;15.1576;38.8357;15.1869;Stromboli Exclusion Zone
+barrier;38.8357;15.1869;38.81;15.21333;Stromboli Exclusion Zone
+barrier;38.81;15.21333;38.79583;15.18917;Stromboli Exclusion Zone
+t0;1760779800000
+area;med
+models;ecmwf,gfs,gefs
+truths;era5,ecmwf
+year;2025
+boat;1;1760781600000;1761164604000;12.25;12;Line Honours|IRC Overall|IRC Class 1;barche/cert/2025/ARGARG2122.json;setup
+boat;2;1760779800000;1761200366000;12.25;ABOAT TIME;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/ARGARG2122.json;setup
+boat;3;1760781600000;1761209978000;12.25;Adrien;Line Honours|IRC Overall|IRC Class 1;barche/cert/2025/ARGARG2122.json;setup
+boat;4;1760779200000;1761222289000;12.35;ADRIGOLE II;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/ARGURU288.json;setup
+boat;5;1760780400000;1761207440000;13.074;AFAZIK IMPULSE (NEOJIVARO);Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/FRAFRA9967.json;setup
+boat;6;1760780400000;1761204412000;12.7;ALEMARO;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/ITAGER1807.json;setup
+boat;7;1760778000000;1761060190000;12.325;Allegra;Line Honours Multihull|MOCRA;barche/cert/2025/AUSR1200.json;setup
+boat;8;1760779800000;1761224217000;9.998;Amelicor;Line Honours|IRC Overall|IRC Class 4|IRC Double-Handed;barche/cert/2025/ITAESP999.json;setup
+boat;9;1760779800000;1761241696000;10.855;ANEMOS;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 5;barche/cert/2025/ITAITA17787.json;setup
+boat;10;1760779800000;1761210878000;13.289;ANTELOPE;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/GREGRE1916.json;setup
+boat;14;1760779800000;1761199365000;14.794;ARS UNA;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/ITAITA15001.json;setup
+boat;16;1760780400000;1761177828000;12.593;ARTIE III;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/MLTMLT2222.json;setup
+boat;18;1760779200000;1761235104000;13.705;AVANTI;Line Honours|IRC Overall|IRC Class 5|IRC Double-Handed;barche/cert/2025/USAUSA52906.json;setup
+boat;19;1760781600000;1761033633000;15.235;BALTHASAR;Line Honours|IRC Overall|IRC Class 1|ORC Overall|ORC 2;barche/cert/2025/NEDBEL5012.json;setup
+boat;20;1760779800000;1761206630000;12.96;BEWILD;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/ITAGBR3098L.json;setup
+boat;22;1760781600000;1761018247000;30.46;BLACK JACK 100;Line Honours|IRC Overall|IRC Class 1|ORC Overall|ORC 2;barche/cert/2025/AUS525100.json;setup
+boat;23;1760780400000;1761216860000;12.18;Black Pearl;Line Honours|ORC Overall|ORC 3;barche/cert/2025/NORNOR13040.json;setup
+boat;24;1760781000000;1761091935000;12.25;BLACK PEARL - Red Bandit;Line Honours|IRC Overall|IRC Class 2|ORC Overall|ORC 2;barche/cert/2025/ARGARG2122.json;setup
+boat;25;1760778600000;1761359037000;14.045;Blue Horizon;Line Honours|ORC Overall|ORC 6;barche/cert/2025/POLPOL10664.json;setup
+boat;26;1760778600000;1761358645000;9.99;Buri;Line Honours|ORC Overall|ORC 6;barche/cert/2025/CROCRO3330.json;setup
+boat;27;1760781000000;1761205771000;12.25;CAIAROSSA;Line Honours|IRC Overall|IRC Class 2|ORC Overall|ORC 2;barche/cert/2025/ARGARG2122.json;setup
+boat;28;1760778600000;1761288640000;9.95;CALYPSO;Line Honours|IRC Overall|IRC Class 6|IRC Double-Handed;barche/cert/2025/AUSAUS081.json;setup
+boat;29;1760779200000;1761217449000;9.435;Calypso;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/AUS7060.json;setup
+boat;30;1760780400000;1761167255000;12.139;CHENAPAN IV;Line Honours|IRC Overall|IRC Class 3;barche/cert/2025/FRAFRA53205.json;setup
+boat;31;1760779800000;1761231650000;12.368;Chica Boba II;Line Honours|ORC Overall|ORC 4;barche/cert/2025/USA79067.json;setup
+boat;32;1760778600000;1761251665000;12.18;CHIONE;Line Honours|IRC Overall|IRC Class 6;barche/cert/2025/AUS463.json;setup
+boat;33;1760781000000;1761206723000;11.975;CIGARE ROUGE;Line Honours|IRC Overall|IRC Class 2;barche/cert/2025/KORKOR3813.json;setup
+boat;34;1760781000000;1761087937000;12.25;CIPPA LIPPA X;Line Honours|IRC Overall|IRC Class 2;barche/cert/2025/ARGARG2122.json;setup
+boat;35;1760781000000;1761062525000;12.25;DAGUET 5;Line Honours|IRC Overall|IRC Class 2;barche/cert/2025/ARGARG2122.json;setup
+boat;36;1760779200000;1761211172000;12.188;DARKWOOD;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 4;barche/cert/2025/NEDNED3040.json;setup
+boat;37;1760779800000;1761234177000;13.98;Deiopea;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/AUTAUT2.json;setup
+boat;38;1760778600000;1761220841000;10.313;Diavolina;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/ITAITA3010.json;setup
+boat;39;1760781000000;1761068372000;12.325;DJANGO DEER;Line Honours|IRC Overall|IRC Class 2;barche/cert/2025/AUSR1200.json;setup
+boat;40;1760778600000;1761262093000;10.3;DUFFY;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/ITAITA16134.json;setup
+boat;41;1760778000000;1761218985000;15.0;Eleven;Line Honours Multihull|MOCRA;barche/cert/2025/AHO11.json;setup
+boat;42;1760779800000;1761212702000;13.862;ELLE;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/AUSSM1400.json;setup
+boat;43;1760779200000;1761200836000;13.665;Elusive II;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 4;barche/cert/2025/MLTMLT450.json;setup
+boat;44;1760778600000;1761243510000;13.58;EMILY OF COWES;Line Honours|IRC Overall|IRC Class 6;barche/cert/2025/CROCRO1715.json;setup
+boat;45;1760778600000;1761266890000;11.924;ESCAPADO;Line Honours|IRC Overall|IRC Class 6;barche/cert/2025/AUS11407.json;setup
+boat;46;1760778000000;1761159537000;12.25;Falcon;Line Honours Multihull|MOCRA;barche/cert/2025/ARGARG2122.json;setup
+boat;47;1760780400000;1761207675000;13.801;FAVORIT;Line Honours|ORC Overall|ORC 3;barche/cert/2025/MNEMNE2775.json;setup
+boat;48;1760781000000;1761084987000;15.85;FINAL FINAL;Line Honours|IRC Overall|IRC Class 2|ORC Overall|ORC 2;barche/cert/2025/USAUSA60564.json;setup
+boat;49;1760779800000;1761225898000;11.97;FIRECREST;Line Honours|ORC Overall|ORC 4;barche/cert/2025/FRAFRA9815.json;setup
+boat;50;1760779200000;1761246052000;12.45;FLY;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 4;barche/cert/2025/GERGER7652.json;setup
+boat;51;1760780400000;1761214275000;16.58;Galbula10;Line Honours|ORC Overall|ORC 3;barche/cert/2025/ESPESP15500C.json;setup
+boat;52;1760779800000;1761214963000;13.305;GAZELLE;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/GREGRE1915.json;setup
+boat;53;1760779200000;1761219010000;15.0;Geisha;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/ITAITA17896.json;setup
+boat;54;1760779800000;1761202504000;12.25;Glen Ellen;Line Honours|IRC Overall|IRC Class 4;barche/cert/2025/ARGARG2122.json;setup
+boat;55;1760779200000;1761220148000;13.829;Grace of Sydney;Line Honours|IRC Overall|IRC Class 5;barche/cert/2025/AUSSYD8.json;setup
+boat;56;1760779200000;1761306926000;12.25;HMSTC Dasher;Line Honours|IRC Overall|IRC Class 5;barche/cert/2025/ARGARG2122.json;setup
+boat;57;1760779200000;1761242824000;12.4;HOBART;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/POLPOL12218.json;setup
+boat;58;1760780400000;1761200603000;14.1;HYDRA;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/ESPHKG1998.json;setup
+boat;59;1760779800000;1761206055000;12.527;JACKKNIFE;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/GBRGBR8859R.json;setup
+boat;60;1760778600000;1761243295000;10.757;JARHEAD;Line Honours|IRC Overall|IRC Class 6;barche/cert/2025/AUS6166.json;setup
+boat;61;1760778600000;1761245106000;10.757;JYS JAN;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/AUS6166.json;setup
+boat;62;1760779200000;1761218803000;13.58;Karpo;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/CROSLO1715.json;setup
+boat;63;1760779200000;1761273337000;12.25;KAZKA;Line Honours|ORC Overall|ORC 4;barche/cert/2025/ARGARG2122.json;setup
+boat;64;1760778600000;1761223987000;11.295;KIBOKO TATU;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/USAUSA61344.json;setup
+boat;65;1760778600000;1761250750000;9.95;K'MENA;Line Honours|IRC Overall|IRC Class 6|IRC Double-Handed|ORC Overall|ORC 6;barche/cert/2025/FRAITA17630.json;setup
+boat;66;1760781600000;1761121853000;12.25;KRANENDONK - Sailing Poland;Line Honours|IRC Overall|IRC Class 1;barche/cert/2025/ARGARG2122.json;setup
+boat;67;1760779200000;1761210752000;11.816;LIBERTINE;Line Honours|IRC Overall|IRC Class 5|IRC Double-Handed;barche/cert/2025/AUSB63.json;setup
+boat;68;1760779800000;1761216534000;12.96;Lion's Story;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/ITAROU042.json;setup
+boat;69;1760779800000;1761206148000;12.25;Long Courrier;Line Honours|IRC Overall|IRC Class 4;barche/cert/2025/ARGARG2122.json;setup
+boat;70;1760781000000;1761214222000;12.25;LUCE GUIDA;Line Honours|IRC Overall|IRC Class 2;barche/cert/2025/ARGARG2122.json;setup
+boat;71;1760778000000;1761225806000;12.25;Luke Seawalker;Line Honours Multihull|MOCRA;barche/cert/2025/ARGARG2122.json;setup
+boat;72;1760778600000;1761226807000;10.8;LUNATIKA;Line Honours|IRC Overall|IRC Class 6|IRC Double-Handed;barche/cert/2025/ITAITA16950.json;setup
+boat;73;1760780400000;1761215755000;19.98;LUNZ AM MEER;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/ITAAUT2895.json;setup
+boat;74;1760781000000;1761159039000;23.95;LUPA OF THE SEA;Line Honours|IRC Overall|IRC Class 2;barche/cert/2025/ITAGBR23N.json;setup
+boat;77;1760780400000;1761207413000;12.25;MAXITUDE;Line Honours|IRC Overall|IRC Class 3;barche/cert/2025/ARGARG2122.json;setup
+boat;78;1760778600000;1761240602000;10.8;Mistral Racing MT on BORA FAST;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/ITAGBR8250R.json;setup
+boat;79;1760779200000;1761205970000;12.24;MON ILE;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/ITAITA16677.json;setup
+boat;80;1760779800000;1761212081000;13.094;MORPHEUS;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/NEDBEL733.json;setup
+boat;81;1760778600000;1761296996000;12.25;Mowgli of Portsmouth;Line Honours|IRC Overall|IRC Class 6|IRC Double-Handed|ORC Overall|ORC 6;barche/cert/2025/ARGARG2122.json;setup
+boat;82;1760779200000;1761219705000;11.121;Mr. J;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/CROCRO4465.json;setup
+boat;83;1760778600000;1761281207000;13.98;Mrs Gump;Line Honours|ORC Overall|ORC 6;barche/cert/2025/AUTAUT2.json;setup
+boat;84;1760778600000;1761245204000;13.72;Noah 'Dimm Racing Team';Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 5;barche/cert/2025/MLTMLT4515.json;setup
+boat;85;1760779200000;1761213246000;12.19;NOISY OYSTER;Line Honours|IRC Overall|IRC Class 5;barche/cert/2025/FRAFRA9687.json;setup
+boat;86;1760779800000;1761199873000;12.205;Nola;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/ESTEST773.json;setup
+boat;87;1760781600000;1761150151000;12.25;OCEAN BREEZE;Line Honours|IRC Overall|IRC Class 1;barche/cert/2025/ARGARG2122.json;setup
+boat;88;1760780400000;1761198316000;15.815;Otra Vez;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/MLTMLT5200.json;setup
+boat;89;1760779200000;1761233590000;11.62;Phileas Fogg;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/GREGRE2030.json;setup
+boat;90;1760778000000;1761205652000;12.25;Picomole;Line Honours Multihull|MOCRA;barche/cert/2025/ARGARG2122.json;setup
+boat;91;1760778600000;1761238132000;10.313;PNEUMA;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/MLTPOL80.json;setup
+boat;92;1760779200000;1761212985000;12.5;Quo;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 5;barche/cert/2025/GBRAUT4808.json;setup
+boat;93;1760778600000;1761245416000;10.04;RAGING BEE;Line Honours|IRC Overall|IRC Class 6;barche/cert/2025/FRAFRA36884.json;setup
+boat;95;1760780400000;1761201176000;13.801;SAGOLA SPARTIVENTO;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/ITAMLT1551.json;setup
+boat;96;1760780400000;1761233276000;12.325;SAILING FACTORY 2;Line Honours|ORC Overall|ORC 3;barche/cert/2025/AUSR1200.json;setup
+boat;97;1760780400000;1761201665000;20.15;Salpare;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/GBRSWE66010.json;setup
+boat;98;1760779200000;1761288659000;12.25;SAO JORGE;Line Honours|IRC Overall|IRC Class 5;barche/cert/2025/ARGARG2122.json;setup
+boat;99;1760779200000;1761222752000;11.39;SCRICCA;Line Honours|IRC Overall|IRC Class 5|ORC Overall|ORC 6;barche/cert/2025/ITAITA31041.json;setup
+boat;100;1760780400000;1761163431000;12.25;SOLEAG;Line Honours|IRC Overall|IRC Class 3;barche/cert/2025/ARGARG2122.json;setup
+boat;102;1760778600000;1761242246000;9.79;SR Antibes Milou;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/FRAFRA38834.json;setup
+boat;103;1760780400000;1761210040000;10.97;STORMVOGEL;Line Honours|IRC Overall|IRC Class 3;barche/cert/2025/KORKOR917.json;setup
+boat;104;1760779800000;1761210218000;13.33;Ton Ton Laferla;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/MLTMLT274.json;setup
+boat;105;1760781000000;1761105751000;12.25;TULIKETTU;Line Honours|IRC Overall|IRC Class 2;barche/cert/2025/ARGARG2122.json;setup
+boat;106;1760780400000;1761207750000;12.25;UPSCALE;Line Honours|IRC Overall|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/ARGARG2122.json;setup
+boat;107;1760778600000;1761248745000;14.73;VALENTINA;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/ITAITA17885.json;setup
+boat;108;1760781000000;1761120990000;17.0;VARUNA;Line Honours|IRC Overall|IRC Class 2|ORC Overall|ORC 2;barche/cert/2025/GERGER7111.json;setup
+boat;109;1760781600000;1761084272000;17.0;VARUNA VI;Line Honours|IRC Overall|IRC Class 1|ORC Overall|ORC 2;barche/cert/2025/GERGER7111.json;setup
+boat;110;1760779800000;1761238111000;10.855;VETARA;Line Honours|ORC Overall|ORC 4;barche/cert/2025/ITAITA17942.json;setup
+boat;111;1760778600000;1761222492000;11.59;Vivace;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/MLTMLT7387.json;setup
+boat;112;1760781600000;1761159111000;12.25;Vo65 Sisi;Line Honours|IRC Overall|IRC Class 1;barche/cert/2025/ARGARG2122.json;setup
+boat;113;1760779800000;1761232328000;10.855;Voyager;Line Honours|IRC Overall|IRC Class 4;barche/cert/2025/CROCRO2872.json;setup
+boat;114;1760781600000;1761064078000;18.9;WHISPER;Line Honours|IRC Overall|IRC Class 1|ORC Overall|ORC 2;barche/cert/2025/AUSAUS13.json;setup
+boat;115;1760779200000;1761295130000;12.325;WHITE SHADOW;Line Honours|IRC Overall|IRC Class 5;barche/cert/2025/AUSR1200.json;setup
+boat;116;1760779800000;1761243455000;10.855;Windrausch;Line Honours|IRC Overall|IRC Class 4|ORC Overall|ORC 4;barche/cert/2025/CROCRO2872.json;setup
+boat;117;1760781000000;1761097641000;15.85;ZEN;Line Honours|IRC Overall|IRC Class 2|ORC Overall|ORC 2;barche/cert/2025/AUS52001.json;setup
+boat;118;1760778600000;1761216396000;10.0;ZEPHYR;Line Honours|IRC Overall|IRC Class 6|ORC Overall|ORC 6;barche/cert/2025/AUSAUS077.json;setup
+boat;12;1760781000000;1761112029000;15.85;ARKAS BLUE MOON;Line Honours|IRC Overall|IRC Class 2|ORC Overall|ORC 2;barche/cert/2025/AUS025.json;setup
+boat;21;1760780400000;1761200311000;11.8;Beymetal Team LR - TOK Sailing;Line Honours|IRC Class 3|ORC Overall|ORC 3;barche/cert/2025/CROCRO8882.json;setup
+boat;13;1760781000000;1761102187000;15.856;Arobas 2;Line Honours|IRC Overall|IRC Class 2|ORC Overall|ORC 2;barche/cert/2025/FRAFRA5200.json;setup

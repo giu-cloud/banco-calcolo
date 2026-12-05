@@ -1,0 +1,39 @@
+code;roma2018
+title;Riva XTutti
+start;42.0653;11.8063
+via;40.795;13.43;STARBOARD;0.3;Ventotene
+end;42.0653;11.8063
+barrier;41.91275;11.98952;41.91096;11.97304;Exclusion Zone 2
+barrier;41.91096;11.97304;41.91301;11.95948;Exclusion Zone 2
+barrier;41.91301;11.95948;41.91914;11.94626;Exclusion Zone 2
+barrier;41.91914;11.94626;41.92489;11.93579;Exclusion Zone 2
+barrier;41.92489;11.93579;41.936;11.92291;Exclusion Zone 2
+barrier;41.936;11.92291;41.95477;11.90317;Exclusion Zone 2
+barrier;41.95477;11.90317;41.96868;11.88927;Exclusion Zone 2
+barrier;41.96868;11.88927;41.98246;11.88154;Exclusion Zone 2
+barrier;41.98246;11.88154;41.99127;11.87794;Exclusion Zone 2
+barrier;41.99127;11.87794;42.00071;11.87759;Exclusion Zone 2
+barrier;42.00071;11.87759;41.99981;11.9739;Exclusion Zone 2
+barrier;41.99981;11.9739;41.91275;11.98952;Exclusion Zone 2
+barrier;41.41583;12.81028;41.34167;12.93056;Exclusion Zone 3
+barrier;41.34167;12.93056;41.26667;12.91667;Exclusion Zone 3
+barrier;41.26667;12.91667;41.36667;12.6;Exclusion Zone 3
+barrier;41.36667;12.6;41.45444;12.68194;Exclusion Zone 3
+barrier;41.45444;12.68194;41.41583;12.81028;Exclusion Zone 3
+barrier;42.00778;11.96833;41.975;11.92;Exclusion Zone 1
+barrier;41.975;11.92;41.91667;11.95833;Exclusion Zone 1
+barrier;41.91667;11.95833;41.98611;12.03333;Exclusion Zone 1
+barrier;41.98611;12.03333;42.01583;11.97389;Exclusion Zone 1
+barrier;42.01583;11.97389;42.00778;11.96833;Exclusion Zone 1
+t0;1523292300000
+area;med
+models;gefs
+truths;era5,gefs
+year;2018
+boat;4;1523292300000;1523461615000;10.96;53/Gastone;Line Honours|IRC 2|IRC Overall|ORC 1|ORC Overall;barche/cert/2018/ITAITA14222.json;setup
+boat;5;1523292300000;1523456169000;12.59;54/Guardamago;Line Honours|IRC 2|IRC Overall|ORC 1|ORC Overall;barche/cert/2018/ITAITA16493.json;setup
+boat;6;1523292300000;1523468517000;13.238;55/H2O;Line Honours|ORC 1|ORC Overall;barche/cert/2018/ITAITAHDUEO.json;setup
+boat;7;1523292300000;1523454410000;10.8;59/ Loli Fast;Line Honours|IRC 1|IRC Overall|ORC 1|ORC Overall;barche/cert/2018/ITAITA17300.json;setup
+boat;11;1523292300000;1523427129000;11.795;46/Sir Biss;Line Honours|IRC 1|IRC Overall|ORC 1|ORC Overall;barche/cert/2018/ITAITA14949.json;setup
+boat;12;1523292300000;1523460697000;8.6;57/Vahiné;Line Honours|IRC 1|IRC Overall;barche/cert/2018/GREGRE1403.json;setup
+boat;13;1523292300000;1523458245000;12.75;58/Villamar;Line Honours|IRC 2|IRC Overall|ORC 1|ORC Overall;barche/cert/2018/ITAITA16297.json;setup
