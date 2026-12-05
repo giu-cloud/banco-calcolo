@@ -62,10 +62,12 @@ def decode_points(msg):
     lat, lon = PTS[:, 0], PTS[:, 1]
     y = (lat - la1) / dj if jpos else (la1 - lat) / dj
     x = ((lon - lo1) % 360.0) / di
-    glob = ni * di > 359.0
+    glob = bool(ni * di > 359.0)
     j0 = np.floor(y).astype(int); i0 = np.floor(x).astype(int)
     wy = y - j0; wx = x - i0
-    out = (j0 < 0) | (j0 > nj - 1) | ((~glob) & ((i0 < 0) | (i0 > ni - 1)))
+    out = (j0 < 0) | (j0 > nj - 1)
+    if not glob:
+        out = out | (i0 < 0) | (i0 > ni - 1)
     j0 = np.clip(j0, 0, nj - 1); i0 = np.clip(i0, 0, ni - 1)
     j1 = np.minimum(j0 + 1, nj - 1); i1 = (i0 + 1) % ni if glob else np.minimum(i0 + 1, ni - 1)
     v = (f[j0, i0] * (1 - wx) * (1 - wy) + f[j0, i1] * wx * (1 - wy) + f[j1, i0] * (1 - wx) * wy + f[j1, i1] * wx * wy)
