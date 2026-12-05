@@ -1,0 +1,9 @@
+{
+ "richieste": 23400,
+ "byte": 13444355105,
+ "campi": 15600,
+ "mancanti": 0,
+ "secondi_rete": 6520.048429727554,
+ "secondi_decodifica": 160.43664455413818,
+ "secondi_totali": 281.49679613113403
+}
