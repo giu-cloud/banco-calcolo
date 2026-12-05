@@ -1,0 +1,122 @@
+# giro 4 (5/12 21:55): scala del campione, fase 2 di S8 (famiglie, partenze attive), semi 3 e 4: vero A, vero M, mosso, nessuno; nucleo 9e6c354
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+F2S8A 151miglia2026 era5 A0r8 medio misurata 3,4
+F2S8A 151miglia2026 era5 A0r8 medio misurata 3,4 - -48
+F2S8A aegean6002023 era5 A0r8 medio misurata 3,4
+F2S8A aegean6002023 era5 A0r8 medio misurata 3,4 - -48
+F2S8A aegean6002024 era5 A0r8 medio misurata 3,4
+F2S8A aegean6002024 era5 A0r8 medio misurata 3,4 - -48
+F2S8A aegean6002025 era5 A0r8 medio misurata 3,4
+F2S8A aegean6002025 era5 A0r8 medio misurata 3,4 - -48
+F2S8A loropiana2025 era5 A0r8 medio misurata 3,4
+F2S8A loropiana2025 era5 A0r8 medio misurata 3,4 - -48
+F2S8A loropiana2026 era5 A0r8 medio misurata 3,4
+F2S8A loropiana2026 era5 A0r8 medio misurata 3,4 - -48
+F2S8A lungabolina2024 era5 A0r8 medio misurata 3,4
+F2S8A lungabolina2024 era5 A0r8 medio misurata 3,4 - -48
+F2S8A lungabolina2025 era5 A0r8 medio misurata 3,4
+F2S8A lungabolina2025 era5 A0r8 medio misurata 3,4 - -48
+F2S8A pm2023 era5 A0r8 medio misurata 3,4
+F2S8A pm2023 era5 A0r8 medio misurata 3,4 - -48
+F2S8A pm2024 era5 A0r8 medio misurata 3,4
+F2S8A pm2024 era5 A0r8 medio misurata 3,4 - -48
+F2S8A pm2025 era5 A0r8 medio misurata 3,4
+F2S8A pm2025 era5 A0r8 medio misurata 3,4 - -48
+F2S8A rmsr2023 era5 A0r8 medio misurata 3,4
+F2S8A rmsr2023 era5 A0r8 medio misurata 3,4 - -48
+F2S8A rmsr2024 era5 A0r8 medio misurata 3,4
+F2S8A rmsr2024 era5 A0r8 medio misurata 3,4 - -48
+F2S8A tregolfi24 era5 A0r8 medio misurata 3,4
+F2S8A tregolfi24 era5 A0r8 medio misurata 3,4 - -48
+F2S8A tregolfi25 era5 A0r8 medio misurata 3,4
+F2S8A tregolfi25 era5 A0r8 medio misurata 3,4 - -48
+F2S8M 151miglia2026 media:gfs A0r8 medio misurata 3,4
+F2S8M 151miglia2026 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M aegean6002023 media:gfs A0r8 medio misurata 3,4
+F2S8M aegean6002023 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M aegean6002024 media:gfs A0r8 medio misurata 3,4
+F2S8M aegean6002024 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M aegean6002025 media:gfs A0r8 medio misurata 3,4
+F2S8M aegean6002025 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M loropiana2025 media:gfs A0r8 medio misurata 3,4
+F2S8M loropiana2025 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M loropiana2026 media:gfs A0r8 medio misurata 3,4
+F2S8M loropiana2026 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M lungabolina2024 media:gfs A0r8 medio misurata 3,4
+F2S8M lungabolina2024 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M lungabolina2025 media:gfs A0r8 medio misurata 3,4
+F2S8M lungabolina2025 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M pm2023 media:gfs A0r8 medio misurata 3,4
+F2S8M pm2023 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M pm2024 media:gfs A0r8 medio misurata 3,4
+F2S8M pm2024 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M pm2025 media:gfs A0r8 medio misurata 3,4
+F2S8M pm2025 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M rmsr2023 media:gfs A0r8 medio misurata 3,4
+F2S8M rmsr2023 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M rmsr2024 media:gfs A0r8 medio misurata 3,4
+F2S8M rmsr2024 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M tregolfi24 media:gfs A0r8 medio misurata 3,4
+F2S8M tregolfi24 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8M tregolfi25 media:gfs A0r8 medio misurata 3,4
+F2S8M tregolfi25 media:gfs A0r8 medio misurata 3,4 - -48
+F2S8mo 151miglia2026 era5 A0r8 mosso misurata 3,4
+F2S8mo 151miglia2026 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo aegean6002023 era5 A0r8 mosso misurata 3,4
+F2S8mo aegean6002023 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo aegean6002024 era5 A0r8 mosso misurata 3,4
+F2S8mo aegean6002024 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo aegean6002025 era5 A0r8 mosso misurata 3,4
+F2S8mo aegean6002025 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo loropiana2025 era5 A0r8 mosso misurata 3,4
+F2S8mo loropiana2025 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo loropiana2026 era5 A0r8 mosso misurata 3,4
+F2S8mo loropiana2026 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo lungabolina2024 era5 A0r8 mosso misurata 3,4
+F2S8mo lungabolina2024 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo lungabolina2025 era5 A0r8 mosso misurata 3,4
+F2S8mo lungabolina2025 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo pm2023 era5 A0r8 mosso misurata 3,4
+F2S8mo pm2023 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo pm2024 era5 A0r8 mosso misurata 3,4
+F2S8mo pm2024 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo pm2025 era5 A0r8 mosso misurata 3,4
+F2S8mo pm2025 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo rmsr2023 era5 A0r8 mosso misurata 3,4
+F2S8mo rmsr2023 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo rmsr2024 era5 A0r8 mosso misurata 3,4
+F2S8mo rmsr2024 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo tregolfi24 era5 A0r8 mosso misurata 3,4
+F2S8mo tregolfi24 era5 A0r8 mosso misurata 3,4 - -48
+F2S8mo tregolfi25 era5 A0r8 mosso misurata 3,4
+F2S8mo tregolfi25 era5 A0r8 mosso misurata 3,4 - -48
+F2S8ne 151miglia2026 era5 A0r8 nessuno misurata 3,4
+F2S8ne 151miglia2026 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne aegean6002023 era5 A0r8 nessuno misurata 3,4
+F2S8ne aegean6002023 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne aegean6002024 era5 A0r8 nessuno misurata 3,4
+F2S8ne aegean6002024 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne aegean6002025 era5 A0r8 nessuno misurata 3,4
+F2S8ne aegean6002025 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne loropiana2025 era5 A0r8 nessuno misurata 3,4
+F2S8ne loropiana2025 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne loropiana2026 era5 A0r8 nessuno misurata 3,4
+F2S8ne loropiana2026 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne lungabolina2024 era5 A0r8 nessuno misurata 3,4
+F2S8ne lungabolina2024 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne lungabolina2025 era5 A0r8 nessuno misurata 3,4
+F2S8ne lungabolina2025 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne pm2023 era5 A0r8 nessuno misurata 3,4
+F2S8ne pm2023 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne pm2024 era5 A0r8 nessuno misurata 3,4
+F2S8ne pm2024 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne pm2025 era5 A0r8 nessuno misurata 3,4
+F2S8ne pm2025 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne rmsr2023 era5 A0r8 nessuno misurata 3,4
+F2S8ne rmsr2023 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne rmsr2024 era5 A0r8 nessuno misurata 3,4
+F2S8ne rmsr2024 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne tregolfi24 era5 A0r8 nessuno misurata 3,4
+F2S8ne tregolfi24 era5 A0r8 nessuno misurata 3,4 - -48
+F2S8ne tregolfi25 era5 A0r8 nessuno misurata 3,4
+F2S8ne tregolfi25 era5 A0r8 nessuno misurata 3,4 - -48

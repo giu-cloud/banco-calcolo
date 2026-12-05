@@ -1,2 +1,2 @@
-# giro 3 (5/12 19:35): scala del campione, fase 1 di S8 (famiglie, partenze attive) e S9 (guardia, tutte), nucleo 9e6c354; parte dopo la fase 2
-compiti/scala8_S8S9.txt
+# giro 4 (5/12 22:00): scala del campione, fase 2 di S8 (famiglie, partenze attive), semi 3 e 4, quattro veri; nucleo 9e6c354
+compiti/fase2_S8.txt
