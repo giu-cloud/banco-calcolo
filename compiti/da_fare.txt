@@ -1,5 +1,2 @@
-# giro 2 (5/12 18:05): scala del campione, fase 2 (S6 e S7 = barca 11), semi 3 e 4; via di Giano alle 17:46
-compiti/fase2_A.txt
-compiti/fase2_M.txt
-compiti/fase2_mosso.txt
-compiti/fase2_nessuno.txt
+# giro 3 (5/12 19:35): scala del campione, fase 1 di S8 (famiglie, partenze attive) e S9 (guardia, tutte), nucleo 9e6c354; parte dopo la fase 2
+compiti/scala8_S8S9.txt

@@ -1,0 +1,98 @@
+# Scala del campione, fase 1 (5/12, nucleo 9e6c354): S8 famiglie (A0r8, partenze attive) e S9 guardia (A0r9, tutte), semi 1 e 2.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+S9 151miglia2018 era5 A0r9 medio misurata 1,2
+S9 151miglia2018 era5 A0r9 medio misurata 1,2 - -48
+S9 151miglia2019 era5 A0r9 medio misurata 1,2
+S9 151miglia2019 era5 A0r9 medio misurata 1,2 - -48
+S9 151miglia2022 era5 A0r9 medio misurata 1,2
+S9 151miglia2022 era5 A0r9 medio misurata 1,2 - -48
+S8 151miglia2026 era5 A0r8 medio misurata 1,2
+S9 151miglia2026 era5 A0r9 medio misurata 1,2
+S8 151miglia2026 era5 A0r8 medio misurata 1,2 - -48
+S9 151miglia2026 era5 A0r9 medio misurata 1,2 - -48
+S9 aegean6002022 era5 A0r9 medio misurata 1,2
+S9 aegean6002022 era5 A0r9 medio misurata 1,2 - -48
+S8 aegean6002023 era5 A0r8 medio misurata 1,2
+S9 aegean6002023 era5 A0r9 medio misurata 1,2
+S8 aegean6002023 era5 A0r8 medio misurata 1,2 - -48
+S9 aegean6002023 era5 A0r9 medio misurata 1,2 - -48
+S8 aegean6002024 era5 A0r8 medio misurata 1,2
+S9 aegean6002024 era5 A0r9 medio misurata 1,2
+S8 aegean6002024 era5 A0r8 medio misurata 1,2 - -48
+S9 aegean6002024 era5 A0r9 medio misurata 1,2 - -48
+S8 aegean6002025 era5 A0r8 medio misurata 1,2
+S9 aegean6002025 era5 A0r9 medio misurata 1,2
+S8 aegean6002025 era5 A0r8 medio misurata 1,2 - -48
+S9 aegean6002025 era5 A0r9 medio misurata 1,2 - -48
+S8 loropiana2025 era5 A0r8 medio misurata 1,2
+S9 loropiana2025 era5 A0r9 medio misurata 1,2
+S8 loropiana2025 era5 A0r8 medio misurata 1,2 - -48
+S9 loropiana2025 era5 A0r9 medio misurata 1,2 - -48
+S8 loropiana2026 era5 A0r8 medio misurata 1,2
+S9 loropiana2026 era5 A0r9 medio misurata 1,2
+S8 loropiana2026 era5 A0r8 medio misurata 1,2 - -48
+S9 loropiana2026 era5 A0r9 medio misurata 1,2 - -48
+S8 lungabolina2024 era5 A0r8 medio misurata 1,2
+S9 lungabolina2024 era5 A0r9 medio misurata 1,2
+S8 lungabolina2024 era5 A0r8 medio misurata 1,2 - -48
+S9 lungabolina2024 era5 A0r9 medio misurata 1,2 - -48
+S8 lungabolina2025 era5 A0r8 medio misurata 1,2
+S9 lungabolina2025 era5 A0r9 medio misurata 1,2
+S8 lungabolina2025 era5 A0r8 medio misurata 1,2 - -48
+S9 lungabolina2025 era5 A0r9 medio misurata 1,2 - -48
+S9 pm2018 era5 A0r9 medio misurata 1,2
+S9 pm2018 era5 A0r9 medio misurata 1,2 - -48
+S9 pm2019 era5 A0r9 medio misurata 1,2
+S9 pm2019 era5 A0r9 medio misurata 1,2 - -48
+S9 pm2021 era5 A0r9 medio misurata 1,2
+S9 pm2021 era5 A0r9 medio misurata 1,2 - -48
+S9 pm2022 era5 A0r9 medio misurata 1,2
+S9 pm2022 era5 A0r9 medio misurata 1,2 - -48
+S8 pm2023 era5 A0r8 medio misurata 1,2
+S9 pm2023 era5 A0r9 medio misurata 1,2
+S8 pm2023 era5 A0r8 medio misurata 1,2 - -48
+S9 pm2023 era5 A0r9 medio misurata 1,2 - -48
+S8 pm2024 era5 A0r8 medio misurata 1,2
+S9 pm2024 era5 A0r9 medio misurata 1,2
+S8 pm2024 era5 A0r8 medio misurata 1,2 - -48
+S9 pm2024 era5 A0r9 medio misurata 1,2 - -48
+S8 pm2025 era5 A0r8 medio misurata 1,2
+S9 pm2025 era5 A0r9 medio misurata 1,2
+S8 pm2025 era5 A0r8 medio misurata 1,2 - -48
+S9 pm2025 era5 A0r9 medio misurata 1,2 - -48
+S9 rmsr2018 era5 A0r9 medio misurata 1,2
+S9 rmsr2018 era5 A0r9 medio misurata 1,2 - -48
+S9 rmsr2019 era5 A0r9 medio misurata 1,2
+S9 rmsr2019 era5 A0r9 medio misurata 1,2 - -48
+S9 rmsr2020 era5 A0r9 medio misurata 1,2
+S9 rmsr2020 era5 A0r9 medio misurata 1,2 - -48
+S8 rmsr2023 era5 A0r8 medio misurata 1,2
+S9 rmsr2023 era5 A0r9 medio misurata 1,2
+S8 rmsr2023 era5 A0r8 medio misurata 1,2 - -48
+S9 rmsr2023 era5 A0r9 medio misurata 1,2 - -48
+S8 rmsr2024 era5 A0r8 medio misurata 1,2
+S9 rmsr2024 era5 A0r9 medio misurata 1,2
+S8 rmsr2024 era5 A0r8 medio misurata 1,2 - -48
+S9 rmsr2024 era5 A0r9 medio misurata 1,2 - -48
+S9 roma2018 era5 A0r9 medio misurata 1,2
+S9 roma2018 era5 A0r9 medio misurata 1,2 - -48
+S9 roma2021 era5 A0r9 medio misurata 1,2
+S9 roma2021 era5 A0r9 medio misurata 1,2 - -48
+S9 romagiraglia2018 era5 A0r9 medio misurata 1,2
+S9 romagiraglia2018 era5 A0r9 medio misurata 1,2 - -48
+S9 romagiraglia2019 era5 A0r9 medio misurata 1,2
+S9 romagiraglia2019 era5 A0r9 medio misurata 1,2 - -48
+S9 romagiraglia2021 era5 A0r9 medio misurata 1,2
+S9 romagiraglia2021 era5 A0r9 medio misurata 1,2 - -48
+S9 tregolfi2018 era5 A0r9 medio misurata 1,2
+S9 tregolfi2018 era5 A0r9 medio misurata 1,2 - -48
+S9 tregolfi23 era5 A0r9 medio misurata 1,2
+S9 tregolfi23 era5 A0r9 medio misurata 1,2 - -48
+S8 tregolfi24 era5 A0r8 medio misurata 1,2
+S9 tregolfi24 era5 A0r9 medio misurata 1,2
+S8 tregolfi24 era5 A0r8 medio misurata 1,2 - -48
+S9 tregolfi24 era5 A0r9 medio misurata 1,2 - -48
+S8 tregolfi25 era5 A0r8 medio misurata 1,2
+S9 tregolfi25 era5 A0r9 medio misurata 1,2
+S8 tregolfi25 era5 A0r8 medio misurata 1,2 - -48
+S9 tregolfi25 era5 A0r9 medio misurata 1,2 - -48
