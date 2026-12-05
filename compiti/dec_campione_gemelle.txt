@@ -1,0 +1,332 @@
+# Banco delle decisioni (5/12): campione e quattro gemelle con le stime su ogni rivalutazione (STIME=1), semi 1 e 2.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+D 151miglia2018 era5 A0 medio misurata 1,2
+D 151miglia2018 era5 A0x medio misurata 1,2
+D 151miglia2018 era5 A0x2 medio misurata 1,2
+D 151miglia2018 era5 A0x3 medio misurata 1,2
+D 151miglia2018 era5 A0x4 medio misurata 1,2
+D 151miglia2018 era5 A0 medio misurata 1,2 - -48
+D 151miglia2018 era5 A0x medio misurata 1,2 - -48
+D 151miglia2018 era5 A0x2 medio misurata 1,2 - -48
+D 151miglia2018 era5 A0x3 medio misurata 1,2 - -48
+D 151miglia2018 era5 A0x4 medio misurata 1,2 - -48
+D 151miglia2019 era5 A0 medio misurata 1,2
+D 151miglia2019 era5 A0x medio misurata 1,2
+D 151miglia2019 era5 A0x2 medio misurata 1,2
+D 151miglia2019 era5 A0x3 medio misurata 1,2
+D 151miglia2019 era5 A0x4 medio misurata 1,2
+D 151miglia2019 era5 A0 medio misurata 1,2 - -48
+D 151miglia2019 era5 A0x medio misurata 1,2 - -48
+D 151miglia2019 era5 A0x2 medio misurata 1,2 - -48
+D 151miglia2019 era5 A0x3 medio misurata 1,2 - -48
+D 151miglia2019 era5 A0x4 medio misurata 1,2 - -48
+D 151miglia2022 era5 A0 medio misurata 1,2
+D 151miglia2022 era5 A0x medio misurata 1,2
+D 151miglia2022 era5 A0x2 medio misurata 1,2
+D 151miglia2022 era5 A0x3 medio misurata 1,2
+D 151miglia2022 era5 A0x4 medio misurata 1,2
+D 151miglia2022 era5 A0 medio misurata 1,2 - -48
+D 151miglia2022 era5 A0x medio misurata 1,2 - -48
+D 151miglia2022 era5 A0x2 medio misurata 1,2 - -48
+D 151miglia2022 era5 A0x3 medio misurata 1,2 - -48
+D 151miglia2022 era5 A0x4 medio misurata 1,2 - -48
+D 151miglia2026 era5 A0 medio misurata 1,2
+D 151miglia2026 era5 A0x medio misurata 1,2
+D 151miglia2026 era5 A0x2 medio misurata 1,2
+D 151miglia2026 era5 A0x3 medio misurata 1,2
+D 151miglia2026 era5 A0x4 medio misurata 1,2
+D 151miglia2026 era5 A0 medio misurata 1,2 - -48
+D 151miglia2026 era5 A0x medio misurata 1,2 - -48
+D 151miglia2026 era5 A0x2 medio misurata 1,2 - -48
+D 151miglia2026 era5 A0x3 medio misurata 1,2 - -48
+D 151miglia2026 era5 A0x4 medio misurata 1,2 - -48
+D aegean6002022 era5 A0 medio misurata 1,2
+D aegean6002022 era5 A0x medio misurata 1,2
+D aegean6002022 era5 A0x2 medio misurata 1,2
+D aegean6002022 era5 A0x3 medio misurata 1,2
+D aegean6002022 era5 A0x4 medio misurata 1,2
+D aegean6002022 era5 A0 medio misurata 1,2 - -48
+D aegean6002022 era5 A0x medio misurata 1,2 - -48
+D aegean6002022 era5 A0x2 medio misurata 1,2 - -48
+D aegean6002022 era5 A0x3 medio misurata 1,2 - -48
+D aegean6002022 era5 A0x4 medio misurata 1,2 - -48
+D aegean6002023 era5 A0 medio misurata 1,2
+D aegean6002023 era5 A0x medio misurata 1,2
+D aegean6002023 era5 A0x2 medio misurata 1,2
+D aegean6002023 era5 A0x3 medio misurata 1,2
+D aegean6002023 era5 A0x4 medio misurata 1,2
+D aegean6002023 era5 A0 medio misurata 1,2 - -48
+D aegean6002023 era5 A0x medio misurata 1,2 - -48
+D aegean6002023 era5 A0x2 medio misurata 1,2 - -48
+D aegean6002023 era5 A0x3 medio misurata 1,2 - -48
+D aegean6002023 era5 A0x4 medio misurata 1,2 - -48
+D aegean6002024 era5 A0 medio misurata 1,2
+D aegean6002024 era5 A0x medio misurata 1,2
+D aegean6002024 era5 A0x2 medio misurata 1,2
+D aegean6002024 era5 A0x3 medio misurata 1,2
+D aegean6002024 era5 A0x4 medio misurata 1,2
+D aegean6002024 era5 A0 medio misurata 1,2 - -48
+D aegean6002024 era5 A0x medio misurata 1,2 - -48
+D aegean6002024 era5 A0x2 medio misurata 1,2 - -48
+D aegean6002024 era5 A0x3 medio misurata 1,2 - -48
+D aegean6002024 era5 A0x4 medio misurata 1,2 - -48
+D aegean6002025 era5 A0 medio misurata 1,2
+D aegean6002025 era5 A0x medio misurata 1,2
+D aegean6002025 era5 A0x2 medio misurata 1,2
+D aegean6002025 era5 A0x3 medio misurata 1,2
+D aegean6002025 era5 A0x4 medio misurata 1,2
+D aegean6002025 era5 A0 medio misurata 1,2 - -48
+D aegean6002025 era5 A0x medio misurata 1,2 - -48
+D aegean6002025 era5 A0x2 medio misurata 1,2 - -48
+D aegean6002025 era5 A0x3 medio misurata 1,2 - -48
+D aegean6002025 era5 A0x4 medio misurata 1,2 - -48
+D loropiana2025 era5 A0 medio misurata 1,2
+D loropiana2025 era5 A0x medio misurata 1,2
+D loropiana2025 era5 A0x2 medio misurata 1,2
+D loropiana2025 era5 A0x3 medio misurata 1,2
+D loropiana2025 era5 A0x4 medio misurata 1,2
+D loropiana2025 era5 A0 medio misurata 1,2 - -48
+D loropiana2025 era5 A0x medio misurata 1,2 - -48
+D loropiana2025 era5 A0x2 medio misurata 1,2 - -48
+D loropiana2025 era5 A0x3 medio misurata 1,2 - -48
+D loropiana2025 era5 A0x4 medio misurata 1,2 - -48
+D loropiana2026 era5 A0 medio misurata 1,2
+D loropiana2026 era5 A0x medio misurata 1,2
+D loropiana2026 era5 A0x2 medio misurata 1,2
+D loropiana2026 era5 A0x3 medio misurata 1,2
+D loropiana2026 era5 A0x4 medio misurata 1,2
+D loropiana2026 era5 A0 medio misurata 1,2 - -48
+D loropiana2026 era5 A0x medio misurata 1,2 - -48
+D loropiana2026 era5 A0x2 medio misurata 1,2 - -48
+D loropiana2026 era5 A0x3 medio misurata 1,2 - -48
+D loropiana2026 era5 A0x4 medio misurata 1,2 - -48
+D lungabolina2024 era5 A0 medio misurata 1,2
+D lungabolina2024 era5 A0x medio misurata 1,2
+D lungabolina2024 era5 A0x2 medio misurata 1,2
+D lungabolina2024 era5 A0x3 medio misurata 1,2
+D lungabolina2024 era5 A0x4 medio misurata 1,2
+D lungabolina2024 era5 A0 medio misurata 1,2 - -48
+D lungabolina2024 era5 A0x medio misurata 1,2 - -48
+D lungabolina2024 era5 A0x2 medio misurata 1,2 - -48
+D lungabolina2024 era5 A0x3 medio misurata 1,2 - -48
+D lungabolina2024 era5 A0x4 medio misurata 1,2 - -48
+D lungabolina2025 era5 A0 medio misurata 1,2
+D lungabolina2025 era5 A0x medio misurata 1,2
+D lungabolina2025 era5 A0x2 medio misurata 1,2
+D lungabolina2025 era5 A0x3 medio misurata 1,2
+D lungabolina2025 era5 A0x4 medio misurata 1,2
+D lungabolina2025 era5 A0 medio misurata 1,2 - -48
+D lungabolina2025 era5 A0x medio misurata 1,2 - -48
+D lungabolina2025 era5 A0x2 medio misurata 1,2 - -48
+D lungabolina2025 era5 A0x3 medio misurata 1,2 - -48
+D lungabolina2025 era5 A0x4 medio misurata 1,2 - -48
+D pm2018 era5 A0 medio misurata 1,2
+D pm2018 era5 A0x medio misurata 1,2
+D pm2018 era5 A0x2 medio misurata 1,2
+D pm2018 era5 A0x3 medio misurata 1,2
+D pm2018 era5 A0x4 medio misurata 1,2
+D pm2018 era5 A0 medio misurata 1,2 - -48
+D pm2018 era5 A0x medio misurata 1,2 - -48
+D pm2018 era5 A0x2 medio misurata 1,2 - -48
+D pm2018 era5 A0x3 medio misurata 1,2 - -48
+D pm2018 era5 A0x4 medio misurata 1,2 - -48
+D pm2019 era5 A0 medio misurata 1,2
+D pm2019 era5 A0x medio misurata 1,2
+D pm2019 era5 A0x2 medio misurata 1,2
+D pm2019 era5 A0x3 medio misurata 1,2
+D pm2019 era5 A0x4 medio misurata 1,2
+D pm2019 era5 A0 medio misurata 1,2 - -48
+D pm2019 era5 A0x medio misurata 1,2 - -48
+D pm2019 era5 A0x2 medio misurata 1,2 - -48
+D pm2019 era5 A0x3 medio misurata 1,2 - -48
+D pm2019 era5 A0x4 medio misurata 1,2 - -48
+D pm2021 era5 A0 medio misurata 1,2
+D pm2021 era5 A0x medio misurata 1,2
+D pm2021 era5 A0x2 medio misurata 1,2
+D pm2021 era5 A0x3 medio misurata 1,2
+D pm2021 era5 A0x4 medio misurata 1,2
+D pm2021 era5 A0 medio misurata 1,2 - -48
+D pm2021 era5 A0x medio misurata 1,2 - -48
+D pm2021 era5 A0x2 medio misurata 1,2 - -48
+D pm2021 era5 A0x3 medio misurata 1,2 - -48
+D pm2021 era5 A0x4 medio misurata 1,2 - -48
+D pm2022 era5 A0 medio misurata 1,2
+D pm2022 era5 A0x medio misurata 1,2
+D pm2022 era5 A0x2 medio misurata 1,2
+D pm2022 era5 A0x3 medio misurata 1,2
+D pm2022 era5 A0x4 medio misurata 1,2
+D pm2022 era5 A0 medio misurata 1,2 - -48
+D pm2022 era5 A0x medio misurata 1,2 - -48
+D pm2022 era5 A0x2 medio misurata 1,2 - -48
+D pm2022 era5 A0x3 medio misurata 1,2 - -48
+D pm2022 era5 A0x4 medio misurata 1,2 - -48
+D pm2023 era5 A0 medio misurata 1,2
+D pm2023 era5 A0x medio misurata 1,2
+D pm2023 era5 A0x2 medio misurata 1,2
+D pm2023 era5 A0x3 medio misurata 1,2
+D pm2023 era5 A0x4 medio misurata 1,2
+D pm2023 era5 A0 medio misurata 1,2 - -48
+D pm2023 era5 A0x medio misurata 1,2 - -48
+D pm2023 era5 A0x2 medio misurata 1,2 - -48
+D pm2023 era5 A0x3 medio misurata 1,2 - -48
+D pm2023 era5 A0x4 medio misurata 1,2 - -48
+D pm2024 era5 A0 medio misurata 1,2
+D pm2024 era5 A0x medio misurata 1,2
+D pm2024 era5 A0x2 medio misurata 1,2
+D pm2024 era5 A0x3 medio misurata 1,2
+D pm2024 era5 A0x4 medio misurata 1,2
+D pm2024 era5 A0 medio misurata 1,2 - -48
+D pm2024 era5 A0x medio misurata 1,2 - -48
+D pm2024 era5 A0x2 medio misurata 1,2 - -48
+D pm2024 era5 A0x3 medio misurata 1,2 - -48
+D pm2024 era5 A0x4 medio misurata 1,2 - -48
+D pm2025 era5 A0 medio misurata 1,2
+D pm2025 era5 A0x medio misurata 1,2
+D pm2025 era5 A0x2 medio misurata 1,2
+D pm2025 era5 A0x3 medio misurata 1,2
+D pm2025 era5 A0x4 medio misurata 1,2
+D pm2025 era5 A0 medio misurata 1,2 - -48
+D pm2025 era5 A0x medio misurata 1,2 - -48
+D pm2025 era5 A0x2 medio misurata 1,2 - -48
+D pm2025 era5 A0x3 medio misurata 1,2 - -48
+D pm2025 era5 A0x4 medio misurata 1,2 - -48
+D rmsr2018 era5 A0 medio misurata 1,2
+D rmsr2018 era5 A0x medio misurata 1,2
+D rmsr2018 era5 A0x2 medio misurata 1,2
+D rmsr2018 era5 A0x3 medio misurata 1,2
+D rmsr2018 era5 A0x4 medio misurata 1,2
+D rmsr2018 era5 A0 medio misurata 1,2 - -48
+D rmsr2018 era5 A0x medio misurata 1,2 - -48
+D rmsr2018 era5 A0x2 medio misurata 1,2 - -48
+D rmsr2018 era5 A0x3 medio misurata 1,2 - -48
+D rmsr2018 era5 A0x4 medio misurata 1,2 - -48
+D rmsr2019 era5 A0 medio misurata 1,2
+D rmsr2019 era5 A0x medio misurata 1,2
+D rmsr2019 era5 A0x2 medio misurata 1,2
+D rmsr2019 era5 A0x3 medio misurata 1,2
+D rmsr2019 era5 A0x4 medio misurata 1,2
+D rmsr2019 era5 A0 medio misurata 1,2 - -48
+D rmsr2019 era5 A0x medio misurata 1,2 - -48
+D rmsr2019 era5 A0x2 medio misurata 1,2 - -48
+D rmsr2019 era5 A0x3 medio misurata 1,2 - -48
+D rmsr2019 era5 A0x4 medio misurata 1,2 - -48
+D rmsr2020 era5 A0 medio misurata 1,2
+D rmsr2020 era5 A0x medio misurata 1,2
+D rmsr2020 era5 A0x2 medio misurata 1,2
+D rmsr2020 era5 A0x3 medio misurata 1,2
+D rmsr2020 era5 A0x4 medio misurata 1,2
+D rmsr2020 era5 A0 medio misurata 1,2 - -48
+D rmsr2020 era5 A0x medio misurata 1,2 - -48
+D rmsr2020 era5 A0x2 medio misurata 1,2 - -48
+D rmsr2020 era5 A0x3 medio misurata 1,2 - -48
+D rmsr2020 era5 A0x4 medio misurata 1,2 - -48
+D rmsr2023 era5 A0 medio misurata 1,2
+D rmsr2023 era5 A0x medio misurata 1,2
+D rmsr2023 era5 A0x2 medio misurata 1,2
+D rmsr2023 era5 A0x3 medio misurata 1,2
+D rmsr2023 era5 A0x4 medio misurata 1,2
+D rmsr2023 era5 A0 medio misurata 1,2 - -48
+D rmsr2023 era5 A0x medio misurata 1,2 - -48
+D rmsr2023 era5 A0x2 medio misurata 1,2 - -48
+D rmsr2023 era5 A0x3 medio misurata 1,2 - -48
+D rmsr2023 era5 A0x4 medio misurata 1,2 - -48
+D rmsr2024 era5 A0 medio misurata 1,2
+D rmsr2024 era5 A0x medio misurata 1,2
+D rmsr2024 era5 A0x2 medio misurata 1,2
+D rmsr2024 era5 A0x3 medio misurata 1,2
+D rmsr2024 era5 A0x4 medio misurata 1,2
+D rmsr2024 era5 A0 medio misurata 1,2 - -48
+D rmsr2024 era5 A0x medio misurata 1,2 - -48
+D rmsr2024 era5 A0x2 medio misurata 1,2 - -48
+D rmsr2024 era5 A0x3 medio misurata 1,2 - -48
+D rmsr2024 era5 A0x4 medio misurata 1,2 - -48
+D roma2018 era5 A0 medio misurata 1,2
+D roma2018 era5 A0x medio misurata 1,2
+D roma2018 era5 A0x2 medio misurata 1,2
+D roma2018 era5 A0x3 medio misurata 1,2
+D roma2018 era5 A0x4 medio misurata 1,2
+D roma2018 era5 A0 medio misurata 1,2 - -48
+D roma2018 era5 A0x medio misurata 1,2 - -48
+D roma2018 era5 A0x2 medio misurata 1,2 - -48
+D roma2018 era5 A0x3 medio misurata 1,2 - -48
+D roma2018 era5 A0x4 medio misurata 1,2 - -48
+D roma2021 era5 A0 medio misurata 1,2
+D roma2021 era5 A0x medio misurata 1,2
+D roma2021 era5 A0x2 medio misurata 1,2
+D roma2021 era5 A0x3 medio misurata 1,2
+D roma2021 era5 A0x4 medio misurata 1,2
+D roma2021 era5 A0 medio misurata 1,2 - -48
+D roma2021 era5 A0x medio misurata 1,2 - -48
+D roma2021 era5 A0x2 medio misurata 1,2 - -48
+D roma2021 era5 A0x3 medio misurata 1,2 - -48
+D roma2021 era5 A0x4 medio misurata 1,2 - -48
+D romagiraglia2018 era5 A0 medio misurata 1,2
+D romagiraglia2018 era5 A0x medio misurata 1,2
+D romagiraglia2018 era5 A0x2 medio misurata 1,2
+D romagiraglia2018 era5 A0x3 medio misurata 1,2
+D romagiraglia2018 era5 A0x4 medio misurata 1,2
+D romagiraglia2018 era5 A0 medio misurata 1,2 - -48
+D romagiraglia2018 era5 A0x medio misurata 1,2 - -48
+D romagiraglia2018 era5 A0x2 medio misurata 1,2 - -48
+D romagiraglia2018 era5 A0x3 medio misurata 1,2 - -48
+D romagiraglia2018 era5 A0x4 medio misurata 1,2 - -48
+D romagiraglia2019 era5 A0 medio misurata 1,2
+D romagiraglia2019 era5 A0x medio misurata 1,2
+D romagiraglia2019 era5 A0x2 medio misurata 1,2
+D romagiraglia2019 era5 A0x3 medio misurata 1,2
+D romagiraglia2019 era5 A0x4 medio misurata 1,2
+D romagiraglia2019 era5 A0 medio misurata 1,2 - -48
+D romagiraglia2019 era5 A0x medio misurata 1,2 - -48
+D romagiraglia2019 era5 A0x2 medio misurata 1,2 - -48
+D romagiraglia2019 era5 A0x3 medio misurata 1,2 - -48
+D romagiraglia2019 era5 A0x4 medio misurata 1,2 - -48
+D romagiraglia2021 era5 A0 medio misurata 1,2
+D romagiraglia2021 era5 A0x medio misurata 1,2
+D romagiraglia2021 era5 A0x2 medio misurata 1,2
+D romagiraglia2021 era5 A0x3 medio misurata 1,2
+D romagiraglia2021 era5 A0x4 medio misurata 1,2
+D romagiraglia2021 era5 A0 medio misurata 1,2 - -48
+D romagiraglia2021 era5 A0x medio misurata 1,2 - -48
+D romagiraglia2021 era5 A0x2 medio misurata 1,2 - -48
+D romagiraglia2021 era5 A0x3 medio misurata 1,2 - -48
+D romagiraglia2021 era5 A0x4 medio misurata 1,2 - -48
+D tregolfi2018 era5 A0 medio misurata 1,2
+D tregolfi2018 era5 A0x medio misurata 1,2
+D tregolfi2018 era5 A0x2 medio misurata 1,2
+D tregolfi2018 era5 A0x3 medio misurata 1,2
+D tregolfi2018 era5 A0x4 medio misurata 1,2
+D tregolfi2018 era5 A0 medio misurata 1,2 - -48
+D tregolfi2018 era5 A0x medio misurata 1,2 - -48
+D tregolfi2018 era5 A0x2 medio misurata 1,2 - -48
+D tregolfi2018 era5 A0x3 medio misurata 1,2 - -48
+D tregolfi2018 era5 A0x4 medio misurata 1,2 - -48
+D tregolfi23 era5 A0 medio misurata 1,2
+D tregolfi23 era5 A0x medio misurata 1,2
+D tregolfi23 era5 A0x2 medio misurata 1,2
+D tregolfi23 era5 A0x3 medio misurata 1,2
+D tregolfi23 era5 A0x4 medio misurata 1,2
+D tregolfi23 era5 A0 medio misurata 1,2 - -48
+D tregolfi23 era5 A0x medio misurata 1,2 - -48
+D tregolfi23 era5 A0x2 medio misurata 1,2 - -48
+D tregolfi23 era5 A0x3 medio misurata 1,2 - -48
+D tregolfi23 era5 A0x4 medio misurata 1,2 - -48
+D tregolfi24 era5 A0 medio misurata 1,2
+D tregolfi24 era5 A0x medio misurata 1,2
+D tregolfi24 era5 A0x2 medio misurata 1,2
+D tregolfi24 era5 A0x3 medio misurata 1,2
+D tregolfi24 era5 A0x4 medio misurata 1,2
+D tregolfi24 era5 A0 medio misurata 1,2 - -48
+D tregolfi24 era5 A0x medio misurata 1,2 - -48
+D tregolfi24 era5 A0x2 medio misurata 1,2 - -48
+D tregolfi24 era5 A0x3 medio misurata 1,2 - -48
+D tregolfi24 era5 A0x4 medio misurata 1,2 - -48
+D tregolfi25 era5 A0 medio misurata 1,2
+D tregolfi25 era5 A0x medio misurata 1,2
+D tregolfi25 era5 A0x2 medio misurata 1,2
+D tregolfi25 era5 A0x3 medio misurata 1,2
+D tregolfi25 era5 A0x4 medio misurata 1,2
+D tregolfi25 era5 A0 medio misurata 1,2 - -48
+D tregolfi25 era5 A0x medio misurata 1,2 - -48
+D tregolfi25 era5 A0x2 medio misurata 1,2 - -48
+D tregolfi25 era5 A0x3 medio misurata 1,2 - -48
+D tregolfi25 era5 A0x4 medio misurata 1,2 - -48
