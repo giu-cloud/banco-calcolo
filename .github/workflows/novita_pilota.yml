@@ -1,0 +1,41 @@
+name: novita-pilota
+# Novità di uno, pilota: ottobre-dicembre 2025, modelli globali, ERA5, ASCAT ai 771 punti al largo delle nove aree.
+# Parte quando cambia novita/da_fare_pilota.txt, o a mano. Risultati su rami pil/<giro>/<lavoro>. Solo dati aperti.
+on:
+  push:
+    branches: [main]
+    paths: ['novita/da_fare_pilota.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: novita-pilota
+  cancel-in-progress: false
+jobs:
+  lavoro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {nome: mod-2025-10, cmd: 'modelli 2025-09-30 2025-10-31'}
+          - {nome: mod-2025-11, cmd: 'modelli 2025-11-01 2025-11-30'}
+          - {nome: mod-2025-12, cmd: 'modelli 2025-12-01 2025-12-31'}
+          - {nome: era5, cmd: 'era5 2025-10-01 2026-01-05'}
+          - {nome: ascat, cmd: 'ascat 2025-10-01 2026-01-05'}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q numpy eccodes netCDF4
+      - name: lavoro
+        run: |
+          mkdir -p out && cd out && /usr/bin/time -v python3 ../novita/pilota.py ${{ matrix.cmd }} 2>&1 | tee lavoro.log
+          df -h . | tail -1 >> lavoro.log
+      - name: risultati
+        if: always()
+        run: |
+          cd out; ls *.npz >/dev/null 2>&1 || exit 0
+          mkdir -p /tmp/r && cp *.npz *.json lavoro.log /tmp/r/ 2>/dev/null; cd /tmp/r && git init -q && git checkout -q --orphan r
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com add .
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com commit -q -m "pilota ${{ matrix.nome }}"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/pil/${{ github.run_number }}/${{ matrix.nome }}"
