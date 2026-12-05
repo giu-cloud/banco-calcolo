@@ -1,0 +1,59 @@
+{
+ "righe": [
+  {
+   "mese": "2022-12",
+   "ifs_00_g1": "-",
+   "aifs_00_g1": "-",
+   "gfs_00_g1": "si",
+   "gefs_00_g1": "si",
+   "ifs_06_g1": "-",
+   "aifs_06_g1": "-",
+   "gfs_06_g1": "si",
+   "gefs_06_g1": "si",
+   "ifs_12_g1": "-",
+   "aifs_12_g1": "-",
+   "gfs_12_g1": "si",
+   "gefs_12_g1": "si",
+   "ifs_18_g1": "-",
+   "aifs_18_g1": "-",
+   "gfs_18_g1": "si",
+   "gefs_18_g1": "si",
+   "ifs_00_g15": "-",
+   "aifs_00_g15": "-",
+   "gfs_00_g15": "si",
+   "gefs_00_g15": "si",
+   "ifs_06_g15": "-",
+   "aifs_06_g15": "-",
+   "gfs_06_g15": "si",
+   "gefs_06_g15": "si",
+   "ifs_12_g15": "-",
+   "aifs_12_g15": "-",
+   "gfs_12_g15": "si",
+   "gefs_12_g15": "si",
+   "ifs_18_g15": "-",
+   "aifs_18_g15": "-",
+   "gfs_18_g15": "si",
+   "gefs_18_g15": "si",
+   "ascatB": 98,
+   "ascatC": 100,
+   "era5": "si"
+  }
+ ],
+ "byte_10m_per_passo": {
+  "gfs": 1901594.25,
+  "gefs": 1638343.375,
+  "ascatB_MB": 3.309561729431152,
+  "ascatC_MB": 3.347089767456055
+ },
+ "velocita": {
+  "ifs": {
+   "copia": "https://storage.googleapis.com/ecmwf-open-data",
+   "byte": 1471956,
+   "secondi": 0.58
+  },
+  "gfs": {
+   "byte": 1899494,
+   "secondi": 0.73
+  }
+ }
+}
