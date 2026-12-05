@@ -1,0 +1,36 @@
+name: novita
+# Novità di uno (verifica dei modelli su aree fisse): inventario degli archivi aperti e pilota.
+# Parte quando cambia novita/da_fare.txt, o a mano. Risultati su rami nov/<giro>/<pezzo>. Solo dati aperti.
+on:
+  push:
+    branches: [main]
+    paths: ['novita/da_fare.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: novita
+  cancel-in-progress: false
+jobs:
+  inventario:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        anno: ['2022-12-01 2022-12-31', '2023-01-01 2023-12-31', '2024-01-01 2024-12-31', '2025-01-01 2025-12-31', '2026-01-01 2026-11-30']
+    steps:
+      - uses: actions/checkout@v4
+      - name: inventario
+        run: |
+          cd novita && python3 inventario.py ${{ matrix.anno }} | tee inventario.log
+      - name: risultati
+        if: always()
+        run: |
+          cd novita; [ -f inventario.json ] || exit 0
+          A=$(echo "${{ matrix.anno }}" | cut -c1-4)
+          mkdir -p /tmp/r && cp inventario.json /tmp/r/inventario_$A.json && cp inventario.log /tmp/r/inventario_$A.log
+          cd /tmp/r && git init -q && git checkout -q --orphan r
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com add .
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com commit -q -m "inventario $A"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/nov/${{ github.run_number }}/$A"
