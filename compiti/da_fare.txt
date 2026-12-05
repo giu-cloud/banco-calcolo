@@ -1,2 +1,2 @@
-# giro 4 (5/12 22:00): scala del campione, fase 2 di S8 (famiglie, partenze attive), semi 3 e 4, quattro veri; nucleo 9e6c354
-compiti/fase2_S8.txt
+# giro 5 (5/12 23:30): regate di controllo per S8, le quattro corte
+compiti/controllo_S8.txt

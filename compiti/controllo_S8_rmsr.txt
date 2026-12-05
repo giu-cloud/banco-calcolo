@@ -1,0 +1,14 @@
+# righe giro 2 (5/12 23:30): regate di controllo per S8, Middle Sea 2025 (122 ore): due barche e quattro semi per lavoro
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+CTA rmsr2025 era5 A0,A0x medio misurata 1,2,3,4
+CTA rmsr2025 era5 A0x2,A0x3 medio misurata 1,2,3,4
+CTA rmsr2025 era5 A0x4,A0r8 medio misurata 1,2,3,4
+CTA rmsr2025 era5 A0,A0x medio misurata 1,2,3,4 - -48
+CTA rmsr2025 era5 A0x2,A0x3 medio misurata 1,2,3,4 - -48
+CTA rmsr2025 era5 A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTM rmsr2025 media:gfs A0,A0x medio misurata 1,2,3,4
+CTM rmsr2025 media:gfs A0x2,A0x3 medio misurata 1,2,3,4
+CTM rmsr2025 media:gfs A0x4,A0r8 medio misurata 1,2,3,4
+CTM rmsr2025 media:gfs A0,A0x medio misurata 1,2,3,4 - -48
+CTM rmsr2025 media:gfs A0x2,A0x3 medio misurata 1,2,3,4 - -48
+CTM rmsr2025 media:gfs A0x4,A0r8 medio misurata 1,2,3,4 - -48

@@ -1,0 +1,34 @@
+# giro 5 (5/12 23:30): regate di controllo per S8 (le 4 corte; la Middle Sea 2025 a parte), campione, gemelle e S8, semi 1-4, vero A e M
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+CTA 151miglia2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+CTA 151miglia2025 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTA 151miglia2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTA 151miglia2025 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTM 151miglia2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+CTM 151miglia2025 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTM 151miglia2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTM 151miglia2025 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTA aeolianrace2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+CTA aeolianrace2025 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTA aeolianrace2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTA aeolianrace2025 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTM aeolianrace2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+CTM aeolianrace2025 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTM aeolianrace2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTM aeolianrace2025 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTA 151miglia2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+CTA 151miglia2024 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTA 151miglia2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTA 151miglia2024 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTM 151miglia2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+CTM 151miglia2024 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTM 151miglia2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTM 151miglia2024 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTA loropiana2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+CTA loropiana2024 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTA loropiana2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTA loropiana2024 era5 A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48
+CTM loropiana2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+CTM loropiana2024 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4
+CTM loropiana2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+CTM loropiana2024 media:gfs A0x3,A0x4,A0r8 medio misurata 1,2,3,4 - -48

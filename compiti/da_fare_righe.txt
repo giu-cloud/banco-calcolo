@@ -1,2 +1,2 @@
-# giro 1 (5/12 17:15): i 12 compiti della fase 1 rimasti indietro (pezzo 5 fermo, S3 della Rolex 2023), uno per lavoro
-compiti/rifare_fase1.txt
+# righe giro 2 (5/12 23:30): regate di controllo per S8, Middle Sea 2025, una riga per lavoro
+compiti/controllo_S8_rmsr.txt
