@@ -1,2 +1,5 @@
-# Rifacimento unico (F8.3): prima la prova pilota (6/12 16:10)
-compiti/rif_pilota.txt
+# Rifacimento unico (F8.3): la prova pilota (giro 1, 6/12 16:06-16:28) è passata: 76 corse su 76 arrivate, 7 nulle per lo spago (9 %).
+# Giro intero (6/12, 16:40): campione, quattro gemelle e S6; programma con lo spago delle rotte ricalcolate a finestra.
+compiti/rif_A.txt
+compiti/rif_M.txt
+compiti/rif_controllo.txt
