@@ -33,7 +33,12 @@ jobs:
           MEM=$(free -g | awk '/^Mem:/{print $2}'); W=$(( (MEM - 2) / 3 )); N=$(nproc); [ "$W" -gt "$N" ] && W=$N; [ "$W" -lt 1 ] && W=1
           echo "$N processori, $MEM GB: $W compiti alla volta"
           cp pc/regata_0bc.jar pc/regata.jar   # dal 6/12 pomeriggio (S5 di Shift): nucleo 0bc0913, spago contato dalla boa
+          # giro 2 (6/12): zero e 0,2 sulla stessa macchina, per confrontare i tempi di calcolo (condizione 4)
+          LATI_SPAGO=1 SOLO_PREPARA=1 MATRICE=1 java -cp pc/regata.jar:pc/kotlin-stdlib.jar CorriRegataKt pezzo.txt "$W"
+          mkdir -p zero && for f in out_regata/prepara_*.log; do [ -f "$f" ] && mv "$f" "zero/$(basename "$f" .log)_zero.log"; done
+          for f in cache/partenza_*_spago.txt; do [ -f "$f" ] && cp "$f" "zero/$(basename "$f" .txt)_zero.txt"; done
           DISTANZA_COSTA=0.2 LATI_SPAGO=1 SOLO_PREPARA=1 MATRICE=1 java -cp pc/regata.jar:pc/kotlin-stdlib.jar CorriRegataKt pezzo.txt "$W"
+          mv zero/* out_regata/ 2>/dev/null || true
       - name: risultati
         if: always()
         run: |

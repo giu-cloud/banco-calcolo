@@ -1,2 +1,2 @@
-# F13 punto 4 (6/12 pomeriggio): rotte ideali con la distanza dalla costa a 0,2 miglia, spago acceso, nucleo 0bc0913
+# F13 punto 4, giro 2 (6/12 pomeriggio): zero e 0,2 miglia sulla stessa macchina, spago acceso, nucleo 0bc0913
 compiti/semirette_p2.txt
