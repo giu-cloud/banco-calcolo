@@ -1,0 +1,48 @@
+name: distanza
+# 6/12 pomeriggio (F13 punto 4 di Fable): rotte ideali della partenza con la distanza dalla costa a 0,2 miglia (spago acceso, nucleo 0bc0913),
+# da confrontare con quelle a distanza zero del flusso semirette. Parte quando cambia compiti/da_fare_distanza.txt, o a mano.
+# 20 lavori in parallelo; risultati sui rami dis/<numero del giro>/<pezzo>.
+on:
+  push:
+    branches: [main]
+    paths: ['compiti/da_fare_distanza.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: distanza
+  cancel-in-progress: false
+jobs:
+  pezzo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: pezzo
+        run: python3 tools/pezzi.py compiti/da_fare_distanza.txt 20 ${{ matrix.k }} > pezzo.txt && cat pezzo.txt | grep -vc '^#' || true
+      - name: distanza
+        run: |
+          MEM=$(free -g | awk '/^Mem:/{print $2}'); W=$(( (MEM - 2) / 3 )); N=$(nproc); [ "$W" -gt "$N" ] && W=$N; [ "$W" -lt 1 ] && W=1
+          echo "$N processori, $MEM GB: $W compiti alla volta"
+          cp pc/regata_0bc.jar pc/regata.jar   # dal 6/12 pomeriggio (S5 di Shift): nucleo 0bc0913, spago contato dalla boa
+          DISTANZA_COSTA=0.2 LATI_SPAGO=1 SOLO_PREPARA=1 MATRICE=1 java -cp pc/regata.jar:pc/kotlin-stdlib.jar CorriRegataKt pezzo.txt "$W"
+      - name: risultati
+        if: always()
+        run: |
+          cd out_regata || exit 0
+          ls prepara_*.log >/dev/null 2>&1 || exit 0
+          cp ../cache/partenza_*.txt . 2>/dev/null || true
+          tar czf /tmp/ris.tar.gz prepara_*.log partenza_*.txt
+          cd /tmp && rm -rf ris && mkdir ris && cd ris && git init -q && git checkout -q --orphan r
+          cp /tmp/ris.tar.gz "pezzo_${{ matrix.k }}.tar.gz"
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com add .
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com commit -q -m "risultati del pezzo ${{ matrix.k }}"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/dis/${{ github.run_number }}/${{ matrix.k }}"
