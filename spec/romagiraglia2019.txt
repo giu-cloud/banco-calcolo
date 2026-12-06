@@ -1,7 +1,7 @@
 code;romagiraglia2019
 title;Roma-Giraglia 2019
 start;42.0637;11.8068
-via;43.025;9.37;THROUGH;2.0;Giraglia
+via;43.0289;9.4078;STARBOARD;0.3;Giraglia
 end;42.0637;11.8068
 barrier;42.07417;11.71583;42.10117;11.7345;Civitavecchia Harbour - RESTRICTED
 barrier;42.10117;11.7345;42.11133;11.72133;Civitavecchia Harbour - RESTRICTED

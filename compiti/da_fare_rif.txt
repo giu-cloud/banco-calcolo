@@ -1,0 +1,2 @@
+# Rifacimento unico (F8.3): prima la prova pilota (6/12 16:10)
+compiti/rif_pilota.txt

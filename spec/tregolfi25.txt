@@ -1,10 +1,10 @@
 code;tregolfi25
 title;Regata dei Tre Golfi 2025
 start;40.812;14.266
-via;40.76;14.02;PORT;0.5;Procida
+via;40.76;14.02;PORT;0.3;Procida
 via;40.73;13.9;PORT;0.8;Ischia
 via;40.9;12.955;PORT;0.3;Ponza
-via;40.795;13.43;PORT;0.5;Ventotene
+via;40.795;13.43;PORT;0.3;Ventotene
 via;40.5827;14.4375;THROUGH;0.4;Li Galli
 end;40.8288;14.255
 barrier;40.793;13.46667;40.78;13.48;Isola di Ventotene ed Santo Stefano

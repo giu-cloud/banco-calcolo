@@ -1,7 +1,7 @@
 code;151miglia2022
 title;151 Miglia 2022
 start;43.62;10.235
-via;43.0252;9.4017;THROUGH;0.5;Giraglia
+via;43.0289;9.4078;PORT;0.3;Giraglia
 via;42.77;10.25;PORT;0.5;Elba
 via;42.585;10.08;STARBOARD;0.5;Pianosa
 via;42.5732;10.8856;THROUGH;0.3;Formiche

@@ -1,0 +1,42 @@
+# Rifacimento unico (F8.3): regate di controllo, campione, quattro gemelle e S6, vero A e M, semi 1-4 (S8 è dentro il campione)
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+RC 151miglia2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+RC 151miglia2025 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC 151miglia2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC 151miglia2025 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC 151miglia2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+RC 151miglia2025 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC 151miglia2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC 151miglia2025 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC aeolianrace2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+RC aeolianrace2025 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC aeolianrace2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC aeolianrace2025 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC aeolianrace2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+RC aeolianrace2025 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC aeolianrace2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC aeolianrace2025 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC 151miglia2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+RC 151miglia2024 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC 151miglia2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC 151miglia2024 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC 151miglia2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+RC 151miglia2024 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC 151miglia2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC 151miglia2024 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC loropiana2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+RC loropiana2024 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC loropiana2024 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC loropiana2024 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC loropiana2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+RC loropiana2024 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC loropiana2024 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC loropiana2024 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC rmsr2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4
+RC rmsr2025 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC rmsr2025 era5 A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC rmsr2025 era5 A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48
+RC rmsr2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4
+RC rmsr2025 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4
+RC rmsr2025 media:gfs A0,A0x,A0x2 medio misurata 1,2,3,4 - -48
+RC rmsr2025 media:gfs A0x3,A0x4,A0r6 medio misurata 1,2,3,4 - -48

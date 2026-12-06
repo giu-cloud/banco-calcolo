@@ -1,7 +1,7 @@
 code;romagiraglia2021
 title;Roma-Giraglia 2021
 start;42.06;11.801
-via;43.028;9.402;STARBOARD;0.3;Giraglia
+via;43.0289;9.4078;STARBOARD;0.3;Giraglia
 end;42.06;11.801
 barrier;42.27391;11.10936;42.27344;11.10369;Giannutri
 barrier;42.27344;11.10369;42.27251;11.0986;Giannutri

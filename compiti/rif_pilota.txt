@@ -1,0 +1,79 @@
+# Rifacimento unico (F8.3), prova pilota del 6/12: il campione nuovo (famiglie, ombre spente nella rotta ideale, spago acceso,
+# boe rifatte come in B8), seme 1, vero A, sulle 66 partenze e sulle 10 delle regate di controllo. Serve a contare le corse nulle e i tempi.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+RP 151miglia2018 era5 A0 medio misurata 1
+RP 151miglia2018 era5 A0 medio misurata 1 - -48
+RP 151miglia2019 era5 A0 medio misurata 1
+RP 151miglia2019 era5 A0 medio misurata 1 - -48
+RP 151miglia2022 era5 A0 medio misurata 1
+RP 151miglia2022 era5 A0 medio misurata 1 - -48
+RP 151miglia2026 era5 A0 medio misurata 1
+RP 151miglia2026 era5 A0 medio misurata 1 - -48
+RP aegean6002022 era5 A0 medio misurata 1
+RP aegean6002022 era5 A0 medio misurata 1 - -48
+RP aegean6002023 era5 A0 medio misurata 1
+RP aegean6002023 era5 A0 medio misurata 1 - -48
+RP aegean6002024 era5 A0 medio misurata 1
+RP aegean6002024 era5 A0 medio misurata 1 - -48
+RP aegean6002025 era5 A0 medio misurata 1
+RP aegean6002025 era5 A0 medio misurata 1 - -48
+RP loropiana2025 era5 A0 medio misurata 1
+RP loropiana2025 era5 A0 medio misurata 1 - -48
+RP loropiana2026 era5 A0 medio misurata 1
+RP loropiana2026 era5 A0 medio misurata 1 - -48
+RP lungabolina2024 era5 A0 medio misurata 1
+RP lungabolina2024 era5 A0 medio misurata 1 - -48
+RP lungabolina2025 era5 A0 medio misurata 1
+RP lungabolina2025 era5 A0 medio misurata 1 - -48
+RP pm2018 era5 A0 medio misurata 1
+RP pm2018 era5 A0 medio misurata 1 - -48
+RP pm2019 era5 A0 medio misurata 1
+RP pm2019 era5 A0 medio misurata 1 - -48
+RP pm2021 era5 A0 medio misurata 1
+RP pm2021 era5 A0 medio misurata 1 - -48
+RP pm2022 era5 A0 medio misurata 1
+RP pm2022 era5 A0 medio misurata 1 - -48
+RP pm2023 era5 A0 medio misurata 1
+RP pm2023 era5 A0 medio misurata 1 - -48
+RP pm2024 era5 A0 medio misurata 1
+RP pm2024 era5 A0 medio misurata 1 - -48
+RP pm2025 era5 A0 medio misurata 1
+RP pm2025 era5 A0 medio misurata 1 - -48
+RP rmsr2018 era5 A0 medio misurata 1
+RP rmsr2018 era5 A0 medio misurata 1 - -48
+RP rmsr2019 era5 A0 medio misurata 1
+RP rmsr2019 era5 A0 medio misurata 1 - -48
+RP rmsr2020 era5 A0 medio misurata 1
+RP rmsr2020 era5 A0 medio misurata 1 - -48
+RP rmsr2023 era5 A0 medio misurata 1
+RP rmsr2023 era5 A0 medio misurata 1 - -48
+RP rmsr2024 era5 A0 medio misurata 1
+RP rmsr2024 era5 A0 medio misurata 1 - -48
+RP roma2018 era5 A0 medio misurata 1
+RP roma2018 era5 A0 medio misurata 1 - -48
+RP roma2021 era5 A0 medio misurata 1
+RP roma2021 era5 A0 medio misurata 1 - -48
+RP romagiraglia2018 era5 A0 medio misurata 1
+RP romagiraglia2018 era5 A0 medio misurata 1 - -48
+RP romagiraglia2019 era5 A0 medio misurata 1
+RP romagiraglia2019 era5 A0 medio misurata 1 - -48
+RP romagiraglia2021 era5 A0 medio misurata 1
+RP romagiraglia2021 era5 A0 medio misurata 1 - -48
+RP tregolfi2018 era5 A0 medio misurata 1
+RP tregolfi2018 era5 A0 medio misurata 1 - -48
+RP tregolfi23 era5 A0 medio misurata 1
+RP tregolfi23 era5 A0 medio misurata 1 - -48
+RP tregolfi24 era5 A0 medio misurata 1
+RP tregolfi24 era5 A0 medio misurata 1 - -48
+RP tregolfi25 era5 A0 medio misurata 1
+RP tregolfi25 era5 A0 medio misurata 1 - -48
+RP 151miglia2024 era5 A0 medio misurata 1
+RP 151miglia2024 era5 A0 medio misurata 1 - -48
+RP 151miglia2025 era5 A0 medio misurata 1
+RP 151miglia2025 era5 A0 medio misurata 1 - -48
+RP aeolianrace2025 era5 A0 medio misurata 1
+RP aeolianrace2025 era5 A0 medio misurata 1 - -48
+RP loropiana2024 era5 A0 medio misurata 1
+RP loropiana2024 era5 A0 medio misurata 1 - -48
+RP rmsr2025 era5 A0 medio misurata 1
+RP rmsr2025 era5 A0 medio misurata 1 - -48

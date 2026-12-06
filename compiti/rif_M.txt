@@ -1,0 +1,90 @@
+# Rifacimento unico (F8.3): campione, quattro gemelle e S6, vero M, semi 3 e 4, 44 partenze
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+RM 151miglia2022 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM 151miglia2022 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM 151miglia2022 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM 151miglia2022 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM 151miglia2026 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM 151miglia2026 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM 151miglia2026 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM 151miglia2026 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM aegean6002022 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM aegean6002022 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM aegean6002022 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM aegean6002022 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM aegean6002023 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM aegean6002023 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM aegean6002023 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM aegean6002023 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM aegean6002024 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM aegean6002024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM aegean6002024 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM aegean6002024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM aegean6002025 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM aegean6002025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM aegean6002025 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM aegean6002025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM loropiana2025 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM loropiana2025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM loropiana2025 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM loropiana2025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM loropiana2026 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM loropiana2026 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM loropiana2026 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM loropiana2026 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM lungabolina2024 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM lungabolina2024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM lungabolina2024 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM lungabolina2024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM lungabolina2025 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM lungabolina2025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM lungabolina2025 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM lungabolina2025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM pm2021 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM pm2021 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM pm2021 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM pm2021 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM pm2022 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM pm2022 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM pm2022 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM pm2022 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM pm2023 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM pm2023 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM pm2023 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM pm2023 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM pm2024 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM pm2024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM pm2024 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM pm2024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM pm2025 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM pm2025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM pm2025 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM pm2025 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM rmsr2023 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM rmsr2023 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM rmsr2023 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM rmsr2023 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM rmsr2024 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM rmsr2024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM rmsr2024 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM rmsr2024 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM roma2021 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM roma2021 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM roma2021 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM roma2021 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM romagiraglia2021 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM romagiraglia2021 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM romagiraglia2021 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM romagiraglia2021 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM tregolfi23 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM tregolfi23 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM tregolfi23 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM tregolfi23 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM tregolfi24 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM tregolfi24 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM tregolfi24 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM tregolfi24 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48
+RM tregolfi25 media:gfs A0,A0x,A0x2 medio misurata 3,4
+RM tregolfi25 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4
+RM tregolfi25 media:gfs A0,A0x,A0x2 medio misurata 3,4 - -48
+RM tregolfi25 media:gfs A0x3,A0x4,A0r6 medio misurata 3,4 - -48

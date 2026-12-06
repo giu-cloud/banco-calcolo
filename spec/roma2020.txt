@@ -1,7 +1,7 @@
 code;roma2020
 title;Roma Giraglia x1x2xTutti
 start;42.0653;11.8063
-via;43.025;9.4;THROUGH;0.6;Giraglia
+via;43.0289;9.4078;STARBOARD;0.3;Giraglia
 end;42.0653;11.8063
 barrier;42.36147;10.30698;42.36101;10.31402;Montecristo
 barrier;42.36101;10.31402;42.35966;10.32084;Montecristo

@@ -1,7 +1,7 @@
 code;romagiraglia2018
 title;Roma-Giraglia 2018
 start;42.0637;11.8068
-via;43.028;9.402;THROUGH;0.6;Giraglia
+via;43.0289;9.4078;STARBOARD;0.3;Giraglia
 end;42.0637;11.8068
 barrier;42.33555;10.27657;42.35763;10.2926;Zone 2 - Montecristo
 barrier;42.35763;10.2926;42.35973;10.31627;Zone 2 - Montecristo
