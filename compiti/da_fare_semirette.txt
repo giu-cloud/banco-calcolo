@@ -1,2 +1,2 @@
-# F4 passo 2 (6/12)
+# S5 di Shift (6/12 pomeriggio): passo 2 di F4 rifatto con il nucleo 0bc0913 (lo spago contato dalla boa)
 compiti/semirette_p2.txt
