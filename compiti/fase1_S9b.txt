@@ -1,0 +1,63 @@
+# S9b (preparato il 6/12, NON lanciato: serve il sì di Giano). Guardia G1, il minore tra 3 ore e il 15 % (F1: scatta in 5 partenze attive su 30).
+# Regola di Fable: passa se non perde (non sotto −0,10, intervallo non tutto sotto zero). Partenze attive, semi 1-4, vero A e vero M; nucleo 9e6c354 con guardMin nella copia del banco.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+S9b 151miglia2026 era5 A0r9b medio misurata 1,2,3,4
+S9b 151miglia2026 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b aegean6002023 era5 A0r9b medio misurata 1,2,3,4
+S9b aegean6002023 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b aegean6002024 era5 A0r9b medio misurata 1,2,3,4
+S9b aegean6002024 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b aegean6002025 era5 A0r9b medio misurata 1,2,3,4
+S9b aegean6002025 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b loropiana2025 era5 A0r9b medio misurata 1,2,3,4
+S9b loropiana2025 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b loropiana2026 era5 A0r9b medio misurata 1,2,3,4
+S9b loropiana2026 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b lungabolina2024 era5 A0r9b medio misurata 1,2,3,4
+S9b lungabolina2024 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b lungabolina2025 era5 A0r9b medio misurata 1,2,3,4
+S9b lungabolina2025 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b pm2023 era5 A0r9b medio misurata 1,2,3,4
+S9b pm2023 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b pm2024 era5 A0r9b medio misurata 1,2,3,4
+S9b pm2024 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b pm2025 era5 A0r9b medio misurata 1,2,3,4
+S9b pm2025 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b rmsr2023 era5 A0r9b medio misurata 1,2,3,4
+S9b rmsr2023 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b rmsr2024 era5 A0r9b medio misurata 1,2,3,4
+S9b rmsr2024 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b tregolfi24 era5 A0r9b medio misurata 1,2,3,4
+S9b tregolfi24 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b tregolfi25 era5 A0r9b medio misurata 1,2,3,4
+S9b tregolfi25 era5 A0r9b medio misurata 1,2,3,4 - -48
+S9b 151miglia2026 media:gfs A0r9b medio misurata 1,2,3,4
+S9b 151miglia2026 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b aegean6002023 media:gfs A0r9b medio misurata 1,2,3,4
+S9b aegean6002023 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b aegean6002024 media:gfs A0r9b medio misurata 1,2,3,4
+S9b aegean6002024 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b aegean6002025 media:gfs A0r9b medio misurata 1,2,3,4
+S9b aegean6002025 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b loropiana2025 media:gfs A0r9b medio misurata 1,2,3,4
+S9b loropiana2025 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b loropiana2026 media:gfs A0r9b medio misurata 1,2,3,4
+S9b loropiana2026 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b lungabolina2024 media:gfs A0r9b medio misurata 1,2,3,4
+S9b lungabolina2024 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b lungabolina2025 media:gfs A0r9b medio misurata 1,2,3,4
+S9b lungabolina2025 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b pm2023 media:gfs A0r9b medio misurata 1,2,3,4
+S9b pm2023 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b pm2024 media:gfs A0r9b medio misurata 1,2,3,4
+S9b pm2024 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b pm2025 media:gfs A0r9b medio misurata 1,2,3,4
+S9b pm2025 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b rmsr2023 media:gfs A0r9b medio misurata 1,2,3,4
+S9b rmsr2023 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b rmsr2024 media:gfs A0r9b medio misurata 1,2,3,4
+S9b rmsr2024 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b tregolfi24 media:gfs A0r9b medio misurata 1,2,3,4
+S9b tregolfi24 media:gfs A0r9b medio misurata 1,2,3,4 - -48
+S9b tregolfi25 media:gfs A0r9b medio misurata 1,2,3,4
+S9b tregolfi25 media:gfs A0r9b medio misurata 1,2,3,4 - -48
