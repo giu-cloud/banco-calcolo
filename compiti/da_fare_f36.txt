@@ -1,0 +1,3 @@
+# F36 (7/12, Fable B13): la rotta ideale contro un modello solo. 1.596 corse: campione, Prudente, linea diretta, "ieri", solo ECMWF, solo GFS.
+compiti/f36_A.txt
+compiti/f36_M.txt

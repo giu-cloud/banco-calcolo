@@ -1,0 +1,225 @@
+# F36 (7/12, Fable B13): la rotta ideale contro un modello solo, vero A, semi 1-4. Prudente (A0p) e linea diretta (V) sulle 66;
+# 'ieri' (A0y), solo ECMWF e solo GFS (A0 con gli altri modelli tolti) sulle 30 con ECMWF e GFS. Il campione (A0) si rifà qui: stessi disturbi per tutte le barche (DISTURBI_PERCORSO) e la strada (d) per girare le boe (BOA_D).
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+FA 151miglia2018 era5 A0p,V medio misurata 1,2,3,4
+FA 151miglia2018 era5 A0 medio misurata 1,2,3,4
+FA 151miglia2018 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA 151miglia2018 era5 A0 medio misurata 1,2,3,4 - -48
+FA 151miglia2019 era5 A0p,V medio misurata 1,2,3,4
+FA 151miglia2019 era5 A0 medio misurata 1,2,3,4
+FA 151miglia2019 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA 151miglia2019 era5 A0 medio misurata 1,2,3,4 - -48
+FA 151miglia2022 era5 A0p,V medio misurata 1,2,3,4
+FA 151miglia2022 era5 A0 medio misurata 1,2,3,4
+FA 151miglia2022 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA 151miglia2022 era5 A0 medio misurata 1,2,3,4 - -48
+FA 151miglia2026 era5 A0p,V medio misurata 1,2,3,4
+FA 151miglia2026 era5 A0 medio misurata 1,2,3,4
+FA 151miglia2026 era5 A0y medio misurata 1,2,3,4
+FA 151miglia2026 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA 151miglia2026 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA 151miglia2026 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA 151miglia2026 era5 A0 medio misurata 1,2,3,4 - -48
+FA 151miglia2026 era5 A0y medio misurata 1,2,3,4 - -48
+FA 151miglia2026 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA 151miglia2026 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA aegean6002022 era5 A0p,V medio misurata 1,2,3,4
+FA aegean6002022 era5 A0 medio misurata 1,2,3,4
+FA aegean6002022 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA aegean6002022 era5 A0 medio misurata 1,2,3,4 - -48
+FA aegean6002023 era5 A0p,V medio misurata 1,2,3,4
+FA aegean6002023 era5 A0 medio misurata 1,2,3,4
+FA aegean6002023 era5 A0y medio misurata 1,2,3,4
+FA aegean6002023 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA aegean6002023 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA aegean6002023 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA aegean6002023 era5 A0 medio misurata 1,2,3,4 - -48
+FA aegean6002023 era5 A0y medio misurata 1,2,3,4 - -48
+FA aegean6002023 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA aegean6002023 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA aegean6002024 era5 A0p,V medio misurata 1,2,3,4
+FA aegean6002024 era5 A0 medio misurata 1,2,3,4
+FA aegean6002024 era5 A0y medio misurata 1,2,3,4
+FA aegean6002024 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA aegean6002024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA aegean6002024 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA aegean6002024 era5 A0 medio misurata 1,2,3,4 - -48
+FA aegean6002024 era5 A0y medio misurata 1,2,3,4 - -48
+FA aegean6002024 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA aegean6002024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA aegean6002025 era5 A0p,V medio misurata 1,2,3,4
+FA aegean6002025 era5 A0 medio misurata 1,2,3,4
+FA aegean6002025 era5 A0y medio misurata 1,2,3,4
+FA aegean6002025 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA aegean6002025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA aegean6002025 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA aegean6002025 era5 A0 medio misurata 1,2,3,4 - -48
+FA aegean6002025 era5 A0y medio misurata 1,2,3,4 - -48
+FA aegean6002025 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA aegean6002025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA loropiana2025 era5 A0p,V medio misurata 1,2,3,4
+FA loropiana2025 era5 A0 medio misurata 1,2,3,4
+FA loropiana2025 era5 A0y medio misurata 1,2,3,4
+FA loropiana2025 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA loropiana2025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA loropiana2025 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA loropiana2025 era5 A0 medio misurata 1,2,3,4 - -48
+FA loropiana2025 era5 A0y medio misurata 1,2,3,4 - -48
+FA loropiana2025 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA loropiana2025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA loropiana2026 era5 A0p,V medio misurata 1,2,3,4
+FA loropiana2026 era5 A0 medio misurata 1,2,3,4
+FA loropiana2026 era5 A0y medio misurata 1,2,3,4
+FA loropiana2026 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA loropiana2026 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA loropiana2026 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA loropiana2026 era5 A0 medio misurata 1,2,3,4 - -48
+FA loropiana2026 era5 A0y medio misurata 1,2,3,4 - -48
+FA loropiana2026 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA loropiana2026 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA lungabolina2024 era5 A0p,V medio misurata 1,2,3,4
+FA lungabolina2024 era5 A0 medio misurata 1,2,3,4
+FA lungabolina2024 era5 A0y medio misurata 1,2,3,4
+FA lungabolina2024 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA lungabolina2024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA lungabolina2024 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA lungabolina2024 era5 A0 medio misurata 1,2,3,4 - -48
+FA lungabolina2024 era5 A0y medio misurata 1,2,3,4 - -48
+FA lungabolina2024 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA lungabolina2024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA lungabolina2025 era5 A0p,V medio misurata 1,2,3,4
+FA lungabolina2025 era5 A0 medio misurata 1,2,3,4
+FA lungabolina2025 era5 A0y medio misurata 1,2,3,4
+FA lungabolina2025 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA lungabolina2025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA lungabolina2025 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA lungabolina2025 era5 A0 medio misurata 1,2,3,4 - -48
+FA lungabolina2025 era5 A0y medio misurata 1,2,3,4 - -48
+FA lungabolina2025 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA lungabolina2025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA pm2018 era5 A0p,V medio misurata 1,2,3,4
+FA pm2018 era5 A0 medio misurata 1,2,3,4
+FA pm2018 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA pm2018 era5 A0 medio misurata 1,2,3,4 - -48
+FA pm2019 era5 A0p,V medio misurata 1,2,3,4
+FA pm2019 era5 A0 medio misurata 1,2,3,4
+FA pm2019 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA pm2019 era5 A0 medio misurata 1,2,3,4 - -48
+FA pm2021 era5 A0p,V medio misurata 1,2,3,4
+FA pm2021 era5 A0 medio misurata 1,2,3,4
+FA pm2021 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA pm2021 era5 A0 medio misurata 1,2,3,4 - -48
+FA pm2022 era5 A0p,V medio misurata 1,2,3,4
+FA pm2022 era5 A0 medio misurata 1,2,3,4
+FA pm2022 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA pm2022 era5 A0 medio misurata 1,2,3,4 - -48
+FA pm2023 era5 A0p,V medio misurata 1,2,3,4
+FA pm2023 era5 A0 medio misurata 1,2,3,4
+FA pm2023 era5 A0y medio misurata 1,2,3,4
+FA pm2023 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA pm2023 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA pm2023 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA pm2023 era5 A0 medio misurata 1,2,3,4 - -48
+FA pm2023 era5 A0y medio misurata 1,2,3,4 - -48
+FA pm2023 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA pm2023 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA pm2024 era5 A0p,V medio misurata 1,2,3,4
+FA pm2024 era5 A0 medio misurata 1,2,3,4
+FA pm2024 era5 A0y medio misurata 1,2,3,4
+FA pm2024 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA pm2024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA pm2024 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA pm2024 era5 A0 medio misurata 1,2,3,4 - -48
+FA pm2024 era5 A0y medio misurata 1,2,3,4 - -48
+FA pm2024 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA pm2024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA pm2025 era5 A0p,V medio misurata 1,2,3,4
+FA pm2025 era5 A0 medio misurata 1,2,3,4
+FA pm2025 era5 A0y medio misurata 1,2,3,4
+FA pm2025 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA pm2025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA pm2025 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA pm2025 era5 A0 medio misurata 1,2,3,4 - -48
+FA pm2025 era5 A0y medio misurata 1,2,3,4 - -48
+FA pm2025 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA pm2025 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA rmsr2018 era5 A0p,V medio misurata 1,2,3,4
+FA rmsr2018 era5 A0 medio misurata 1,2,3,4
+FA rmsr2018 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA rmsr2018 era5 A0 medio misurata 1,2,3,4 - -48
+FA rmsr2019 era5 A0p,V medio misurata 1,2,3,4
+FA rmsr2019 era5 A0 medio misurata 1,2,3,4
+FA rmsr2019 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA rmsr2019 era5 A0 medio misurata 1,2,3,4 - -48
+FA rmsr2020 era5 A0p,V medio misurata 1,2,3,4
+FA rmsr2020 era5 A0 medio misurata 1,2,3,4
+FA rmsr2020 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA rmsr2020 era5 A0 medio misurata 1,2,3,4 - -48
+FA rmsr2023 era5 A0p,V medio misurata 1,2,3,4
+FA rmsr2023 era5 A0 medio misurata 1,2,3,4
+FA rmsr2023 era5 A0y medio misurata 1,2,3,4
+FA rmsr2023 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA rmsr2023 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA rmsr2023 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA rmsr2023 era5 A0 medio misurata 1,2,3,4 - -48
+FA rmsr2023 era5 A0y medio misurata 1,2,3,4 - -48
+FA rmsr2023 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA rmsr2023 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA rmsr2024 era5 A0p,V medio misurata 1,2,3,4
+FA rmsr2024 era5 A0 medio misurata 1,2,3,4
+FA rmsr2024 era5 A0y medio misurata 1,2,3,4
+FA rmsr2024 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA rmsr2024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA rmsr2024 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA rmsr2024 era5 A0 medio misurata 1,2,3,4 - -48
+FA rmsr2024 era5 A0y medio misurata 1,2,3,4 - -48
+FA rmsr2024 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA rmsr2024 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA roma2018 era5 A0p,V medio misurata 1,2,3,4
+FA roma2018 era5 A0 medio misurata 1,2,3,4
+FA roma2018 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA roma2018 era5 A0 medio misurata 1,2,3,4 - -48
+FA roma2021 era5 A0p,V medio misurata 1,2,3,4
+FA roma2021 era5 A0 medio misurata 1,2,3,4
+FA roma2021 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA roma2021 era5 A0 medio misurata 1,2,3,4 - -48
+FA romagiraglia2018 era5 A0p,V medio misurata 1,2,3,4
+FA romagiraglia2018 era5 A0 medio misurata 1,2,3,4
+FA romagiraglia2018 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA romagiraglia2018 era5 A0 medio misurata 1,2,3,4 - -48
+FA romagiraglia2019 era5 A0p,V medio misurata 1,2,3,4
+FA romagiraglia2019 era5 A0 medio misurata 1,2,3,4
+FA romagiraglia2019 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA romagiraglia2019 era5 A0 medio misurata 1,2,3,4 - -48
+FA romagiraglia2021 era5 A0p,V medio misurata 1,2,3,4
+FA romagiraglia2021 era5 A0 medio misurata 1,2,3,4
+FA romagiraglia2021 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA romagiraglia2021 era5 A0 medio misurata 1,2,3,4 - -48
+FA tregolfi2018 era5 A0p,V medio misurata 1,2,3,4
+FA tregolfi2018 era5 A0 medio misurata 1,2,3,4
+FA tregolfi2018 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA tregolfi2018 era5 A0 medio misurata 1,2,3,4 - -48
+FA tregolfi23 era5 A0p,V medio misurata 1,2,3,4
+FA tregolfi23 era5 A0 medio misurata 1,2,3,4
+FA tregolfi23 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA tregolfi23 era5 A0 medio misurata 1,2,3,4 - -48
+FA tregolfi24 era5 A0p,V medio misurata 1,2,3,4
+FA tregolfi24 era5 A0 medio misurata 1,2,3,4
+FA tregolfi24 era5 A0y medio misurata 1,2,3,4
+FA tregolfi24 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA tregolfi24 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA tregolfi24 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA tregolfi24 era5 A0 medio misurata 1,2,3,4 - -48
+FA tregolfi24 era5 A0y medio misurata 1,2,3,4 - -48
+FA tregolfi24 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA tregolfi24 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48
+FA tregolfi25 era5 A0p,V medio misurata 1,2,3,4
+FA tregolfi25 era5 A0 medio misurata 1,2,3,4
+FA tregolfi25 era5 A0y medio misurata 1,2,3,4
+FA tregolfi25 era5 A0 medio misurata 1,2,3,4 gfs,gefs
+FA tregolfi25 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs
+FA tregolfi25 era5 A0p,V medio misurata 1,2,3,4 - -48
+FA tregolfi25 era5 A0 medio misurata 1,2,3,4 - -48
+FA tregolfi25 era5 A0y medio misurata 1,2,3,4 - -48
+FA tregolfi25 era5 A0 medio misurata 1,2,3,4 gfs,gefs -48
+FA tregolfi25 era5 A0 medio misurata 1,2,3,4 ecmwf,gefs -48

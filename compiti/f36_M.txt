@@ -1,0 +1,180 @@
+# F36: come f36_A, vero M (ERA5 + GFS), semi 3-4, sulle 44 partenze del vero M
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+FM 151miglia2022 media:gfs A0p,V medio misurata 3,4
+FM 151miglia2022 media:gfs A0 medio misurata 3,4
+FM 151miglia2022 media:gfs A0p,V medio misurata 3,4 - -48
+FM 151miglia2022 media:gfs A0 medio misurata 3,4 - -48
+FM 151miglia2026 media:gfs A0p,V medio misurata 3,4
+FM 151miglia2026 media:gfs A0 medio misurata 3,4
+FM 151miglia2026 media:gfs A0y medio misurata 3,4
+FM 151miglia2026 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM 151miglia2026 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM 151miglia2026 media:gfs A0p,V medio misurata 3,4 - -48
+FM 151miglia2026 media:gfs A0 medio misurata 3,4 - -48
+FM 151miglia2026 media:gfs A0y medio misurata 3,4 - -48
+FM 151miglia2026 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM 151miglia2026 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM aegean6002022 media:gfs A0p,V medio misurata 3,4
+FM aegean6002022 media:gfs A0 medio misurata 3,4
+FM aegean6002022 media:gfs A0p,V medio misurata 3,4 - -48
+FM aegean6002022 media:gfs A0 medio misurata 3,4 - -48
+FM aegean6002023 media:gfs A0p,V medio misurata 3,4
+FM aegean6002023 media:gfs A0 medio misurata 3,4
+FM aegean6002023 media:gfs A0y medio misurata 3,4
+FM aegean6002023 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM aegean6002023 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM aegean6002023 media:gfs A0p,V medio misurata 3,4 - -48
+FM aegean6002023 media:gfs A0 medio misurata 3,4 - -48
+FM aegean6002023 media:gfs A0y medio misurata 3,4 - -48
+FM aegean6002023 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM aegean6002023 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM aegean6002024 media:gfs A0p,V medio misurata 3,4
+FM aegean6002024 media:gfs A0 medio misurata 3,4
+FM aegean6002024 media:gfs A0y medio misurata 3,4
+FM aegean6002024 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM aegean6002024 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM aegean6002024 media:gfs A0p,V medio misurata 3,4 - -48
+FM aegean6002024 media:gfs A0 medio misurata 3,4 - -48
+FM aegean6002024 media:gfs A0y medio misurata 3,4 - -48
+FM aegean6002024 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM aegean6002024 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM aegean6002025 media:gfs A0p,V medio misurata 3,4
+FM aegean6002025 media:gfs A0 medio misurata 3,4
+FM aegean6002025 media:gfs A0y medio misurata 3,4
+FM aegean6002025 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM aegean6002025 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM aegean6002025 media:gfs A0p,V medio misurata 3,4 - -48
+FM aegean6002025 media:gfs A0 medio misurata 3,4 - -48
+FM aegean6002025 media:gfs A0y medio misurata 3,4 - -48
+FM aegean6002025 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM aegean6002025 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM loropiana2025 media:gfs A0p,V medio misurata 3,4
+FM loropiana2025 media:gfs A0 medio misurata 3,4
+FM loropiana2025 media:gfs A0y medio misurata 3,4
+FM loropiana2025 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM loropiana2025 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM loropiana2025 media:gfs A0p,V medio misurata 3,4 - -48
+FM loropiana2025 media:gfs A0 medio misurata 3,4 - -48
+FM loropiana2025 media:gfs A0y medio misurata 3,4 - -48
+FM loropiana2025 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM loropiana2025 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM loropiana2026 media:gfs A0p,V medio misurata 3,4
+FM loropiana2026 media:gfs A0 medio misurata 3,4
+FM loropiana2026 media:gfs A0y medio misurata 3,4
+FM loropiana2026 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM loropiana2026 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM loropiana2026 media:gfs A0p,V medio misurata 3,4 - -48
+FM loropiana2026 media:gfs A0 medio misurata 3,4 - -48
+FM loropiana2026 media:gfs A0y medio misurata 3,4 - -48
+FM loropiana2026 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM loropiana2026 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM lungabolina2024 media:gfs A0p,V medio misurata 3,4
+FM lungabolina2024 media:gfs A0 medio misurata 3,4
+FM lungabolina2024 media:gfs A0y medio misurata 3,4
+FM lungabolina2024 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM lungabolina2024 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM lungabolina2024 media:gfs A0p,V medio misurata 3,4 - -48
+FM lungabolina2024 media:gfs A0 medio misurata 3,4 - -48
+FM lungabolina2024 media:gfs A0y medio misurata 3,4 - -48
+FM lungabolina2024 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM lungabolina2024 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM lungabolina2025 media:gfs A0p,V medio misurata 3,4
+FM lungabolina2025 media:gfs A0 medio misurata 3,4
+FM lungabolina2025 media:gfs A0y medio misurata 3,4
+FM lungabolina2025 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM lungabolina2025 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM lungabolina2025 media:gfs A0p,V medio misurata 3,4 - -48
+FM lungabolina2025 media:gfs A0 medio misurata 3,4 - -48
+FM lungabolina2025 media:gfs A0y medio misurata 3,4 - -48
+FM lungabolina2025 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM lungabolina2025 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM pm2021 media:gfs A0p,V medio misurata 3,4
+FM pm2021 media:gfs A0 medio misurata 3,4
+FM pm2021 media:gfs A0p,V medio misurata 3,4 - -48
+FM pm2021 media:gfs A0 medio misurata 3,4 - -48
+FM pm2022 media:gfs A0p,V medio misurata 3,4
+FM pm2022 media:gfs A0 medio misurata 3,4
+FM pm2022 media:gfs A0p,V medio misurata 3,4 - -48
+FM pm2022 media:gfs A0 medio misurata 3,4 - -48
+FM pm2023 media:gfs A0p,V medio misurata 3,4
+FM pm2023 media:gfs A0 medio misurata 3,4
+FM pm2023 media:gfs A0y medio misurata 3,4
+FM pm2023 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM pm2023 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM pm2023 media:gfs A0p,V medio misurata 3,4 - -48
+FM pm2023 media:gfs A0 medio misurata 3,4 - -48
+FM pm2023 media:gfs A0y medio misurata 3,4 - -48
+FM pm2023 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM pm2023 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM pm2024 media:gfs A0p,V medio misurata 3,4
+FM pm2024 media:gfs A0 medio misurata 3,4
+FM pm2024 media:gfs A0y medio misurata 3,4
+FM pm2024 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM pm2024 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM pm2024 media:gfs A0p,V medio misurata 3,4 - -48
+FM pm2024 media:gfs A0 medio misurata 3,4 - -48
+FM pm2024 media:gfs A0y medio misurata 3,4 - -48
+FM pm2024 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM pm2024 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM pm2025 media:gfs A0p,V medio misurata 3,4
+FM pm2025 media:gfs A0 medio misurata 3,4
+FM pm2025 media:gfs A0y medio misurata 3,4
+FM pm2025 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM pm2025 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM pm2025 media:gfs A0p,V medio misurata 3,4 - -48
+FM pm2025 media:gfs A0 medio misurata 3,4 - -48
+FM pm2025 media:gfs A0y medio misurata 3,4 - -48
+FM pm2025 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM pm2025 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM rmsr2023 media:gfs A0p,V medio misurata 3,4
+FM rmsr2023 media:gfs A0 medio misurata 3,4
+FM rmsr2023 media:gfs A0y medio misurata 3,4
+FM rmsr2023 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM rmsr2023 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM rmsr2023 media:gfs A0p,V medio misurata 3,4 - -48
+FM rmsr2023 media:gfs A0 medio misurata 3,4 - -48
+FM rmsr2023 media:gfs A0y medio misurata 3,4 - -48
+FM rmsr2023 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM rmsr2023 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM rmsr2024 media:gfs A0p,V medio misurata 3,4
+FM rmsr2024 media:gfs A0 medio misurata 3,4
+FM rmsr2024 media:gfs A0y medio misurata 3,4
+FM rmsr2024 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM rmsr2024 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM rmsr2024 media:gfs A0p,V medio misurata 3,4 - -48
+FM rmsr2024 media:gfs A0 medio misurata 3,4 - -48
+FM rmsr2024 media:gfs A0y medio misurata 3,4 - -48
+FM rmsr2024 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM rmsr2024 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM roma2021 media:gfs A0p,V medio misurata 3,4
+FM roma2021 media:gfs A0 medio misurata 3,4
+FM roma2021 media:gfs A0p,V medio misurata 3,4 - -48
+FM roma2021 media:gfs A0 medio misurata 3,4 - -48
+FM romagiraglia2021 media:gfs A0p,V medio misurata 3,4
+FM romagiraglia2021 media:gfs A0 medio misurata 3,4
+FM romagiraglia2021 media:gfs A0p,V medio misurata 3,4 - -48
+FM romagiraglia2021 media:gfs A0 medio misurata 3,4 - -48
+FM tregolfi23 media:gfs A0p,V medio misurata 3,4
+FM tregolfi23 media:gfs A0 medio misurata 3,4
+FM tregolfi23 media:gfs A0p,V medio misurata 3,4 - -48
+FM tregolfi23 media:gfs A0 medio misurata 3,4 - -48
+FM tregolfi24 media:gfs A0p,V medio misurata 3,4
+FM tregolfi24 media:gfs A0 medio misurata 3,4
+FM tregolfi24 media:gfs A0y medio misurata 3,4
+FM tregolfi24 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM tregolfi24 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM tregolfi24 media:gfs A0p,V medio misurata 3,4 - -48
+FM tregolfi24 media:gfs A0 medio misurata 3,4 - -48
+FM tregolfi24 media:gfs A0y medio misurata 3,4 - -48
+FM tregolfi24 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM tregolfi24 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48
+FM tregolfi25 media:gfs A0p,V medio misurata 3,4
+FM tregolfi25 media:gfs A0 medio misurata 3,4
+FM tregolfi25 media:gfs A0y medio misurata 3,4
+FM tregolfi25 media:gfs A0 medio misurata 3,4 gfs,gefs
+FM tregolfi25 media:gfs A0 medio misurata 3,4 ecmwf,gefs
+FM tregolfi25 media:gfs A0p,V medio misurata 3,4 - -48
+FM tregolfi25 media:gfs A0 medio misurata 3,4 - -48
+FM tregolfi25 media:gfs A0y medio misurata 3,4 - -48
+FM tregolfi25 media:gfs A0 medio misurata 3,4 gfs,gefs -48
+FM tregolfi25 media:gfs A0 medio misurata 3,4 ecmwf,gefs -48

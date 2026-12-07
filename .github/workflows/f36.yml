@@ -1,0 +1,55 @@
+# F36 (7/12, Fable B13): la rotta ideale contro un modello solo. Come il flusso rifacimento (stesso campione), senza le stime,
+# con la linea diretta su tutti i semi (VSEMI) e la rotta migliore nel vento vero per vero e seme (ORACOLO). Rami f36/<giro>/<pezzo>.
+name: f36
+on:
+  push:
+    branches: [main]
+    paths: ['compiti/da_fare_f36.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: f36
+  cancel-in-progress: false
+jobs:
+  pezzo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: pezzo
+        run: python3 tools/pezzi.py compiti/da_fare_f36.txt 40 ${{ matrix.k }} > pezzo.txt && cat pezzo.txt | grep -vc '^#' || true
+      - name: calcolo
+        env:
+          LATI_SPAGO: '1'
+          FAMIGLIE: '1'
+          OROWIND: '0'
+          VSEMI: '1'
+          BOA_D: '1'
+          DISTURBI_PERCORSO: '1'
+          ORACOLO: '1'
+          SUFFISSO: '_rif'
+        run: |
+          cp pc/regata_f36.jar pc/regata.jar
+          MEM=$(free -g | awk '/^Mem:/{print $2}'); W=$(( (MEM - 2) / 3 )); N=$(nproc); [ "$W" -gt "$N" ] && W=$N; [ "$W" -lt 1 ] && W=1
+          echo "$N processori, $MEM GB: $W compiti alla volta"
+          java -cp pc/regata.jar:pc/kotlin-stdlib.jar CorriRegataKt pezzo.txt "$W"
+      - name: risultati
+        if: always()
+        run: |
+          cd out_regata || exit 0
+          ls *_guida.csv >/dev/null 2>&1 || exit 0
+          tar czf /tmp/ris.tar.gz $(ls *_guida.csv *_tracce.csv *.log tempi.txt 2>/dev/null)
+          cd /tmp && rm -rf ris && mkdir ris && cd ris && git init -q && git checkout -q --orphan r
+          cp /tmp/ris.tar.gz "pezzo_${{ matrix.k }}.tar.gz"
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com add .
+          git -c user.name=banco -c user.email=banco@users.noreply.github.com commit -q -m "risultati del pezzo ${{ matrix.k }}"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/f36/${{ github.run_number }}/${{ matrix.k }}"
