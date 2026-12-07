@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Coordinatore del banco (F43, 7/12/2026). Dopo un giro del flusso f36: raccoglie i risultati di tutti i giri (rami
 f36/<giro>/<pezzo>), calcola le tabelle (tools/analisi_f36.py), legge la regola scritta prima (F35, B13, F42) e scrive una
-riga nel diario. Dal 7/12 alle 14:15 (Fable, B15 e F47.1) non lancia niente: la regola nuova non ha altre estensioni.
+riga nel diario. Dal 7/12 alle 14:08 (Fable, B15 e F47.1) non lancia niente: la regola nuova non ha altre estensioni.
 Numeri sì, verdetti no: la lettura resta alle chat.
 
 La regola (banco_di_prova/risposte_fable_B15_07_12.md, sezione 2, scritta prima dei numeri dell'estensione): nel vero M,
