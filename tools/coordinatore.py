@@ -1,17 +1,14 @@
 #!/usr/bin/env python3
 """Coordinatore del banco (F43, 7/12/2026). Dopo un giro del flusso f36: raccoglie i risultati di tutti i giri (rami
 f36/<giro>/<pezzo>), calcola le tabelle (tools/analisi_f36.py), legge la regola scritta prima (F35, B13, F42) e scrive una
-riga nel diario. Lancia solo l'estensione ai semi 5-8, l'unico passo del banco che la regola fa partire da sola, e solo se
-A_SECCO non è "no". Numeri sì, verdetti no: la lettura resta alle chat.
+riga nel diario. Dal 7/12 alle 14:15 (Fable, B15 e F47.1) non lancia niente: la regola nuova non ha altre estensioni.
+Numeri sì, verdetti no: la lettura resta alle chat.
 
-La regola (banco_di_prova/rotta_ideale_contro_modello_solo_piano.md):
-- miglior modello singolo = quello tra "solo ECMWF" e "solo GFS" con la coda più corta nel vero M (lettura del banco, B15);
-- coda della rotta ideale più corta di almeno 0,3 con l'intervallo che comprende lo zero, e semi 5-8 non ancora fatti:
-  l'estensione, una volta;
-- una barca sola ("solo ECMWF", "solo GFS", "ieri") con la coda più corta della rotta ideale di almeno 0,3 e l'intervallo
-  sotto zero: FERMO, riga rossa, la legge una chat e Giano;
-- differenza sotto 0,3 in un senso o nell'altro: pari, niente da lanciare;
-- il resto (in mezzo): niente da lanciare, la legge una chat.
+La regola (banco_di_prova/risposte_fable_B15_07_12.md, sezione 2, scritta prima dei numeri dell'estensione): nel vero M,
+per ciascuno dei tre avversari (solo ECMWF, solo GFS, ieri), la differenza di coda e di media dalla rotta ideale:
+- intervallo tutto sopra zero: la rotta ideale è meglio, per quell'avversario;
+- intervallo tutto sotto zero: un modello solo è meglio: FERMO, riga rossa, la legge una chat e Giano;
+- l'intervallo comprende lo zero: non si può dire, con la larghezza dell'intervallo. Niente altre estensioni.
 Tetti (F43): al massimo 150 ore di macchina in un giorno nel deposito, contate dalle corse delle ultime 24 ore; il flusso f36
 usa al massimo 10 posti; due guasti di fila: fermo.
 """
@@ -75,14 +72,16 @@ def numero(x):
 
 
 def leggi(md):
-    """Dalle tabelle: per il vero M, per ogni barca, (coda meno rotta ideale, basso, alto)."""
+    """Dalle tabelle: per il vero M, per ogni barca, (coda, basso, alto, media, basso, alto) meno la rotta ideale.
+    Prende la prima tabella del vero M, quella con la rotta ideale, solo ECMWF, solo GFS e ieri."""
     out = {}; sez = None
+    num = r"([+\-−]?[\d,]+)"
     for l in md.splitlines():
         if l.startswith("## vero"):
             sez = "M" if "vero M" in l else "A"
-        m = re.match(r"\s*- (.+?) meno rotta ideale: coda ([+\-−]?[\d,]+) \[([+\-−]?[\d,]+); ([+\-−]?[\d,]+)\]", l)
+        m = re.match(r"\s*- (.+?) meno rotta ideale: coda " + num + r" \[" + num + "; " + num + r"\], media sfrondata " + num + r" \[" + num + "; " + num + r"\]", l)
         if m and sez == "M":
-            out.setdefault(m.group(1), (numero(m.group(2)), numero(m.group(3)), numero(m.group(4))))
+            out.setdefault(m.group(1), tuple(numero(m.group(k)) for k in range(2, 8)))
     return out
 
 
@@ -95,27 +94,25 @@ def it(x):
 
 
 def decidi(d, fatti58):
-    """Dalla tabella del vero M alla riga della regola: (righe, lancio, rossa)."""
-    righe = []; lancio = "nessuno"; rossa = False
-    sing = {b: v for b, v in d.items() if b in ("solo ECMWF", "solo GFS")}
-    if len(sing) < 2:
-        return ["nel vero M mancano i confronti con i modelli soli: niente da leggere"], lancio, rossa
-    best = min(sing, key=lambda b: sing[b][0])
-    dd, lo, hi = sing[best]
-    righe.append(f"vero M, coda: miglior modello singolo \"{best}\", differenza dalla rotta ideale {it(dd)} [{it(lo)}; {it(hi)}] ore su 50")
-    fermo = [b for b, (x, a, z) in d.items() if b in ("solo ECMWF", "solo GFS", "ieri, GEFS compreso", "ieri, solo tra ECMWF e GFS") and x <= -0.3 and z < 0]
-    if fermo:
-        righe.append("RIGA ROSSA: " + ", ".join(fermo) + " con la coda più corta della rotta ideale di almeno 0,3 e l'intervallo sotto zero: \"un modello solo fa meglio\", FERMO, la legge una chat e Giano"); rossa = True
-    elif abs(dd) < 0.3:
-        righe.append("riga della regola: pari (sotto 0,3), niente da lanciare")
-    elif dd >= 0.3 and lo <= 0 and not fatti58:
-        righe.append("riga della regola: coda più corta di almeno 0,3 con l'intervallo che comprende lo zero, semi 5-8 non ancora fatti: l'estensione")
-        lancio = "estensione ai semi 5-8 (compiti/f36_estensione_M.txt)"
-    elif dd >= 0.3 and lo > 0:
-        righe.append("riga della regola: coda più corta di almeno 0,3 con l'intervallo sopra zero; la media la legge una chat, niente da lanciare")
-    else:
-        righe.append("riga della regola: in mezzo, niente da lanciare, la legge una chat")
-    return righe, lancio, rossa
+    """Regola di B15 (Fable, 7/12 14:05), scritta prima dei numeri dell'estensione: nel vero M, per ciascuno dei tre
+    avversari (solo ECMWF, solo GFS, ieri) la differenza di coda e di media dalla rotta ideale, uno per uno, senza
+    "miglior modello". Intervallo tutto sopra zero: la rotta ideale è meglio; tutto sotto zero: un modello solo è meglio,
+    FERMO e a Giano; comprende lo zero: non si può dire. Niente altre estensioni: il Coordinatore non lancia niente."""
+    righe = []; rossa = False
+    avv = [b for b in ("solo ECMWF", "solo GFS", "ieri, GEFS compreso") if b in d]
+    if len(avv) < 3:
+        return ["nel vero M mancano i confronti con i modelli soli: niente da leggere"], "nessuno", False
+    for b in avv:
+        x, lo, hi, mx, mlo, mhi = d[b]
+        def esito(lo_, hi_):
+            return "la rotta ideale è meglio" if lo_ > 0 else ("UN MODELLO SOLO È MEGLIO" if hi_ < 0 else f"non si può dire (intervallo largo {hi_ - lo_:.1f} ore)".replace(".", ","))
+        ec, em = esito(lo, hi), esito(mlo, mhi)
+        righe.append(f"vero M, {b}: coda {it(x)} [{it(lo)}; {it(hi)}] → {ec}; media {it(mx)} [{it(mlo)}; {it(mhi)}] → {em}")
+        if hi < 0 or mhi < 0:
+            rossa = True
+    if rossa:
+        righe.append("RIGA ROSSA: un modello solo è meglio della rotta ideale con l'intervallo tutto sotto zero: FERMO, la legge una chat e Giano")
+    return righe, "nessuno", rossa
 
 
 def main():

@@ -1,5 +1,5 @@
 # Coordinatore del banco (F43, 7/12/2026): dopo ogni giro del flusso f36 calcola le tabelle, legge la regola scritta prima e
-# scrive una riga in diario/coordinatore.md. Lancia da solo solo l'estensione ai semi 5-8, e solo se A_SECCO è "no".
+# scrive una riga in diario/coordinatore.md. Dal 7/12 14:15 (B15) non lancia niente: la regola nuova non ha estensioni.
 # Per fermarlo: scheda Actions, "Coordinatore", tre puntini, "Disable workflow".
 name: Coordinatore
 on:
