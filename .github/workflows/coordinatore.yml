@@ -1,0 +1,51 @@
+# Coordinatore del banco (F43, 7/12/2026): dopo ogni giro del flusso f36 calcola le tabelle, legge la regola scritta prima e
+# scrive una riga in diario/coordinatore.md. Lancia da solo solo l'estensione ai semi 5-8, e solo se A_SECCO è "no".
+# Per fermarlo: scheda Actions, "Coordinatore", tre puntini, "Disable workflow".
+name: Coordinatore
+on:
+  workflow_run:
+    workflows: [f36]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      giro:
+        description: "giro del flusso f36 da leggere (vuoto: l'ultimo)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: coordinatore
+  cancel-in-progress: false
+env:
+  A_SECCO: "sì"
+jobs:
+  leggi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: pip install -q numpy
+      - name: tabelle e diario
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIRO: ${{ github.event.inputs.giro }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          RUN_CONCL: ${{ github.event.workflow_run.conclusion || 'success' }}
+        run: python3 tools/coordinatore.py
+      - name: scrivi
+        run: |
+          git config user.name banco; git config user.email banco@users.noreply.github.com
+          git add diario tabelle compiti/da_fare_f36.txt
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Coordinatore: diario e tabelle"
+          for k in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 10; done
+      - name: lancia
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f /tmp/lancia ] || exit 0
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/f36.yml/dispatches" -f ref=main
