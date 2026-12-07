@@ -19,7 +19,7 @@ concurrency:
   group: coordinatore
   cancel-in-progress: false
 env:
-  A_SECCO: "sì"
+  A_SECCO: "no"   # 7/12 13:15: acceso dopo la prova a secco del giro 2 (diario giusto)
 jobs:
   leggi:
     runs-on: ubuntu-latest
