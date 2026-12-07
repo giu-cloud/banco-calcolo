@@ -1,0 +1,62 @@
+# F42 (7/12, Fable): il giro piccolo dopo F36, sulle 30 partenze con ECMWF e GFS, vero media:gfs, semi 3,4: il campione senza famiglie (A0nf) e 'ieri' solo tra ECMWF e GFS (A0y2).
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+GM 151miglia2026 media:gfs A0nf medio misurata 3,4
+GM 151miglia2026 media:gfs A0y2 medio misurata 3,4
+GM 151miglia2026 media:gfs A0nf medio misurata 3,4 - -48
+GM 151miglia2026 media:gfs A0y2 medio misurata 3,4 - -48
+GM aegean6002023 media:gfs A0nf medio misurata 3,4
+GM aegean6002023 media:gfs A0y2 medio misurata 3,4
+GM aegean6002023 media:gfs A0nf medio misurata 3,4 - -48
+GM aegean6002023 media:gfs A0y2 medio misurata 3,4 - -48
+GM aegean6002024 media:gfs A0nf medio misurata 3,4
+GM aegean6002024 media:gfs A0y2 medio misurata 3,4
+GM aegean6002024 media:gfs A0nf medio misurata 3,4 - -48
+GM aegean6002024 media:gfs A0y2 medio misurata 3,4 - -48
+GM aegean6002025 media:gfs A0nf medio misurata 3,4
+GM aegean6002025 media:gfs A0y2 medio misurata 3,4
+GM aegean6002025 media:gfs A0nf medio misurata 3,4 - -48
+GM aegean6002025 media:gfs A0y2 medio misurata 3,4 - -48
+GM loropiana2025 media:gfs A0nf medio misurata 3,4
+GM loropiana2025 media:gfs A0y2 medio misurata 3,4
+GM loropiana2025 media:gfs A0nf medio misurata 3,4 - -48
+GM loropiana2025 media:gfs A0y2 medio misurata 3,4 - -48
+GM loropiana2026 media:gfs A0nf medio misurata 3,4
+GM loropiana2026 media:gfs A0y2 medio misurata 3,4
+GM loropiana2026 media:gfs A0nf medio misurata 3,4 - -48
+GM loropiana2026 media:gfs A0y2 medio misurata 3,4 - -48
+GM lungabolina2024 media:gfs A0nf medio misurata 3,4
+GM lungabolina2024 media:gfs A0y2 medio misurata 3,4
+GM lungabolina2024 media:gfs A0nf medio misurata 3,4 - -48
+GM lungabolina2024 media:gfs A0y2 medio misurata 3,4 - -48
+GM lungabolina2025 media:gfs A0nf medio misurata 3,4
+GM lungabolina2025 media:gfs A0y2 medio misurata 3,4
+GM lungabolina2025 media:gfs A0nf medio misurata 3,4 - -48
+GM lungabolina2025 media:gfs A0y2 medio misurata 3,4 - -48
+GM pm2023 media:gfs A0nf medio misurata 3,4
+GM pm2023 media:gfs A0y2 medio misurata 3,4
+GM pm2023 media:gfs A0nf medio misurata 3,4 - -48
+GM pm2023 media:gfs A0y2 medio misurata 3,4 - -48
+GM pm2024 media:gfs A0nf medio misurata 3,4
+GM pm2024 media:gfs A0y2 medio misurata 3,4
+GM pm2024 media:gfs A0nf medio misurata 3,4 - -48
+GM pm2024 media:gfs A0y2 medio misurata 3,4 - -48
+GM pm2025 media:gfs A0nf medio misurata 3,4
+GM pm2025 media:gfs A0y2 medio misurata 3,4
+GM pm2025 media:gfs A0nf medio misurata 3,4 - -48
+GM pm2025 media:gfs A0y2 medio misurata 3,4 - -48
+GM rmsr2023 media:gfs A0nf medio misurata 3,4
+GM rmsr2023 media:gfs A0y2 medio misurata 3,4
+GM rmsr2023 media:gfs A0nf medio misurata 3,4 - -48
+GM rmsr2023 media:gfs A0y2 medio misurata 3,4 - -48
+GM rmsr2024 media:gfs A0nf medio misurata 3,4
+GM rmsr2024 media:gfs A0y2 medio misurata 3,4
+GM rmsr2024 media:gfs A0nf medio misurata 3,4 - -48
+GM rmsr2024 media:gfs A0y2 medio misurata 3,4 - -48
+GM tregolfi24 media:gfs A0nf medio misurata 3,4
+GM tregolfi24 media:gfs A0y2 medio misurata 3,4
+GM tregolfi24 media:gfs A0nf medio misurata 3,4 - -48
+GM tregolfi24 media:gfs A0y2 medio misurata 3,4 - -48
+GM tregolfi25 media:gfs A0nf medio misurata 3,4
+GM tregolfi25 media:gfs A0y2 medio misurata 3,4
+GM tregolfi25 media:gfs A0nf medio misurata 3,4 - -48
+GM tregolfi25 media:gfs A0y2 medio misurata 3,4 - -48

@@ -1,3 +1,4 @@
-# F36 (7/12, Fable B13): la rotta ideale contro un modello solo. 1.596 corse: campione, Prudente, linea diretta, "ieri", solo ECMWF, solo GFS.
-compiti/f36_A.txt
-compiti/f36_M.txt
+# F42 (7/12, Fable): il giro piccolo dopo F36 (finito alle 12:20): campione senza famiglie e "ieri" solo tra ECMWF e GFS, 360 corse.
+# (F36, 1.596 corse, girato dalle 10:55: compiti/f36_A.txt e compiti/f36_M.txt)
+compiti/f42_A.txt
+compiti/f42_M.txt

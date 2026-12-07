@@ -1,0 +1,62 @@
+# F42 (7/12, Fable): il giro piccolo dopo F36, sulle 30 partenze con ECMWF e GFS, vero era5, semi 1,2,3,4: il campione senza famiglie (A0nf) e 'ieri' solo tra ECMWF e GFS (A0y2).
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+GA 151miglia2026 era5 A0nf medio misurata 1,2,3,4
+GA 151miglia2026 era5 A0y2 medio misurata 1,2,3,4
+GA 151miglia2026 era5 A0nf medio misurata 1,2,3,4 - -48
+GA 151miglia2026 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA aegean6002023 era5 A0nf medio misurata 1,2,3,4
+GA aegean6002023 era5 A0y2 medio misurata 1,2,3,4
+GA aegean6002023 era5 A0nf medio misurata 1,2,3,4 - -48
+GA aegean6002023 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA aegean6002024 era5 A0nf medio misurata 1,2,3,4
+GA aegean6002024 era5 A0y2 medio misurata 1,2,3,4
+GA aegean6002024 era5 A0nf medio misurata 1,2,3,4 - -48
+GA aegean6002024 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA aegean6002025 era5 A0nf medio misurata 1,2,3,4
+GA aegean6002025 era5 A0y2 medio misurata 1,2,3,4
+GA aegean6002025 era5 A0nf medio misurata 1,2,3,4 - -48
+GA aegean6002025 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA loropiana2025 era5 A0nf medio misurata 1,2,3,4
+GA loropiana2025 era5 A0y2 medio misurata 1,2,3,4
+GA loropiana2025 era5 A0nf medio misurata 1,2,3,4 - -48
+GA loropiana2025 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA loropiana2026 era5 A0nf medio misurata 1,2,3,4
+GA loropiana2026 era5 A0y2 medio misurata 1,2,3,4
+GA loropiana2026 era5 A0nf medio misurata 1,2,3,4 - -48
+GA loropiana2026 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA lungabolina2024 era5 A0nf medio misurata 1,2,3,4
+GA lungabolina2024 era5 A0y2 medio misurata 1,2,3,4
+GA lungabolina2024 era5 A0nf medio misurata 1,2,3,4 - -48
+GA lungabolina2024 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA lungabolina2025 era5 A0nf medio misurata 1,2,3,4
+GA lungabolina2025 era5 A0y2 medio misurata 1,2,3,4
+GA lungabolina2025 era5 A0nf medio misurata 1,2,3,4 - -48
+GA lungabolina2025 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA pm2023 era5 A0nf medio misurata 1,2,3,4
+GA pm2023 era5 A0y2 medio misurata 1,2,3,4
+GA pm2023 era5 A0nf medio misurata 1,2,3,4 - -48
+GA pm2023 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA pm2024 era5 A0nf medio misurata 1,2,3,4
+GA pm2024 era5 A0y2 medio misurata 1,2,3,4
+GA pm2024 era5 A0nf medio misurata 1,2,3,4 - -48
+GA pm2024 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA pm2025 era5 A0nf medio misurata 1,2,3,4
+GA pm2025 era5 A0y2 medio misurata 1,2,3,4
+GA pm2025 era5 A0nf medio misurata 1,2,3,4 - -48
+GA pm2025 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA rmsr2023 era5 A0nf medio misurata 1,2,3,4
+GA rmsr2023 era5 A0y2 medio misurata 1,2,3,4
+GA rmsr2023 era5 A0nf medio misurata 1,2,3,4 - -48
+GA rmsr2023 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA rmsr2024 era5 A0nf medio misurata 1,2,3,4
+GA rmsr2024 era5 A0y2 medio misurata 1,2,3,4
+GA rmsr2024 era5 A0nf medio misurata 1,2,3,4 - -48
+GA rmsr2024 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA tregolfi24 era5 A0nf medio misurata 1,2,3,4
+GA tregolfi24 era5 A0y2 medio misurata 1,2,3,4
+GA tregolfi24 era5 A0nf medio misurata 1,2,3,4 - -48
+GA tregolfi24 era5 A0y2 medio misurata 1,2,3,4 - -48
+GA tregolfi25 era5 A0nf medio misurata 1,2,3,4
+GA tregolfi25 era5 A0y2 medio misurata 1,2,3,4
+GA tregolfi25 era5 A0nf medio misurata 1,2,3,4 - -48
+GA tregolfi25 era5 A0y2 medio misurata 1,2,3,4 - -48
