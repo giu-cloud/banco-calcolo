@@ -1,0 +1,31 @@
+## B12: nucleo nuovo contro F36
+vero A, semi 1-4   tutte           partenze 30 corse 118 (tolte 2, cambiate 12): media sfrondata +0,00 [+0,00; +0,03], media +0,02, peggiore -0,15 ('loropiana2026', False), migliore +0,45  → NON PERDE
+vero A, semi 1-4   altura e misto  partenze 14 corse  55 (tolte 1, cambiate 10): media sfrondata +0,02 [-0,00; +0,13], media +0,04, peggiore -0,15 ('loropiana2026', False), migliore +0,45
+vero A, semi 1-4   costa           partenze 16 corse  63 (tolte 1, cambiate 2): media sfrondata +0,00 [+0,00; +0,00], media +0,00, peggiore +0,00 ('151miglia2026', False), migliore +0,00
+vero M, semi 3-4   tutte           partenze 30 corse  59 (tolte 1, cambiate 6): media sfrondata -0,00 [-0,01; +0,00], media +0,05, peggiore -0,12 ('rmsr2024', False), migliore +1,66  → NON PERDE
+vero M, semi 3-4   altura e misto  partenze 14 corse  27 (tolte 1, cambiate 5): media sfrondata -0,01 [-0,02; +0,27], media +0,11, peggiore -0,12 ('rmsr2024', False), migliore +1,66
+vero M, semi 3-4   costa           partenze 16 corse  32 (tolte 0, cambiate 1): media sfrondata +0,00 [-0,01; +0,00], media -0,00, peggiore -0,05 ('151miglia2026', True), migliore +0,00
+
+## La guardia contro il campione sul nucleo nuovo
+vero A, semi 1-4   tutte           partenze 30 corse 118 (tolte 2, cambiate 6): media sfrondata +0,00 [+0,00; +0,00], media -0,01, peggiore -0,56 ('loropiana2025', False), migliore +0,19  → NON PERDE
+vero A, semi 1-4   altura e misto  partenze 14 corse  55 (tolte 1, cambiate 4): media sfrondata +0,00 [-0,09; +0,00], media -0,04, peggiore -0,56 ('loropiana2025', False), migliore +0,00
+vero A, semi 1-4   costa           partenze 16 corse  63 (tolte 1, cambiate 2): media sfrondata +0,00 [+0,00; +0,03], media +0,01, peggiore +0,00 ('151miglia2026', True), migliore +0,19
+vero M, semi 3-4   tutte           partenze 30 corse  58 (tolte 2, cambiate 2): media sfrondata +0,00 [+0,00; +0,00], media -0,01, peggiore -0,55 ('loropiana2025', False), migliore +0,39  → NON PERDE
+vero M, semi 3-4   altura e misto  partenze 14 corse  26 (tolte 2, cambiate 1): media sfrondata +0,00 [-0,09; +0,00], media -0,04, peggiore -0,55 ('loropiana2025', False), migliore +0,00
+vero M, semi 3-4   costa           partenze 16 corse  32 (tolte 0, cambiate 1): media sfrondata +0,00 [+0,00; +0,06], media +0,02, peggiore +0,00 ('151miglia2026', True), migliore +0,39
+
+B12 era5 ('aegean6002025', False) costa [(1, 0.0), (2, 0.01), (3, 0.0), (4, 0.0)]
+B12 era5 ('loropiana2025', False) altura [(1, 0.09), (2, -0.09), (3, 1.73), (4, 0.09)]
+B12 era5 ('loropiana2025', True) altura [(1, -0.05), (2, 0.18), (3, 0.03), (4, 0.56)]
+B12 era5 ('loropiana2026', False) misto [(1, 0.0), (2, -0.58), (3, 0.0), (4, 0.0)]
+B12 era5 ('loropiana2026', True) misto [(1, 0.0), (2, 0.48), (3, 0.0), (4, 0.0)]
+B12 media:gfs ('151miglia2026', True) costa [(3, 0.0), (4, -0.09)]
+B12 media:gfs ('loropiana2025', False) altura [(3, 0.0), (4, -0.15)]
+B12 media:gfs ('loropiana2026', False) misto [(4, 1.66)]
+B12 media:gfs ('loropiana2026', True) misto [(3, -0.08), (4, 0.0)]
+B12 media:gfs ('rmsr2024', False) misto [(3, -0.23), (4, 0.0)]
+B12 media:gfs ('rmsr2024', True) misto [(3, 0.0), (4, 0.08)]
+guardia era5 ('151miglia2026', False) costa [(1, -0.29), (2, 1.06), (3, 0.0), (4, 0.0)]
+guardia era5 ('loropiana2025', False) altura [(1, -0.3), (2, -0.72), (3, -0.23), (4, -0.97)]
+guardia media:gfs ('151miglia2026', False) costa [(3, 0.0), (4, 0.78)]
+guardia media:gfs ('loropiana2025', False) altura [(4, -0.55)]
