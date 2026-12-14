@@ -1,0 +1,113 @@
+# Lepre libera (S72, B39; 14/12): A0 (lepre di oggi) contro A0lb (lepre scelta nella Room to move), nucleo Shift 0.89.
+# Le partenze del rifacimento: vero A 66 (33 regate e le stesse spostate di -48 ore), vero M 44; semi 1 e 2.
+# notte regata vero barche disturbi durata semi [togli] [sposta]
+LA 151miglia2018 era5 A0,A0lb medio misurata 1,2
+LA 151miglia2018 era5 A0,A0lb medio misurata 1,2 - -48
+LA 151miglia2019 era5 A0,A0lb medio misurata 1,2
+LA 151miglia2019 era5 A0,A0lb medio misurata 1,2 - -48
+LA 151miglia2022 era5 A0,A0lb medio misurata 1,2
+LA 151miglia2022 era5 A0,A0lb medio misurata 1,2 - -48
+LA 151miglia2026 era5 A0,A0lb medio misurata 1,2
+LA 151miglia2026 era5 A0,A0lb medio misurata 1,2 - -48
+LA aegean6002022 era5 A0,A0lb medio misurata 1,2
+LA aegean6002022 era5 A0,A0lb medio misurata 1,2 - -48
+LA aegean6002023 era5 A0,A0lb medio misurata 1,2
+LA aegean6002023 era5 A0,A0lb medio misurata 1,2 - -48
+LA aegean6002024 era5 A0,A0lb medio misurata 1,2
+LA aegean6002024 era5 A0,A0lb medio misurata 1,2 - -48
+LA aegean6002025 era5 A0,A0lb medio misurata 1,2
+LA aegean6002025 era5 A0,A0lb medio misurata 1,2 - -48
+LA loropiana2025 era5 A0,A0lb medio misurata 1,2
+LA loropiana2025 era5 A0,A0lb medio misurata 1,2 - -48
+LA loropiana2026 era5 A0,A0lb medio misurata 1,2
+LA loropiana2026 era5 A0,A0lb medio misurata 1,2 - -48
+LA lungabolina2024 era5 A0,A0lb medio misurata 1,2
+LA lungabolina2024 era5 A0,A0lb medio misurata 1,2 - -48
+LA lungabolina2025 era5 A0,A0lb medio misurata 1,2
+LA lungabolina2025 era5 A0,A0lb medio misurata 1,2 - -48
+LA pm2018 era5 A0,A0lb medio misurata 1,2
+LA pm2018 era5 A0,A0lb medio misurata 1,2 - -48
+LA pm2019 era5 A0,A0lb medio misurata 1,2
+LA pm2019 era5 A0,A0lb medio misurata 1,2 - -48
+LA pm2021 era5 A0,A0lb medio misurata 1,2
+LA pm2021 era5 A0,A0lb medio misurata 1,2 - -48
+LA pm2022 era5 A0,A0lb medio misurata 1,2
+LA pm2022 era5 A0,A0lb medio misurata 1,2 - -48
+LA pm2023 era5 A0,A0lb medio misurata 1,2
+LA pm2023 era5 A0,A0lb medio misurata 1,2 - -48
+LA pm2024 era5 A0,A0lb medio misurata 1,2
+LA pm2024 era5 A0,A0lb medio misurata 1,2 - -48
+LA pm2025 era5 A0,A0lb medio misurata 1,2
+LA pm2025 era5 A0,A0lb medio misurata 1,2 - -48
+LA rmsr2018 era5 A0,A0lb medio misurata 1,2
+LA rmsr2018 era5 A0,A0lb medio misurata 1,2 - -48
+LA rmsr2019 era5 A0,A0lb medio misurata 1,2
+LA rmsr2019 era5 A0,A0lb medio misurata 1,2 - -48
+LA rmsr2020 era5 A0,A0lb medio misurata 1,2
+LA rmsr2020 era5 A0,A0lb medio misurata 1,2 - -48
+LA rmsr2023 era5 A0,A0lb medio misurata 1,2
+LA rmsr2023 era5 A0,A0lb medio misurata 1,2 - -48
+LA rmsr2024 era5 A0,A0lb medio misurata 1,2
+LA rmsr2024 era5 A0,A0lb medio misurata 1,2 - -48
+LA roma2018 era5 A0,A0lb medio misurata 1,2
+LA roma2018 era5 A0,A0lb medio misurata 1,2 - -48
+LA roma2021 era5 A0,A0lb medio misurata 1,2
+LA roma2021 era5 A0,A0lb medio misurata 1,2 - -48
+LA romagiraglia2018 era5 A0,A0lb medio misurata 1,2
+LA romagiraglia2018 era5 A0,A0lb medio misurata 1,2 - -48
+LA romagiraglia2019 era5 A0,A0lb medio misurata 1,2
+LA romagiraglia2019 era5 A0,A0lb medio misurata 1,2 - -48
+LA romagiraglia2021 era5 A0,A0lb medio misurata 1,2
+LA romagiraglia2021 era5 A0,A0lb medio misurata 1,2 - -48
+LA tregolfi2018 era5 A0,A0lb medio misurata 1,2
+LA tregolfi2018 era5 A0,A0lb medio misurata 1,2 - -48
+LA tregolfi23 era5 A0,A0lb medio misurata 1,2
+LA tregolfi23 era5 A0,A0lb medio misurata 1,2 - -48
+LA tregolfi24 era5 A0,A0lb medio misurata 1,2
+LA tregolfi24 era5 A0,A0lb medio misurata 1,2 - -48
+LA tregolfi25 era5 A0,A0lb medio misurata 1,2
+LA tregolfi25 era5 A0,A0lb medio misurata 1,2 - -48
+LM 151miglia2022 media:gfs A0,A0lb medio misurata 1,2
+LM 151miglia2022 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM 151miglia2026 media:gfs A0,A0lb medio misurata 1,2
+LM 151miglia2026 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM aegean6002022 media:gfs A0,A0lb medio misurata 1,2
+LM aegean6002022 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM aegean6002023 media:gfs A0,A0lb medio misurata 1,2
+LM aegean6002023 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM aegean6002024 media:gfs A0,A0lb medio misurata 1,2
+LM aegean6002024 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM aegean6002025 media:gfs A0,A0lb medio misurata 1,2
+LM aegean6002025 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM loropiana2025 media:gfs A0,A0lb medio misurata 1,2
+LM loropiana2025 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM loropiana2026 media:gfs A0,A0lb medio misurata 1,2
+LM loropiana2026 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM lungabolina2024 media:gfs A0,A0lb medio misurata 1,2
+LM lungabolina2024 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM lungabolina2025 media:gfs A0,A0lb medio misurata 1,2
+LM lungabolina2025 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM pm2021 media:gfs A0,A0lb medio misurata 1,2
+LM pm2021 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM pm2022 media:gfs A0,A0lb medio misurata 1,2
+LM pm2022 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM pm2023 media:gfs A0,A0lb medio misurata 1,2
+LM pm2023 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM pm2024 media:gfs A0,A0lb medio misurata 1,2
+LM pm2024 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM pm2025 media:gfs A0,A0lb medio misurata 1,2
+LM pm2025 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM rmsr2023 media:gfs A0,A0lb medio misurata 1,2
+LM rmsr2023 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM rmsr2024 media:gfs A0,A0lb medio misurata 1,2
+LM rmsr2024 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM roma2021 media:gfs A0,A0lb medio misurata 1,2
+LM roma2021 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM romagiraglia2021 media:gfs A0,A0lb medio misurata 1,2
+LM romagiraglia2021 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM tregolfi23 media:gfs A0,A0lb medio misurata 1,2
+LM tregolfi23 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM tregolfi24 media:gfs A0,A0lb medio misurata 1,2
+LM tregolfi24 media:gfs A0,A0lb medio misurata 1,2 - -48
+LM tregolfi25 media:gfs A0,A0lb medio misurata 1,2
+LM tregolfi25 media:gfs A0,A0lb medio misurata 1,2 - -48

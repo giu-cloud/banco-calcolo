@@ -1,0 +1,2 @@
+# 14/12: lepre libera, prova intera (A e B)
+compiti/lepre_AB.txt
